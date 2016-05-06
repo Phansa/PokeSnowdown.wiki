@@ -9,11 +9,11 @@
 ![NejiSprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png)
 
 
-A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as martial artist reflected in his fierce fighting type Pokemon. 
+A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as martial artist reflected in his fierce Fighting type Pokemon. 
 
 ![Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji's%20Team.png)
 
-To defeat him it would be wise to bring along psychic or flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
+To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
 
 Beating Neji allows you to unlock the following Pokemon - 
 
