@@ -1,3 +1,4 @@
 1.[Home](https://github.com/Phansa/PokeSnowdown/wiki)
-+ [NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
-+ [Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
+2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
++ [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
