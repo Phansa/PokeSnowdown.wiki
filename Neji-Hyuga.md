@@ -1,0 +1,1 @@
+A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as skilled martial artists reflected in his fierce fighting type Pokemon. 
