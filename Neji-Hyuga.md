@@ -9,6 +9,6 @@
 ![NejiSprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png)
 
 
-A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as skilled martial artists reflected in his fierce fighting type Pokemon. 
+A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as martial artist reflected in his fierce fighting type Pokemon. 
 
 ![Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji's%20Team.png)
