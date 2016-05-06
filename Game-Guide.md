@@ -1,0 +1,1 @@
+This page will explain the basic features of the game.
