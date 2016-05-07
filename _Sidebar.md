@@ -1,6 +1,7 @@
 1.[Home](https://github.com/Phansa/PokeSnowdown/wiki)
 
 2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
++ [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 
