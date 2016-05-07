@@ -1,1 +1,2 @@
-One Player Mode has many features and options. In this page we will go over all of them.
+One Player Mode has many features and options. In this page we will go over all of them. First a general overview of all the options you have in this game mode.
+![One Player General](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/One%20Player%20General.png)
