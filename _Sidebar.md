@@ -7,3 +7,5 @@
 
 3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
 + [One Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/One-Player-Mode)
+
+4.[What Even Is Pokemon](https://github.com/Phansa/PokeSnowdown/wiki/What-Even-Is-Pokemon%3F)
