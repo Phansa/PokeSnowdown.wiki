@@ -8,7 +8,8 @@
 
 ![Squid Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/squidward.png)
 
-Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again.
+Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
 
 Team -
 
+Squidward uses only Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon.
