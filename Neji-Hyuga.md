@@ -15,7 +15,8 @@ A skilled ninja from the Hyuga clan, Neji makes his appearance in this game as m
 
 Team (from left to right) -
 <br>
-[Hitmonchan](http://www.serebii.net/pokedex-xy/107.shtml) (Fighting), [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting), [Bisharp] (Dark/Steel)(http://www.serebii.net/pokedex-xy/625.shtml), [Mega-Ampharos] (Electric)(http://www.serebii.net/pokedex-xy/181.shtml) and [Mega-Medicham] (Fighting/Psychic)(http://www.serebii.net/pokedex-xy/308.shtml)
+[Hitmonchan](http://www.serebii.net/pokedex-xy/107.shtml) (Fighting), [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting), [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel), [Mega-Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric) and [Mega-Medicham](http://www.serebii.net/pokedex-xy/308.shtml)
+ (Fighting/Psychic).
 
 To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
 
