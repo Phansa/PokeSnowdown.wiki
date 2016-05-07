@@ -1,1 +1,9 @@
-![Comic]
+![The Abyss](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Bruce-Wanye-Batman/The_Abyss.png)
+
+"The night is always darkest just before the dawn. And I promise you, the dawn is coming." - Harvey Dent
+
+![Batman Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+![Batman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/batman.png)
+
+Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman)
