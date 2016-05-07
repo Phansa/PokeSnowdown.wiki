@@ -6,4 +6,4 @@
 
 ![Batman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/batman.png)
 
-Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman)
+Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman). In our game he uses mainly Bat related/Dark Type Pokemon
