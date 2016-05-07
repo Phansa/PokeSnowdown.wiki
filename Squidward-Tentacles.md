@@ -2,5 +2,13 @@
 
 "They see me rollin', they hatin'" - Squidward Tentacles
 
-Source - https://www.facebook.com/lilspongebobniga/photos/pb.146178402420991.-2207520000.1462658145./206199616418869/?type=3&theater
+(Source - https://www.facebook.com/lilspongebobniga/photos/pb.146178402420991.-2207520000.1462658145./206199616418869/?type=3&theater)
+
+![Squid Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+
+![Squid Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/squidward.png)
+
+Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again.
+
+Team -
 
