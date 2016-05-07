@@ -3,5 +3,6 @@
 2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
+
 3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
 + [One Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/One-Player-Mode)
