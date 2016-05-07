@@ -1,6 +1,8 @@
 ![The Abyss](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Bruce-Wanye-Batman/The_Abyss.png)
 
-"The night is always darkest just before the dawn. And I promise you, the dawn is coming." - Harvey Dent
+Source - [Batman Hush Graphic Novel](http://dc.wikia.com/wiki/Batman:_Hush)
+
+"The night is always darkest just before the dawn. And I promise you, the dawn is coming." - Harvey Dent (In the movie The Dark Knight)
 
 ![Batman Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
