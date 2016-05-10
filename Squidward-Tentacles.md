@@ -13,3 +13,7 @@ Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as
 Team -
 
 Squidward uses only Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon.
+
+Defeating Squidward allows you to unlock the following Pokemon -
+
+["chingling", "stunky", "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"]
