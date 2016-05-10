@@ -11,5 +11,6 @@ Source - [Batman Hush Graphic Novel](http://dc.wikia.com/wiki/Batman:_Hush)
 Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman). He makes an appearance in this game mainly using bat related/Dark type Pokemon.
 
 
-Defeating Batman allows you to unlock -
+Defeating Neji allows you to unlock the following Pokemon - 
+
 ["snorunt", "glalie", "spheal", "sealeo", "walrein", "clamperl", "huntail", "gorebyss", "relicanth", "luvdisc", "bagon", "shelgon", "salamence", "beldum", "metang", "metagross", "regirock", "regice", "registeel", "latias", "latios", "kyogre", "groudon", "rayquaza"]
