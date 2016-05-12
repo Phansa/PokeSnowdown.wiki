@@ -9,6 +9,7 @@
 ![Squid Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/squidward.png)
 
 Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
+
 ![Squidward's Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Squidward-Tentacles/Squidward's%20Team.png)
 
 Team (from left to right) - 
