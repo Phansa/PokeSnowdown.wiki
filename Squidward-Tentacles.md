@@ -9,14 +9,14 @@
 ![Squid Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/squidward.png)
 
 Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
-
-Team -
 ![Squidward's Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Squidward-Tentacles/Squidward's%20Team.png)
-Team -
-<br>
 
-Squidward uses only Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon.
+Team (from left to right) - 
+<br>
+[Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison), [Octillery](http://www.serebii.net/pokedex-xy/224.shtml) (Water) and [Malamar](http://www.serebii.net/pokedex-xy/687.shtml) (Dark/Psychic)
+
+Squidward uses mostly Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon. To defeat Malamar you can use a Pokemon that knows a bug type move.
 
 Defeating Squidward allows you to unlock the following Pokemon -
 
-["chingling", "stunky", "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"]
+[["chingling"](http://www.serebii.net/pokedex-xy/433.shtml), "stunky", "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"]
