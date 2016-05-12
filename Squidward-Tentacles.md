@@ -11,6 +11,9 @@
 Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
 
 Team -
+![Squidward's Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Squidward-Tentacles/Squidward's%20Team.png)
+Team -
+<br>
 
 Squidward uses only Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon.
 
