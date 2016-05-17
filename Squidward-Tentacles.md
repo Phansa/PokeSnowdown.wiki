@@ -41,19 +41,28 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Bonsly](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bonsly.gif)
 
 [Mime Jr.](http://www.serebii.net/pokedex-xy/439.shtml) - Psychic/Fairy
+![Mime Jr.](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mimejr.gif)
 
 [Happiny](http://www.serebii.net/pokedex-xy/440.shtml) - Normal
+![Happiny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/happiny.gif)
 
 [Chatot](http://www.serebii.net/pokedex-xy/441.shtml) - Normal/Flying
+![Chatot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chatot.gif)
 
 [Spiritomb](http://www.serebii.net/pokedex-xy/442.shtml) - Ghost/Dark
+![Spiritomb](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spiritomb.gif)
 
 [Gible](http://www.serebii.net/pokedex-xy/443.shtml) - Dragon/Ground
+![Gible](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gible.gif)
 
 [Gabite](http://www.serebii.net/pokedex-xy/444.shtml) - Dragon/Ground
+![Gabite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gabite.gif)
 
-[Garchomp](http://www.serebii.net/pokedex-xy/445.shtml) - Dragon/Ground
+[Garchomp](http://www.serebii.net/pokedex-xy/445.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Ground | Dragon/Ground (Mega Evolution)
+![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
+![Mega Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp-mega.gif)
 
+![Gabite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gabite.gif)
 [Munchlax](http://www.serebii.net/pokedex-xy/446.shtml) - Normal
 
 [Riolu](http://www.serebii.net/pokedex-xy/447.shtml) - Fighting
