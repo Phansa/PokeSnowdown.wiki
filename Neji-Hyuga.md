@@ -1,3 +1,7 @@
+<!---
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+-->
+
 ![Neji_Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji_Portrait.jpg)
 
 "I will protect Lady Hinata at any cost." - Neji
@@ -20,6 +24,8 @@ Team (from left to right) -
 To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
 
 Defeating Neji allows you to unlock the following Pokemon - 
+| Tables        | Are           |
+| ------------- |:-------------:| -----:|
 
 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
 [Espurr](http://www.serebii.net/pokedex-xy/677.shtml)
