@@ -67,11 +67,16 @@ Defeating Squidward allows you to unlock the following Pokemon -
 [Skorupi](http://www.serebii.net/pokedex-xy/451.shtml) - Poison/Bug
 
 [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) - Poison/Dark
+![Drapion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drapion.gif)
 
 [Croagunk](http://www.serebii.net/pokedex-xy/453.shtml) - Poison/Fighting
+![Croagunk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/croagunk.gif)
 
 [Toxicroak](http://www.serebii.net/pokedex-xy/454.shtml) - Poison/Fighting
+![Toxicroak](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/toxicroak.gif)
 
 [Carnivine](http://www.serebii.net/pokedex-xy/455.shtml) - Grass
+![Carnivine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/carnivine.gif)
 
 [Finneon](http://www.serebii.net/pokedex-xy/456.shtml) - Water
+![Finneon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/finneon.gif)
