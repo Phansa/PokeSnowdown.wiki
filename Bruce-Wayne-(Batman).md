@@ -61,7 +61,8 @@ Defeating Batman allows you to unlock the following Pokemon -
 [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
-[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying
+[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+<br>
 ![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
 ![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence-mega.gif)
 
@@ -71,7 +72,8 @@ Defeating Batman allows you to unlock the following Pokemon -
 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
 ![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
-[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic (Mega Evolution)
+<br>
 ![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
 ![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross-mega.gif)
 
