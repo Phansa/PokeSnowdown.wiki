@@ -62,18 +62,23 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
 ![Mega Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp-mega.gif)
 
-![Gabite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gabite.gif)
 [Munchlax](http://www.serebii.net/pokedex-xy/446.shtml) - Normal
+![Munchlax](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/munchlax.gif)
 
 [Riolu](http://www.serebii.net/pokedex-xy/447.shtml) - Fighting
+![Riolu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/riolu.gif)
 
 [Lucario](http://www.serebii.net/pokedex-xy/448.shtml) - Fighting/Steel
+![Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario.gif)
 
 [Hippopotas](http://www.serebii.net/pokedex-xy/449.shtml) - Ground
+![Hippopotas](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippopotas.gif)
 
 [Hippowdon](http://www.serebii.net/pokedex-xy/450.shtml) - Ground
+![Hippowdon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippowdon.gif)
 
 [Skorupi](http://www.serebii.net/pokedex-xy/451.shtml) - Poison/Bug
+![Skorupi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/skorupi.gif)
 
 [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) - Poison/Dark
 ![Drapion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drapion.gif)
