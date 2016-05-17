@@ -29,7 +29,7 @@ Now we will move on to installing the Virtual Machine. Run Virtual Box
 
 ![paint12](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Install-Game-Images/paint12.png)
 
-Rune virtual box and click file -> import appliance
+Run virtual box and click file -> import appliance
 
 ![paint13](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Install-Game-Images/paint13.png)
 ![paint14](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Install-Game-Images/paint14.png)
