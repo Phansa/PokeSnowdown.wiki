@@ -10,8 +10,6 @@
 
 Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
 
-![Squidward's Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Squidward-Tentacles/Squidward's%20Team.png)
-<br>
 ![Tentacruel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacruel.gif)
 ![Octillery](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/octillery.gif)
 ![Malamar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/malamar.gif)
