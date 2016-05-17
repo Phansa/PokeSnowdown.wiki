@@ -57,7 +57,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
 
-[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic (Mega Evolution)
 
 [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
 
