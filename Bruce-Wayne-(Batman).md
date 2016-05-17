@@ -61,7 +61,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
-[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying
 ![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
 ![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence-mega.gif)
 
@@ -71,7 +71,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
 ![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
-[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic (Mega Evolution)
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic
 ![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
 ![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross-mega.gif)
 
@@ -98,6 +98,6 @@ Defeating Batman allows you to unlock the following Pokemon -
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
-[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying 
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
