@@ -24,4 +24,14 @@ Defeating Squidward allows you to unlock the following Pokemon -
 
 [Stunky](http://www.serebii.net/pokedex-xy/434.shtml) - Poison/Dark
 
- "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"
+[Skuntank](http://www.serebii.net/pokedex-xy/435.shtml) - Poison/Dark
+
+[Bronzor](http://www.serebii.net/pokedex-xy/436.shtml) - Steel/Psychic
+
+[Bronzong](http://www.serebii.net/pokedex-xy/437.shtml) - Steel/Psychic
+
+[Bonsly](http://www.serebii.net/pokedex-xy/438.shtml) - Rock
+
+[Mime Jr.](http://www.serebii.net/pokedex-xy/439.shtml) - Psychic/Fairy
+
+"happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"
