@@ -42,13 +42,13 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
 
-[Salamence](http://www.serebii.net/pokedex-xy/373.shtml)(Has Mega Evolution) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution) - Dragon/Flying | Dragon/Flying (Mega Evolution)
 
 [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
 
 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
 
-[Metagross](http://www.serebii.net/pokedex-xy/376.shtml)(Has Mega Evolution) - Steel/Psychic | Steel/Psychic
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution) - Steel/Psychic | Steel/Psychic
 
 [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
 
@@ -60,8 +60,8 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
 
-[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)(Has Primal Evolution) - Water | Water
+[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) (Has Primal Evolution - not in game yet) - Water | Water
 
-[Groudon](http://www.serebii.net/pokedex-xy/383.shtml)(Has Primal Evolution) - Ground | Ground/Fire
+[Groudon](http://www.serebii.net/pokedex-xy/383.shtml) (Has Primal Evolution - not in game yet) - Ground | Ground/Fire
 
-[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)(Has Mega Evolution) - Dragon/Flying | Dragon/Flying
+[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Has Mega Evolution) - Dragon/Flying | Dragon/Flying
