@@ -27,12 +27,16 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Stunky](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/stunky.gif)
 
 [Skuntank](http://www.serebii.net/pokedex-xy/435.shtml) - Poison/Dark
+![Skuntank](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/skuntank.gif)
 
 [Bronzor](http://www.serebii.net/pokedex-xy/436.shtml) - Steel/Psychic
+![Bronzor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bronzor.gif)
 
 [Bronzong](http://www.serebii.net/pokedex-xy/437.shtml) - Steel/Psychic
+![Bronzong](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bronzong.gif)
 
 [Bonsly](http://www.serebii.net/pokedex-xy/438.shtml) - Rock
+![Bonsly](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bonsly.gif)
 
 [Mime Jr.](http://www.serebii.net/pokedex-xy/439.shtml) - Psychic/Fairy
 
