@@ -1,1 +1,1 @@
-In this mode you or a friend can battle it out locally. 
+In this mode you or a friend can battle it out locally and take turns inputting commands when it's your turn.
