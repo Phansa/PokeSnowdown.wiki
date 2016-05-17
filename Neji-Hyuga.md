@@ -25,8 +25,8 @@ To defeat him it would be wise to bring along Psychic or Flying type Pokemon, bu
 
 Defeating Neji allows you to unlock the following Pokemon - 
 <br>
-| Pokemon| Type|
-| ------------- |:-------------:| -----:|
+|Pokemon|Type|
+| ------------- |:-------------:|
 |[Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)|Type|
 
 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
