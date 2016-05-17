@@ -92,8 +92,8 @@ Defeating Neji allows you to unlock the following Pokemon -
 [Tyrunt](http://www.serebii.net/pokedex-xy/696.shtml) - Rock/Dragon
 ![Tyrunt](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/tyrunt.gif)
 
-[Tyrantum](http://www.serebii.net/pokedex-xy/697.shtml) - Rock/Dragon
-![Tyrantum](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/tyrantum.gif)
+[Tyrantrum](http://www.serebii.net/pokedex-xy/697.shtml) - Rock/Dragon
+![Tyrantrum](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/tyrantrum.gif)
 
 [Amaura](http://www.serebii.net/pokedex-xy/698.shtml) - Rock/Ice
 ![Amaura](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/amaura.gif)
@@ -153,6 +153,7 @@ Defeating Neji allows you to unlock the following Pokemon -
 ![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/zygarde.gif)
 
 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy (Mega Evolution)
+<br>
 ![Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie.gif)
 ![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie-mega.gif)
 
