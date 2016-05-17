@@ -106,7 +106,7 @@ Defeating Neji allows you to unlock the following Pokemon:
 
 [Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) - Dragon/Ground
 
-[Diancie](http://www.serebii.net/pokedex-xy/719.shtml) - Rock/Fairy
+[Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy
 
 [Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) - Psychic/Dark
 
