@@ -24,8 +24,8 @@ Team (from left to right) -
 
 To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
 
-Defeating Neji allows you to unlock the following Pokemon - 
-<br>
+Defeating Neji allows you to unlock the following Pokemon:
+
 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
 
 [Espurr](http://www.serebii.net/pokedex-xy/677.shtml)
@@ -64,4 +64,50 @@ Defeating Neji allows you to unlock the following Pokemon -
 
 [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml)
 
-"tyrunt", "tyrantum", "amaura", "aurorus", "sylveon", "hawlucha", "dedenne", "carbink", "goomy", "sliggoo", "goodra", "klefki", "phantump", "trevenant", "bergmite", "avalugg", "noibat", "noiverne", "xerneas", "yveltal", "zygarde", "diancie", "hoopa", "volcanion"]
+[Tyrunt](http://www.serebii.net/pokedex-xy/696.shtml) - Rock/Dragon
+
+[Tyrantum](http://www.serebii.net/pokedex-xy/697.shtml) - Rock/Dragon
+
+[Amaura](http://www.serebii.net/pokedex-xy/698.shtml) - Rock/Ice
+
+[Aurorus](http://www.serebii.net/pokedex-xy/699.shtml) - Rock/Ice
+
+[Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) - Fairy
+
+[Hawlucha](http://www.serebii.net/pokedex-xy/701.shtml) - Fighting/Flying
+
+[Dedenne](http://www.serebii.net/pokedex-xy/702.shtml) - Electric/Fairy
+
+[Carbink](http://www.serebii.net/pokedex-xy/703.shtml) - Rock/Fairy
+
+[Goomy](http://www.serebii.net/pokedex-xy/704.shtml) - Dragon
+
+[Sliggoo](http://www.serebii.net/pokedex-xy/705.shtml) - Dragon
+
+[Goodra](http://www.serebii.net/pokedex-xy/706.shtml) - Dragon
+
+[Klefki](http://www.serebii.net/pokedex-xy/707.shtml) - Steel/Fairy
+
+[Phantump](http://www.serebii.net/pokedex-xy/708.shtml) - Ghost/Grass
+
+[Trevenant](http://www.serebii.net/pokedex-xy/709.shtml) - Ghost/Grass
+
+[Bergmite](http://www.serebii.net/pokedex-xy/712.shtml) - Ice
+
+[Avalugg](http://www.serebii.net/pokedex-xy/713.shtml) - Ice
+
+[Noibat](http://www.serebii.net/pokedex-xy/714.shtml) - Flying/Dragon
+
+[Noivern](http://www.serebii.net/pokedex-xy/715.shtml) - Flying/Dragon
+
+[Xerneas](http://www.serebii.net/pokedex-xy/716.shtml) - Fairy
+
+[Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
+
+[Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) - Dragon/Ground
+
+[Diancie](http://www.serebii.net/pokedex-xy/719.shtml) - Rock/Fairy
+
+[Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) - Psychic/Dark
+
+[Volcanion](http://www.serebii.net/pokedex-xy/721.shtml) - Fire/Water
