@@ -1,0 +1,1 @@
+In what is truly a feat of current times, we have implemented a mode where the CPU can battle against itself and you can spectate. The only option for this mode is random battle, so the CPU will be using two completely randomized teams to battle itself.
