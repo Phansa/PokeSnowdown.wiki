@@ -144,12 +144,15 @@ Defeating Neji allows you to unlock the following Pokemon -
 ![Noivern](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/noivern.gif)
 
 [Xerneas](http://www.serebii.net/pokedex-xy/716.shtml) - Fairy
+<br>
 ![Xerneas](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/xerneas.gif)
 
 [Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
+<br>
 ![Yveltal](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/yveltal.gif)
 
 [Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) - Dragon/Ground
+<br>
 ![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/zygarde.gif)
 
 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy (Mega Evolution)
