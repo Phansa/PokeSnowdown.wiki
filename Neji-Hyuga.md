@@ -24,8 +24,10 @@ Team (from left to right) -
 To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats!
 
 Defeating Neji allows you to unlock the following Pokemon - 
-| Tables        | Are           |
+<br>
+| Pokemon| Type|
 | ------------- |:-------------:| -----:|
+|[Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)|Type|
 
 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
 [Espurr](http://www.serebii.net/pokedex-xy/677.shtml)
