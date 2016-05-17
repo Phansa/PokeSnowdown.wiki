@@ -18,4 +18,50 @@ Thunder Type Pokemon will defeat his flying type Pokemon, however you may want t
 
 Defeating Batman allows you to unlock the following Pokemon - 
 
-["snorunt", "glalie", "spheal", "sealeo", "walrein", "clamperl", "huntail", "gorebyss", "relicanth", "luvdisc", "bagon", "shelgon", "salamence", "beldum", "metang", "metagross", "regirock", "regice", "registeel", "latias", "latios", "kyogre", "groudon", "rayquaza"]
+[Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
+
+[Glalie](http://www.serebii.net/pokedex-xy/362.shtml) - Ice
+
+[Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
+
+[Sealeo](http://www.serebii.net/pokedex-xy/364.shtml) - Ice/Water
+
+[Walrein](http://www.serebii.net/pokedex-xy/365.shtml) - Ice/Water
+
+[Clamperl](http://www.serebii.net/pokedex-xy/366.shtml) - Water
+
+[Huntail](http://www.serebii.net/pokedex-xy/367.shtml) - Water
+
+[Gorebyss](http://www.serebii.net/pokedex-xy/368.shtml) - Water
+
+[Relicanth](http://www.serebii.net/pokedex-xy/369.shtml) - Water/Rock
+
+[Luvdisc](http://www.serebii.net/pokedex-xy/370.shtml) - Water
+
+[Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
+
+[Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
+
+[Salamence](http://www.serebii.net/pokedex-xy/373.shtml)(Has Mega Evolution) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+
+[Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
+
+[Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
+
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml)(Has Mega Evolution) - Steel/Psychic | Steel/Psychic
+
+[Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
+
+[Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
+
+[Registeel](http://www.serebii.net/pokedex-xy/379.shtml) - Steel
+
+[Latias](http://www.serebii.net/pokedex-xy/380.shtml) - Dragon/Psychic
+
+[Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
+
+[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)(Has Primal Evolution) - Water | Water
+
+[Groudon](http://www.serebii.net/pokedex-xy/383.shtml)(Has Primal Evolution) - Ground | Ground/Fire
+
+[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)(Has Mega Evolution) - Dragon/Flying | Dragon/Flying
