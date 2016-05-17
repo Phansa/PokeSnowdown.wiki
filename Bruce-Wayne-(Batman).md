@@ -9,7 +9,13 @@ Source - [Batman Hush Graphic Novel](http://dc.wikia.com/wiki/Batman:_Hush)
 ![Batman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/batman.png)
 
 Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman). He makes an appearance in this game mainly using bat related/Dark type Pokemon.
-![Batman's Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Bruce-Wanye-Batman/Batman's%20Team.png)
+![Crobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crobat.gif)
+![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
+![Umbreon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/umbreon.gif)
+![Swoobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/swoobat.gif)
+![Noivern](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/noivern.gif)
+![Gliscor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gliscor.gif)
+
 Team (from left to right) - 
 <br>
 [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) (Poison/Flying), [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel), [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark), [Swoobat](http://www.serebii.net/pokedex-xy/528.shtml) (Psychic/Flying), [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) (Flying/Dragon) and [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) (Ground/Flying).
