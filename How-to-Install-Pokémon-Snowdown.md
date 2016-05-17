@@ -1,4 +1,4 @@
-This is simply a guide copied from the main program directory. The most updated version of this guide will be in the main program directory, however I will try to keep this version update as well.
+This will become the new most update to version of this guide.
 
 <center> <h1>How to Install Pokémon Snowdown </h1> </center>
 <center> <h1>By Adeet Phanse</h1> </center>
