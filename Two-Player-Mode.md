@@ -1,0 +1,1 @@
+In this mode you or a friend can battle it out locally. 
