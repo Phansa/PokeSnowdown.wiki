@@ -33,16 +33,22 @@ To defeat him it would be wise to bring along Psychic or Flying type Pokemon, bu
 Defeating Neji allows you to unlock the following Pokemon -
 
 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)- Normal
+![Furfrou](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/furfrou.gif)
 
 [Espurr](http://www.serebii.net/pokedex-xy/677.shtml) - Psychic
+![Espurr](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/espurr.gif)
 
 [Honedge](http://www.serebii.net/pokedex-xy/679.shtml)- Steel/Ghost
+![Honedge](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/honedge.gif)
 
 [Doublade](http://www.serebii.net/pokedex-xy/680.shtml) - Steel/Ghost
+![Doublade](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/doublade.gif)
 
 [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml) - Steel/Ghost
+![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/aegislash.gif)
 
 [Spritzee](http://www.serebii.net/pokedex-xy/682.shtml) - Fairy
+![Spritzee](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/spritzee.gif)
 
 [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) - Fairy
 
