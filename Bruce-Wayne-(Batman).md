@@ -62,27 +62,42 @@ Defeating Batman allows you to unlock the following Pokemon -
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
 [Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
-![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamance.gif)
-![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mega-salamance.gif)
+![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
+![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mega-salamence.gif)
 
 [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
+![Beldum](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beldum.gif)
 
 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
+![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
 [Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic (Mega Evolution)
+![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
+![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mega-metagross.gif)
 
 [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
+![Regirock](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regirock.gif)
 
 [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
+![Regice](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regice.gif)
 
 [Registeel](http://www.serebii.net/pokedex-xy/379.shtml) - Steel
+![Registeel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/registeel.gif)
 
 [Latias](http://www.serebii.net/pokedex-xy/380.shtml) - Dragon/Psychic
+![Latias](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latias.gif)
 
 [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
+![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
 [Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) (Has Primal Evolution - Not in game yet) - Water | Water (Primal Evolution)
+![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
+![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
 [Groudon](http://www.serebii.net/pokedex-xy/383.shtml) (Has Primal Evolution - Not in game yet) - Ground | Ground/Fire (Primal Evolution)
+![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
+![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
 [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
+![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mega-rayquaza.gif)
