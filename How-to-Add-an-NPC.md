@@ -1,0 +1,1 @@
+This is simply a guide copied from the main program directory:
