@@ -51,32 +51,46 @@ Defeating Neji allows you to unlock the following Pokemon -
 ![Spritzee](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/spritzee.gif)
 
 [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) - Fairy
+![Aromatisse](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/aromatisse.gif)
 
 [Swirlix](http://www.serebii.net/pokedex-xy/684.shtml) - Fairy
+![Swirlix](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/swirlix.gif)
 
 [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) - Fairy
+![Slurpuff](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/slurpuff.gif)
 
 [Inkay](http://www.serebii.net/pokedex-xy/686.shtml) - Dark/Psychic
+![Inkay](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/inkay.gif)
 
 [Malamar](http://www.serebii.net/pokedex-xy/687.shtml) - Dark/Psychic
+![Malamar](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/malamar.gif)
 
 [Binacle](http://www.serebii.net/pokedex-xy/688.shtml) - Rock/Water
+![Binacle](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/binacle.gif)
 
 [Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml) - Rock/Water
+![Barbaracle](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/barbaracle.gif)
 
 [Skrelp](http://www.serebii.net/pokedex-xy/690.shtml) - Poison/Water
+![Skrelp](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/skrelp.gif)
 
 [Dragalge](http://www.serebii.net/pokedex-xy/691.shtml) - Poison/Dragon
+![Dragalge](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/dragalge.gif)
 
 [Clauncher](http://www.serebii.net/pokedex-xy/692.shtml) - Water
+![Clauncher](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/clauncher.gif)
 
 [Clawitzer](http://www.serebii.net/pokedex-xy/693.shtml) - Water
+![Clawitzer](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/clawitzer.gif)
 
 [Helioptile](http://www.serebii.net/pokedex-xy/694.shtml)- Electric/Normal
+![Helioptile](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/helioptile.gif)
 
 [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) - Electric/Normal
+![Heliolisk](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/heliolisk.gif)
 
 [Tyrunt](http://www.serebii.net/pokedex-xy/696.shtml) - Rock/Dragon
+![Tyrunt](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/tyrunt.gif)
 
 [Tyrantum](http://www.serebii.net/pokedex-xy/697.shtml) - Rock/Dragon
 
