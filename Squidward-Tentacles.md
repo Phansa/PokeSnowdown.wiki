@@ -59,6 +59,7 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Gabite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gabite.gif)
 
 [Garchomp](http://www.serebii.net/pokedex-xy/445.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Ground | Dragon/Ground (Mega Evolution)
+<br>
 ![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
 ![Mega Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp-mega.gif)
 
