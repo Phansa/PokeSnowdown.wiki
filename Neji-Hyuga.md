@@ -21,6 +21,23 @@ To defeat him it would be wise to bring along Psychic or Flying type Pokemon, bu
 
 Defeating Neji allows you to unlock the following Pokemon - 
 
-["Furfrou"](http://www.serebii.net/pokedex-xy/676.shtml)
-["Espurr"](http://www.serebii.net/pokedex-xy/677.shtml)
-["Honedge"](http://www.serebii.net/pokedex-xy/679.shtml), ["doublade"](http://www.serebii.net/pokedex-xy/680.shtml), ["aegislash"](http://www.serebii.net/pokedex-xy/681.shtml), ["spritzee"](http://www.serebii.net/pokedex-xy/682.shtml), ["aromatisse"](http://www.serebii.net/pokedex-xy/683.shtml), ["swirlix"](http://www.serebii.net/pokedex-xy/684.shtml), ["slurpuff"](http://www.serebii.net/pokedex-xy/685.shtml), ["inkay"](http://www.serebii.net/pokedex-xy/686.shtml), ["malamar"](http://www.serebii.net/pokedex-xy/687.shtml), ["binacle"](http://www.serebii.net/pokedex-xy/688.shtml), "barbaracle", "skrelp", "dragalge", "clauncher", "clawitzer", "helioptile", "heliolisk", "tyrunt", "tyrantum", "amaura", "aurorus", "sylveon", "hawlucha", "dedenne", "carbink", "goomy", "sliggoo", "goodra", "klefki", "phantump", "trevenant", "bergmite", "avalugg", "noibat", "noiverne", "xerneas", "yveltal", "zygarde", "diancie", "hoopa", "volcanion"]
+[Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
+[Espurr](http://www.serebii.net/pokedex-xy/677.shtml)
+[Honedge](http://www.serebii.net/pokedex-xy/679.shtml)
+[Doublade](http://www.serebii.net/pokedex-xy/680.shtml)
+[Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
+[Spritzee](http://www.serebii.net/pokedex-xy/682.shtml)
+[Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml)
+[Swirlix](http://www.serebii.net/pokedex-xy/684.shtml)
+[Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml)
+[Inkay](http://www.serebii.net/pokedex-xy/686.shtml)
+[Malamar](http://www.serebii.net/pokedex-xy/687.shtml)
+[Binacle](http://www.serebii.net/pokedex-xy/688.shtml)
+[Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml
+[Skrelp](http://www.serebii.net/pokedex-xy/690.shtml
+[Dragalge](http://www.serebii.net/pokedex-xy/691.shtml)
+[Clauncher](http://www.serebii.net/pokedex-xy/692.shtml)
+[Clawitzer](http://www.serebii.net/pokedex-xy/693.shtml)
+[Helioptile](http://www.serebii.net/pokedex-xy/694.shtml)
+[Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml)
+"tyrunt", "tyrantum", "amaura", "aurorus", "sylveon", "hawlucha", "dedenne", "carbink", "goomy", "sliggoo", "goodra", "klefki", "phantump", "trevenant", "bergmite", "avalugg", "noibat", "noiverne", "xerneas", "yveltal", "zygarde", "diancie", "hoopa", "volcanion"]
