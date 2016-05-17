@@ -1,6 +1,6 @@
 ![Squidward Meme](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Squidward-Tentacles/squidward%20meme.jpg)
 
-"They see me rollin', they hatin'" - Squidward Tentacles
+"They see me rollin', they hatin'." - Squidward Tentacles
 
 (Source - https://www.facebook.com/lilspongebobniga/photos/pb.146178402420991.-2207520000.1462658145./206199616418869/?type=3&theater)
 
