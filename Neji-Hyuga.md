@@ -1,6 +1,7 @@
 <!---
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 Decide how to display this data later.
+Old Team -  ![Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji's%20Team.png)
 -->
 
 ![Neji_Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji_Portrait.jpg)
@@ -16,7 +17,12 @@ Decide how to display this data later.
 
 A skilled ninja from Konohagakure and a member of Hyuga clan, [Neji](http://naruto.wikia.com/wiki/Neji_Hy%C5%ABga) makes his appearance in this game as martial artist which is reflected in his fierce Fighting type Pokemon. 
 
-![Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji's%20Team.png)
+![Hitmonchan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hitmonchan.gif)
+![Machamp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/machamp.gif)
+![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
+![Mega-Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
+![Mega-Medicham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/medicham-mega.gif)
+
 
 Team (from left to right) -
 <br>
