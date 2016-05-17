@@ -20,4 +20,6 @@ Squidward uses mostly Water type Pokemon so he should be easy to defeat by using
 
 Defeating Squidward allows you to unlock the following Pokemon -
 
-[["chingling"](http://www.serebii.net/pokedex-xy/433.shtml), "stunky", "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"]
+[Chingling](http://www.serebii.net/pokedex-xy/433.shtml)
+
+ "stunky", "skuntank", "bronzor", "bronzong", "bonsly", "mime-jr", "happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"
