@@ -32,24 +32,34 @@ Defeating Batman allows you to unlock the following Pokemon -
 ![Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie.gif)
 
 [Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
+![Spheal](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spheal.gif)
 
 [Sealeo](http://www.serebii.net/pokedex-xy/364.shtml) - Ice/Water
+![Sealeo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sealeo.gif)
 
 [Walrein](http://www.serebii.net/pokedex-xy/365.shtml) - Ice/Water
+![Walrein](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/walrein.gif)
 
 [Clamperl](http://www.serebii.net/pokedex-xy/366.shtml) - Water
+![Clamperl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clamperl.gif)
 
 [Huntail](http://www.serebii.net/pokedex-xy/367.shtml) - Water
+![Huntail](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/huntail.gif)
 
 [Gorebyss](http://www.serebii.net/pokedex-xy/368.shtml) - Water
+![Gorebyss](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gorebyss.gif)
 
 [Relicanth](http://www.serebii.net/pokedex-xy/369.shtml) - Water/Rock
+![Relicanth](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/relicanth.gif)
 
 [Luvdisc](http://www.serebii.net/pokedex-xy/370.shtml) - Water
+![Luvdisc](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/luvdisc.gif)
 
 [Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
+![Bagon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bagon.gif)
 
 [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
+![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
 [Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
 
