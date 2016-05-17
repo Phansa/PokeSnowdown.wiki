@@ -23,7 +23,7 @@ Team (from left to right) -
 
 Thunder Type Pokemon will defeat his flying type Pokemon, however you may want to bring a Pokemon that knows an Ice type move to defeat Gliscor and a Pokemon that knows a Fighting type move to defeat Bisharp.
 
-Defeating Batman allows you to unlock the following Pokemon (Please note the second type separated by a | is that of a Pokemon's Mega/Primal Evolution)- 
+Defeating Batman allows you to unlock the following Pokemon - 
 
 [Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
 ![Snorunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorunt.gif)
@@ -90,11 +90,13 @@ Defeating Batman allows you to unlock the following Pokemon (Please note the sec
 [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
-[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) (Has Primal Evolution - Not in game yet) - Water | Water
+[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) (Has Primal Evolution - Not in game yet) - Water | Water (Primal Evolution)
+<br>
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-[Groudon](http://www.serebii.net/pokedex-xy/383.shtml) (Has Primal Evolution - Not in game yet) - Ground | Ground/Fire 
+[Groudon](http://www.serebii.net/pokedex-xy/383.shtml) (Has Primal Evolution - Not in game yet) - Ground | Ground/Fire (Primal Evolution)
+<br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
