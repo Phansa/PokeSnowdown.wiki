@@ -24,6 +24,7 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Chingling](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chingling.gif)
 
 [Stunky](http://www.serebii.net/pokedex-xy/434.shtml) - Poison/Dark
+![Stunky](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/stunky.gif)
 
 [Skuntank](http://www.serebii.net/pokedex-xy/435.shtml) - Poison/Dark
 
