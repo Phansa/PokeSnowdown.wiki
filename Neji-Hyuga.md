@@ -26,43 +26,43 @@ To defeat him it would be wise to bring along Psychic or Flying type Pokemon, bu
 
 Defeating Neji allows you to unlock the following Pokemon:
 
-[Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)
+[Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)- Normal
 
-[Espurr](http://www.serebii.net/pokedex-xy/677.shtml)
+[Espurr](http://www.serebii.net/pokedex-xy/677.shtml) - Psychic
 
-[Honedge](http://www.serebii.net/pokedex-xy/679.shtml)
+[Honedge](http://www.serebii.net/pokedex-xy/679.shtml)- Steel/Ghost
 
-[Doublade](http://www.serebii.net/pokedex-xy/680.shtml)
+[Doublade](http://www.serebii.net/pokedex-xy/680.shtml) - Steel/Ghost
 
-[Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
+[Aegislash](http://www.serebii.net/pokedex-xy/681.shtml) - Steel/Ghost
 
-[Spritzee](http://www.serebii.net/pokedex-xy/682.shtml)
+[Spritzee](http://www.serebii.net/pokedex-xy/682.shtml) - Fairy
 
-[Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml)
+[Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) - Fairy
 
-[Swirlix](http://www.serebii.net/pokedex-xy/684.shtml)
+[Swirlix](http://www.serebii.net/pokedex-xy/684.shtml) - Fairy
 
-[Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml)
+[Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) - Fairy
 
-[Inkay](http://www.serebii.net/pokedex-xy/686.shtml)
+[Inkay](http://www.serebii.net/pokedex-xy/686.shtml) - Dark/Psychic
 
-[Malamar](http://www.serebii.net/pokedex-xy/687.shtml)
+[Malamar](http://www.serebii.net/pokedex-xy/687.shtml) - Dark/Psychic
 
-[Binacle](http://www.serebii.net/pokedex-xy/688.shtml)
+[Binacle](http://www.serebii.net/pokedex-xy/688.shtml) - Rock/Water
 
-[Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml)
+[Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml) - Rock/Water
 
-[Skrelp](http://www.serebii.net/pokedex-xy/690.shtml)
+[Skrelp](http://www.serebii.net/pokedex-xy/690.shtml) - Poison/Water
 
-[Dragalge](http://www.serebii.net/pokedex-xy/691.shtml)
+[Dragalge](http://www.serebii.net/pokedex-xy/691.shtml) - Poison/Dragon
 
-[Clauncher](http://www.serebii.net/pokedex-xy/692.shtml)
+[Clauncher](http://www.serebii.net/pokedex-xy/692.shtml) - Water
 
-[Clawitzer](http://www.serebii.net/pokedex-xy/693.shtml)
+[Clawitzer](http://www.serebii.net/pokedex-xy/693.shtml) - Water
 
-[Helioptile](http://www.serebii.net/pokedex-xy/694.shtml)
+[Helioptile](http://www.serebii.net/pokedex-xy/694.shtml)- Electric/Normal
 
-[Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml)
+[Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) - Electric/Normal
 
 [Tyrunt](http://www.serebii.net/pokedex-xy/696.shtml) - Rock/Dragon
 
