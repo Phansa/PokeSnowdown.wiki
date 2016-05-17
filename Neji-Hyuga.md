@@ -5,7 +5,7 @@ Decide how to display this data later.
 
 ![Neji_Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/NPCS/Neji-Hyuga/Neji_Portrait.jpg)
 
-"I will protect Lady Hinata at any cost." - Neji
+"I will protect Lady Hinata at any cost." - Neji Hyuga
 
 (Source http://comicvine.gamespot.com/forums/battles-7/neji-hyuga-vs-sasuke-uchiha-chunin-exams-1602240/)
 
