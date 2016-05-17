@@ -34,4 +34,36 @@ Defeating Squidward allows you to unlock the following Pokemon -
 
 [Mime Jr.](http://www.serebii.net/pokedex-xy/439.shtml) - Psychic/Fairy
 
-"happiny", "chatot", "spiritomb", "gible", "gabite", "garchomp", "munchlax", "riolu", "lucario", "hippopotas", "hippowdon", "skorupi", "drapion", "croagunk", "toxicroak", "carnivine", "finneon"
+[Happiny](http://www.serebii.net/pokedex-xy/440.shtml) - Normal
+
+[Chatot](http://www.serebii.net/pokedex-xy/441.shtml) - Normal/Flying
+
+[Spiritomb](http://www.serebii.net/pokedex-xy/442.shtml) - Ghost/Dark
+
+[Gible](http://www.serebii.net/pokedex-xy/443.shtml) - Dragon/Ground
+
+[Gabite](http://www.serebii.net/pokedex-xy/444.shtml) - Dragon/Ground
+
+[Garchomp](http://www.serebii.net/pokedex-xy/445.shtml) - Dragon/Ground
+
+[Munchlax](http://www.serebii.net/pokedex-xy/446.shtml) - Normal
+
+[Riolu](http://www.serebii.net/pokedex-xy/447.shtml) - Fighting
+
+[Lucario](http://www.serebii.net/pokedex-xy/448.shtml) - Fighting/Steel
+
+[Hippopotas](http://www.serebii.net/pokedex-xy/449.shtml) - Ground
+
+[Hippowdon](http://www.serebii.net/pokedex-xy/450.shtml) - Ground
+
+[Skorupi](http://www.serebii.net/pokedex-xy/451.shtml) - Poison/Bug
+
+[Drapion](http://www.serebii.net/pokedex-xy/452.shtml) - Poison/Dark
+
+[Croagunk](http://www.serebii.net/pokedex-xy/453.shtml) - Poison/Fighting
+
+[Toxicroak](http://www.serebii.net/pokedex-xy/454.shtml) - Poison/Fighting
+
+[Carnivine](http://www.serebii.net/pokedex-xy/455.shtml) - Grass
+
+[Finneon](http://www.serebii.net/pokedex-xy/456.shtml) - Water
