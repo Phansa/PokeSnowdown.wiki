@@ -1,0 +1,1 @@
+Here you will find instructional guide on how to work on this game. In the future all instructional guides will be put in this wiki instead of the Documentation folder.
