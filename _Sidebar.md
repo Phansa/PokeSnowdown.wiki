@@ -15,3 +15,5 @@
 5.[Instructional Guides](https://github.com/Phansa/PokeSnowdown/wiki/Instructional-Guides)
 + [How to Add an NPC](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-NPC)
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
+
+6.[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
