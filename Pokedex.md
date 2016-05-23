@@ -4,7 +4,7 @@
 
 In this sub-wiki you will find a list of all the Pokemon unlock able in the game, and the trainers you need to fight in order to unlock them. On this page you will find them all in alphabetical order, however you can also find them all in Pokedex order on the other pages of this section.
 
-\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)
+#\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)
 
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 
@@ -14,7 +14,7 @@ Unlocked by Jason
 
 ![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
 
-\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml)
+#\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml)
 
 ![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
@@ -22,7 +22,7 @@ Unlocked by Bug Catcher
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)
+#\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)
 
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
 
@@ -32,7 +32,7 @@ Unlocked by Hinata
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
-\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
+#\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
@@ -40,7 +40,7 @@ Unlocked by Dan
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
+#\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
 
 ![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
 
