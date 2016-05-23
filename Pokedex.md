@@ -17,3 +17,13 @@ Unlocked by Jason
 Unlocked by Bug Catcher
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
+
+\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)
+
+![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
+
+![Absol Mega](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
+
+Unlocked by Hinata
+
+![Hintata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
