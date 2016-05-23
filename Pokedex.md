@@ -46,4 +46,4 @@ Unlocked by Dan
 
 Unlocked by [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
-![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif
+![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
