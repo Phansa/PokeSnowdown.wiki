@@ -9,3 +9,11 @@ In this sub-wiki you will find a list of all the Pokemon unlock able in the game
 Unlocked by Jason
 
 ![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
+
+#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml)
+
+![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
+
+Unlocked by Bug Catcher
+
+![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
