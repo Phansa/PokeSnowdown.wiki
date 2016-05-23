@@ -1,3 +1,7 @@
+<!---
+ *Note once all these trainer pages have been made, go back and update the trainer names with links to them.
+-->
+
 In this sub-wiki you will find a list of all the Pokemon unlock able in the game, and the trainers you need to fight in order to unlock them. On this page you will find them all in alphabetical order, however you can also find them all in Pokedex order on the other pages of this section.
 
 \#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)
@@ -26,4 +30,12 @@ Unlocked by Bug Catcher
 
 Unlocked by Hinata
 
-![Hintata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
+![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
+
+\#617 - Accelgor - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
+
+![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
+
+Unlocked by Dan
+
+![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
