@@ -32,7 +32,7 @@ Unlocked by Hinata
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
-\#617 - Accelgor - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
+\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
