@@ -39,3 +39,11 @@ Unlocked by Hinata
 Unlocked by Dan
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
+
+\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
+
+![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
+
+Unlocked by [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+
+![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif
