@@ -17,4 +17,4 @@
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
 
 6.[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
-+[#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
++ [#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
