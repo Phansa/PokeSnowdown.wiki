@@ -7,4 +7,5 @@ In this sub-wiki you will find a list of all the Pokemon unlock able in the game
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
 Unlocked by Jason
+
 ![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
