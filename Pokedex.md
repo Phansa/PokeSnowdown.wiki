@@ -26,7 +26,7 @@ Unlocked by Bug Catcher
 
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
 
-![Absol Mega](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
+![Mega-Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 
 Unlocked by Hinata
 
@@ -47,3 +47,13 @@ Unlocked by Dan
 Unlocked by [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+
+#\#142 - [Arodactyl](http://www.serebii.net/pokedex-xy/142.shtml)
+
+![Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl.gif)
+
+![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
+
+Unlocked by Falkner
+
+![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
