@@ -12,7 +12,7 @@ Unlocked by Jason
 
 #063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml)
 
-![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
+![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
 Unlocked by Bug Catcher
 
