@@ -10,7 +10,7 @@ In this sub-wiki you will find a list of all the Pokemon unlock able in the game
 
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
-Unlocked by Jason
+Unlocked by defeating Jason
 
 ![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
 
@@ -18,7 +18,7 @@ Unlocked by Jason
 
 ![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
-Unlocked by Bug Catcher
+Unlocked by defeating Bug Catcher
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
@@ -28,7 +28,7 @@ Unlocked by Bug Catcher
 
 ![Mega-Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 
-Unlocked by Hinata
+Unlocked by defeating Hinata
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
@@ -36,7 +36,7 @@ Unlocked by Hinata
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
-Unlocked by Dan
+Unlocked by defeating Dan
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
@@ -44,7 +44,7 @@ Unlocked by Dan
 
 ![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
 
-Unlocked by [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
@@ -54,6 +54,6 @@ Unlocked by [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
 
-Unlocked by Falkner
+Unlocked by defeating Falkner
 
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
