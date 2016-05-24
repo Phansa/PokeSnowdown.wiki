@@ -25,7 +25,7 @@ Thunder Type Pokemon will defeat his flying type Pokemon, however you may want t
 
 Defeating Batman allows you to unlock the following Pokemon - 
 
-[Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
+#\#361 [Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
 <br>
 ![Snorunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorunt.gif)
 
