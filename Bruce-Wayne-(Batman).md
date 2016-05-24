@@ -73,7 +73,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
-[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying (Mega Evolution)
+[Salamence](http://www.serebii.net/pokedex-xy/373.shtml) Dragon/Flying | Dragon/Flying
 <br>
 ![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
 ![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence-mega.gif)
@@ -86,7 +86,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
-[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) (Has Mega Evolution - Give it the item MegaStone) - Steel/Psychic | Steel/Psychic (Mega Evolution)
+[Metagross](http://www.serebii.net/pokedex-xy/376.shtml) Steel/Psychic | Steel/Psychic
 <br>
 ![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
 ![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross-mega.gif)
@@ -111,17 +111,17 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
-[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) (Has Primal Evolution - Not in game yet) - Water | Water (Primal Evolution)
+[Kyogre](http://www.serebii.net/pokedex-xy/382.shtml) Water | Water
 <br>
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-[Groudon](http://www.serebii.net/pokedex-xy/383.shtml) (Has Primal Evolution - Not in game yet) - Ground | Ground/Fire (Primal Evolution)
+[Groudon](http://www.serebii.net/pokedex-xy/383.shtml) Ground | Ground/Fire
 <br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
-[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Has Mega Evolution - Give it the item MegaStone) - Dragon/Flying | Dragon/Flying 
+[Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) Dragon/Flying | Dragon/Flying 
 <br>
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
