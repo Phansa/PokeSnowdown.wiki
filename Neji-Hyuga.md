@@ -200,7 +200,7 @@ Defeating Neji allows you to unlock the following Pokemon -
 <br>
 ![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/zygarde.gif)
 
-#\#719 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy (Mega Evolution)
+#\#719 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml) Rock/Fairy | Rock/Fairy 
 <br>
 ![Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie.gif)
 ![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie-mega.gif)
