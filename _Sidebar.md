@@ -19,3 +19,5 @@
 
 6.[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
 + [#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
++ [#052 to #102](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102)
++ [#103 to #153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153)
