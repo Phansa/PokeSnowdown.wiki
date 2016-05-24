@@ -111,12 +111,12 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
-#\#382 [Kyogre(Mega)](http://www.serebii.net/pokedex-xy/382.shtml) Water | Water
+#\#382 [Kyogre(Primal)](http://www.serebii.net/pokedex-xy/382.shtml) Water | Water
 <br>
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-#\#383 [Groudon(Mega)](http://www.serebii.net/pokedex-xy/383.shtml) Ground | Ground/Fire
+#\#383 [Groudon(Primal)](http://www.serebii.net/pokedex-xy/383.shtml) Ground | Ground/Fire
 <br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
