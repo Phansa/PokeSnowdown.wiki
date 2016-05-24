@@ -1,0 +1,102 @@
+
+![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
+
+![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
+
+Defeating Baldman allows you to unlock the Following Pokemon
+
+#\#001 [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml)
+
+![Bulbasaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bulbasaur.gif)
+
+#\#002 [Ivysaur](http://www.serebii.net/pokedex-xy/002.shtml)
+
+![Ivysaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ivysaur.gif)
+
+#\#003 [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml)
+
+![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
+
+#\#004 [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)
+
+![Charmander](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmander.gif)
+
+#\#005 [Charmeleon](http://www.serebii.net/pokedex-xy/005.shtml)
+
+![Charmeleon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmeleon.gif)
+
+#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)
+
+![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
+
+#\#007 [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml)
+
+![Squirtle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/squirtle.gif)
+
+#\#008 [Wartortle](http://www.serebii.net/pokedex-xy/008.shtml)
+
+![Wartortle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wartortle.gif)
+
+#\#009 [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)
+
+![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
+
+#\#010 [Caterpie](http://www.serebii.net/pokedex-xy/010.shtml)
+
+![Caterpie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/caterpie.gif)
+
+#\#011 [Metapod](http://www.serebii.net/pokedex-xy/011.shtml)
+
+![Metapod](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metapod.gif)
+
+#\#012 [Butterfree](http://www.serebii.net/pokedex-xy/012.shtml)
+
+![Butterfree](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/butterfree.gif)
+
+#\#013 [Weedle](http://www.serebii.net/pokedex-xy/013.shtml)
+
+![Weedle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weedle.gif)
+
+#\#014 [Kakuna](http://www.serebii.net/pokedex-xy/014.shtml)
+
+![Kakuna](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kakuna.gif)
+
+#\#015 [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)
+
+![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill.gif)
+
+#\#016 [Pidgey](http://www.serebii.net/pokedex-xy/016.shtml)
+
+![Pidgey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgey.gif)
+
+#\#017 [Pidgeotto](http://www.serebii.net/pokedex-xy/017.shtml)
+
+![Pidgeotto](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeotto.gif)
+
+#\#018 [Pidgeot](http://www.serebii.net/pokedex-xy/018.shtml)
+
+![Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot.gif)
+
+#\#019 [Rattata](http://www.serebii.net/pokedex-xy/019.shtml)
+
+![Rattata](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rattata.gif)
+
+#\#020 [Raticate](http://www.serebii.net/pokedex-xy/020.shtml)
+
+![Raticate](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raticate.gif)
+
+#\#021 [Spearow](http://www.serebii.net/pokedex-xy/021.shtml)
+
+![Spearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spearow.gif)
+
+#\#022 [Fearow](http://www.serebii.net/pokedex-xy/022.shtml)
+
+![Fearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fearow.gif)
+
+#\#023 [Ekans](http://www.serebii.net/pokedex-xy/023.shtml)
+
+![Ekans](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ekans.gif)
+
+#\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml)
+
+![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
