@@ -168,7 +168,7 @@ Defeating Neji allows you to unlock the following Pokemon -
 
 ![Pumpkaboo](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/pumpkaboo.gif)
 
-#\#711 [Gourgeist](http://www.serebii.net/pokedex-xy/711.shtml)
+#\#711 [Gourgeist](http://www.serebii.net/pokedex-xy/711.shtml) - Ghost/Grass
 
 ![Gourgeist](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/gourgeist.gif)
 
@@ -176,39 +176,39 @@ Defeating Neji allows you to unlock the following Pokemon -
 <br>
 ![Bergmite](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/bergmite.gif)
 
-[Avalugg](http://www.serebii.net/pokedex-xy/713.shtml) - Ice
+#\#713 [Avalugg](http://www.serebii.net/pokedex-xy/713.shtml) - Ice
 <br>
 ![Avalugg](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/avalugg.gif)
 
-[Noibat](http://www.serebii.net/pokedex-xy/714.shtml) - Flying/Dragon
+#\#714 [Noibat](http://www.serebii.net/pokedex-xy/714.shtml) - Flying/Dragon
 <br>
 ![Noibat](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/noibat.gif)
 
-[Noivern](http://www.serebii.net/pokedex-xy/715.shtml) - Flying/Dragon
+#\#715 [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) - Flying/Dragon
 <br>
 ![Noivern](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/noivern.gif)
 
-[Xerneas](http://www.serebii.net/pokedex-xy/716.shtml) - Fairy
+#\#716 [Xerneas](http://www.serebii.net/pokedex-xy/716.shtml) - Fairy
 <br>
 ![Xerneas](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/xerneas.gif)
 
-[Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
+#\#717 [Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
 <br>
 ![Yveltal](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/yveltal.gif)
 
-[Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) - Dragon/Ground
+#\#718 [Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) - Dragon/Ground
 <br>
 ![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/zygarde.gif)
 
-[Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy (Mega Evolution)
+#\#719 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml) (Has Mega Evolution - Give it the item MegaStone) - Rock/Fairy | Rock/Fairy (Mega Evolution)
 <br>
 ![Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie.gif)
 ![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie-mega.gif)
 
-[Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) - Psychic/Dark
+#\#720 [Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) - Psychic/Dark
 <br>
 ![Hoopa](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/hoopa.gif)
 
-[Volcanion](http://www.serebii.net/pokedex-xy/721.shtml) - Fire/Water
+#\#721 [Volcanion](http://www.serebii.net/pokedex-xy/721.shtml) - Fire/Water
 <br>
 ![Volcanion](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/volcanion.gif)
