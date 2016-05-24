@@ -23,3 +23,5 @@
 + [#103 to #153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153)
 + [#154 to #204](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204)
 + [#205 to #255](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255)
++ [#256 to #306](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306)
++ [#307 to #357](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357)
