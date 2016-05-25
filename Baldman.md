@@ -26,59 +26,62 @@ Defeating Baldman allows you to unlock the Following Pokemon
 
 ![Charmeleon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmeleon.gif)
 
-#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/006.shtml#mega)
+#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/006.shtml#mega) - Fire/Flying | Fire/Dragon | Fire/Flying
 
 ![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
 ![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
 ![Mega Charizard Y](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-y.gif)
 
-#\#007 [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml)
+#\#007 [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml) - Water
 
 ![Squirtle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/squirtle.gif)
 
-#\#008 [Wartortle](http://www.serebii.net/pokedex-xy/008.shtml)
+#\#008 [Wartortle](http://www.serebii.net/pokedex-xy/008.shtml) - Water
 
 ![Wartortle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wartortle.gif)
 
-#\#009 [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)
+#\#009 [Blastoise(Mega)](http://www.serebii.net/pokedex-xy/009.shtml) - Water | Water
 
 ![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
+![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise-mega.gif)
 
-#\#010 [Caterpie](http://www.serebii.net/pokedex-xy/010.shtml)
+#\#010 [Caterpie](http://www.serebii.net/pokedex-xy/010.shtml) - Bug
 
 ![Caterpie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/caterpie.gif)
 
-#\#011 [Metapod](http://www.serebii.net/pokedex-xy/011.shtml)
+#\#011 [Metapod](http://www.serebii.net/pokedex-xy/011.shtml) - Bug
 
 ![Metapod](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metapod.gif)
 
-#\#012 [Butterfree](http://www.serebii.net/pokedex-xy/012.shtml)
+#\#012 [Butterfree](http://www.serebii.net/pokedex-xy/012.shtml) - Bug/Flying
 
 ![Butterfree](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/butterfree.gif)
 
-#\#013 [Weedle](http://www.serebii.net/pokedex-xy/013.shtml)
+#\#013 [Weedle](http://www.serebii.net/pokedex-xy/013.shtml) - Bug/Poison
 
 ![Weedle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weedle.gif)
 
-#\#014 [Kakuna](http://www.serebii.net/pokedex-xy/014.shtml)
+#\#014 [Kakuna](http://www.serebii.net/pokedex-xy/014.shtml) - Bug/Poison
 
 ![Kakuna](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kakuna.gif)
 
-#\#015 [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)
+#\#015 [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/015.shtml#mega) - Bug/Poison | Bug/Poison
 
 ![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill.gif)
+![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill-mega.gif)
 
-#\#016 [Pidgey](http://www.serebii.net/pokedex-xy/016.shtml)
+#\#016 [Pidgey](http://www.serebii.net/pokedex-xy/016.shtml) - Normal/Flying
 
 ![Pidgey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgey.gif)
 
-#\#017 [Pidgeotto](http://www.serebii.net/pokedex-xy/017.shtml)
+#\#017 [Pidgeotto](http://www.serebii.net/pokedex-xy/017.shtml) - Normal/Flying
 
 ![Pidgeotto](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeotto.gif)
 
-#\#018 [Pidgeot](http://www.serebii.net/pokedex-xy/018.shtml)
+#\#018 [Pidgeot](http://www.serebii.net/pokedex-xy/018.shtml0)[(Mega)](http://www.serebii.net/pokedex-xy/018.shtml#mega) - Normal/Flying | Normal/Flying
 
 ![Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot.gif)
+![Mega Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot-mega.gif)
 
 #\#019 [Rattata](http://www.serebii.net/pokedex-xy/019.shtml)
 
