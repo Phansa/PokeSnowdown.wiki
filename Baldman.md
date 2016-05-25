@@ -5,17 +5,18 @@
 
 Defeating Baldman allows you to unlock the Following Pokemon
 
-#\#001 [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml)
+#\#001 [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
 
 ![Bulbasaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bulbasaur.gif)
 
-#\#002 [Ivysaur](http://www.serebii.net/pokedex-xy/002.shtml)
+#\#002 [Ivysaur](http://www.serebii.net/pokedex-xy/002.shtml) - Grass/Poison
 
 ![Ivysaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ivysaur.gif)
 
-#\#003 [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml)
+#\#003 [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/003.shtml#mega) - Grass/Poison | Grass/Poison
 
 ![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
+![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur-mega.gif)
 
 #\#004 [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)
 
