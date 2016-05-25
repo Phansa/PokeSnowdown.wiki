@@ -83,26 +83,26 @@ Defeating Baldman allows you to unlock the Following Pokemon
 ![Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot.gif)
 ![Mega Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot-mega.gif)
 
-#\#019 [Rattata](http://www.serebii.net/pokedex-xy/019.shtml)
+#\#019 [Rattata](http://www.serebii.net/pokedex-xy/019.shtml) - Normal
 
 ![Rattata](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rattata.gif)
 
-#\#020 [Raticate](http://www.serebii.net/pokedex-xy/020.shtml)
+#\#020 [Raticate](http://www.serebii.net/pokedex-xy/020.shtml) - Normal
 
 ![Raticate](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raticate.gif)
 
-#\#021 [Spearow](http://www.serebii.net/pokedex-xy/021.shtml)
+#\#021 [Spearow](http://www.serebii.net/pokedex-xy/021.shtml) - Normal/Flying
 
 ![Spearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spearow.gif)
 
-#\#022 [Fearow](http://www.serebii.net/pokedex-xy/022.shtml)
+#\#022 [Fearow](http://www.serebii.net/pokedex-xy/022.shtml) - Normal/Flying
 
 ![Fearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fearow.gif)
 
-#\#023 [Ekans](http://www.serebii.net/pokedex-xy/023.shtml)
+#\#023 [Ekans](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Ekans](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ekans.gif)
 
-#\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml)
+#\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
