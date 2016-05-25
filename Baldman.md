@@ -18,17 +18,19 @@ Defeating Baldman allows you to unlock the Following Pokemon
 ![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
 ![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur-mega.gif)
 
-#\#004 [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)
+#\#004 [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)- Fire
 
 ![Charmander](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmander.gif)
 
-#\#005 [Charmeleon](http://www.serebii.net/pokedex-xy/005.shtml)
+#\#005 [Charmeleon](http://www.serebii.net/pokedex-xy/005.shtml) - Fire
 
 ![Charmeleon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmeleon.gif)
 
-#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)
+#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/006.shtml#mega)
 
 ![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
+![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
+![Mega Charizard Y](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-y.gif)
 
 #\#007 [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml)
 
