@@ -102,5 +102,7 @@ Defeating Camper Nerd unlocks the following Pokemon -
 ![Drowzee](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drowzee.gif)
 
 #The previous trainer is [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
+![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
 #The next trainer is [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
+![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
