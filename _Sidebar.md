@@ -2,6 +2,7 @@
 
 2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
++ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 + [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
