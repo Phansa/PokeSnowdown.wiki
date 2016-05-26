@@ -88,7 +88,7 @@ Defeating Beauty unlocks the following Pokemon -
 
 ![Vileplume](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/vileplume.gif)
 
-#\#046 [Paras](http://www.serebii.net/pokedex-xy/046.shtml) - Bugv/Grass
+#\#046 [Paras](http://www.serebii.net/pokedex-xy/046.shtml) - Bug/Grass
 
 ![Paras](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/paras.gif)
 
