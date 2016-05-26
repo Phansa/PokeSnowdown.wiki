@@ -101,4 +101,6 @@ Defeating Dragon Tamer allows you to unlock the following Pokemon -
 
 ![Staryu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/staryu.gif)
 
+#The previous trainer is [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
 #The next trainer is [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
