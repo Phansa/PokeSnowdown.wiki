@@ -102,5 +102,7 @@ Defeating Bug Catcher allows you to unlock the following Pokemon -
 ![Tentacool](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacool.gif)
 
 #The previous trainer is [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
+![Beauty](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beauty.gif)
 
 #The next trainer is [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
