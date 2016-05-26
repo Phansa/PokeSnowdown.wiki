@@ -3,7 +3,7 @@
 2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
-+ [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
++ [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 
