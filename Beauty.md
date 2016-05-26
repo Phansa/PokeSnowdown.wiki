@@ -99,3 +99,5 @@ Defeating Beauty unlocks the following Pokemon -
 #\#048 [Venonat](http://www.serebii.net/pokedex-xy/048.shtml) - Bug/Poison
 
 ![Venonat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venonat.gif)
+
+#The next trainer is [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
