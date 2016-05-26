@@ -62,7 +62,7 @@ Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 #\#063 [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
-![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif) - Psychic
+![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
 #\#064 [Kadabra](http://www.serebii.net/pokedex-xy/064.shtml) - Psychic
 
