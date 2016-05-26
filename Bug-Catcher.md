@@ -46,7 +46,7 @@ Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 #\#059 [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) - Fire
 
-![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcaninie.gif)
+![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcanine.gif)
 
 #\#060 [Poliwag](http://www.serebii.net/pokedex-xy/060.shtml) - Water
 
@@ -97,7 +97,7 @@ Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 ![Victreebel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/victreebel.gif)
 
-#\#072 [Tentacool](http://www.serebii.net/pokedex-xy/072.shtml)
+#\#072 [Tentacool](http://www.serebii.net/pokedex-xy/072.shtml) - Water/Poison
 
 ![Tentacool](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacool.gif)
 
