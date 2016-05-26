@@ -108,3 +108,4 @@ Defeating Baldman allows you to unlock the following Pokemon -
 ![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
 
 #The next trainer is [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
+![Beauty](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beauty.gif)
