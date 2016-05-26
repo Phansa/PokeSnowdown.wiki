@@ -100,4 +100,6 @@ Defeating Beauty unlocks the following Pokemon -
 
 ![Venonat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venonat.gif)
 
+#The previous trainer is [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+
 #The next trainer is [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
