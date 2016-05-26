@@ -16,9 +16,9 @@ Defeating Camper Nerd unlocks the following Pokemon -
 
 ![Graveler](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/graveler.gif)
 
-#\#076 [Golem](http://www.serebii.net/pokedex-xy/076.shtml)
+#\#076 [Golem](http://www.serebii.net/pokedex-xy/076.shtml) - Rock/Ground
 
-![Golem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/golem.gif) - Rock/Ground
+![Golem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/golem.gif) 
 
 #\#077 [Ponyta](http://www.serebii.net/pokedex-xy/077.shtml) - Fire
 
