@@ -18,7 +18,7 @@ Unlocked by defeating Jason
 
 ![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
-Unlocked by defeating Bug Catcher
+Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
