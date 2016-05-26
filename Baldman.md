@@ -106,3 +106,5 @@ Defeating Baldman allows you to unlock the following Pokemon -
 #\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
+
+#[Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
