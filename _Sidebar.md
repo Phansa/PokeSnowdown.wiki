@@ -6,6 +6,7 @@
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 + [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
++ [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 
