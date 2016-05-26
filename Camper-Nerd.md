@@ -100,3 +100,7 @@ Defeating Camper Nerd unlocks the following Pokemon -
 #\#096 [Drowzee](http://www.serebii.net/pokedex-xy/096.shtml) - Psychic
 
 ![Drowzee](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drowzee.gif)
+
+#The previous trainer is [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
+
+#The next trainer is [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
