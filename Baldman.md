@@ -3,7 +3,7 @@
 
 ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
 
-Defeating Baldman allows you to unlock the Following Pokemon
+Defeating Baldman allows you to unlock the following Pokemon -
 
 #\#001 [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
 
