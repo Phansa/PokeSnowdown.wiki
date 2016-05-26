@@ -101,4 +101,6 @@ Defeating Falkner allows you to unlock the following Pokemon -
 
 ![Articuno](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/articuno.gif)
 
+#The previous trainer is [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
+
 #The next trainer is [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
