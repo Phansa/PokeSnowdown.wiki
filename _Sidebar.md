@@ -7,6 +7,7 @@
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 + [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
 + [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
++ [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 
