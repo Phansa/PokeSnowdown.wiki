@@ -46,7 +46,7 @@ Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
 
-Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+Unlocked by defeating [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
