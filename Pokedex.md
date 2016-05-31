@@ -3,7 +3,9 @@
 -->
 
 In this sub-wiki you will find a list of all the Pokemon unlock able in the game, and the trainers you need to fight in order to unlock them.
+
 On this page you will find all of the Pokemon in alphabetical order.
+
 [This](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) page starts the Pokedex listed in numerical order.
 
 #\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
