@@ -26,7 +26,7 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
 ![Mega-Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 
-Unlocked by defeating Hinata
+Unlocked by defeating [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Hinata-Hyuga)
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
