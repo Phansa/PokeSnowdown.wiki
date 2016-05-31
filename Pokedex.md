@@ -4,10 +4,9 @@
 
 In this sub-wiki you will find a list of all the Pokemon unlock able in the game, and the trainers you need to fight in order to unlock them. On this page you will find them all in alphabetical order, however you can also find them all in Pokedex order on the other pages of this section.
 
-#\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)
+#\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega)
 
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
-
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
 Unlocked by defeating Jason
