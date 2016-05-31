@@ -2,7 +2,7 @@
 
 ![Dragon Tamer Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/dragontamer.png)
 
-Defeating Dragon Tamer allows you to unlock the following Pokemon -
+#Defeating Dragon Tamer allows you to unlock the following Pokemon -
 
 #\#097 [Hypno](http://www.serebii.net/pokedex-xy/097.shtml) - Psychic
 
