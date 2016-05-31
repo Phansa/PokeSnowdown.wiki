@@ -10,6 +10,7 @@
 + [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 + [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
++ [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 
