@@ -10,7 +10,7 @@
 + [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
 + [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 + [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
-+ [Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
++ [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
