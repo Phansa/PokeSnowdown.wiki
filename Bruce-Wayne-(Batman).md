@@ -125,3 +125,10 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
+
+#The previous trainer is [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
+![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
+
+#The next trainer is [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob)
+![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
+
