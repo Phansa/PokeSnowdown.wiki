@@ -2,7 +2,7 @@
 
 ![Psychic Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/psychic.png)
 
-Defeating Psychic allows you to unlock the following Pokemon - 
+#Defeating Psychic allows you to unlock the following Pokemon - 
 
 #\#169 [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) - Poison/Flying
 
