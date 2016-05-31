@@ -9,7 +9,7 @@ In this sub-wiki you will find a list of all the Pokemon unlock able in the game
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
-Unlocked by defeating Reaper
+Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
 
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
@@ -34,7 +34,7 @@ Unlocked by defeating Hinata
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
-Unlocked by defeating Dan
+Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
@@ -51,6 +51,6 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 ![Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl.gif)
 ![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
 
-Unlocked by defeating Falkner
+Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
