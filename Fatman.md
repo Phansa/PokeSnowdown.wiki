@@ -2,7 +2,7 @@
 
 ![Fatman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/fatman.png)
 
-Defeating Fatman unlocks the following Pokemon -
+#Defeating Fatman unlocks the following Pokemon -
 
 #\#145 [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) - Electric/Flying
 
