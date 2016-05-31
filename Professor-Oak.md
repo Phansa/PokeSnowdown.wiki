@@ -4,38 +4,39 @@
 
 Defeating Professor Oak allows you to unlock the following Pokemon -
 
+#\#144 [Articuno](http://www.serebii.net/pokedex-xy/144.shtml) - Ice/Flying
+
+![Articuno](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/articuno.gif)
+
+#\#378 [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
+
+![Regice](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regice.gif)
+
+#\#491 [Darkrai](http://www.serebii.net/pokedex-xy/491.shtml) - Dark
+
+![Darkrai](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/darkrai.gif)
+
+#\#646 [Kyurem](http://www.serebii.net/pokedex-xy/646.shtml) - Dragon/Ice
+
+![Kyurem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyurem.gif)
+
+#\#649 [Genesect](http://www.serebii.net/pokedex-xy/649.shtml) - Bug/Steel
+
+![Genesect](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/genesect.gif)
+
 #\#716 [Xerneas](http://www.serebii.net/pokedex-xy/716.shtml) - Fairy
 
 ![Xerneas](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/xerneas.gif)
+
+#\#717 [Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
+
+![Yveltal](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/yveltal.gif)
 
 #\#719 [Diancie](http://www.serebii.net/pokedex-xy/719.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/719.shtml#mega) - Rock/Fairy | Rock/Fairy
 
 ![Diancie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diancie.gif)
 ![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diancie-mega.gif)
 
-#\#646 [Kyurem](http://www.serebii.net/pokedex-xy/646.shtml) - Dragon/Ice
-
-![Kyurem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyurem.gif)
-
-#\#378 [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
-
-![Regice](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regice.gif)
-
-#\#144 [Articuno](http://www.serebii.net/pokedex-xy/144.shtml) - Ice/Flying
-
-![Articuno](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/articuno.gif)
-
-#\#491 [Darkrai](http://www.serebii.net/pokedex-xy/491.shtml) - Dark
-
-![Darkrai](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/darkrai.gif)
-
-#\#717 [Yveltal](http://www.serebii.net/pokedex-xy/717.shtml) - Dark/Flying
-
-![Yveltal](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/yveltal.gif)
-
-#\#649 [Genesect](http://www.serebii.net/pokedex-xy/649.shtml) - Bug/Steel
-
-![Genesect](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/genesect.gif)
 
 #The previous trainer is [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 ![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
