@@ -7,5 +7,5 @@ Defeating Spongebob allows you to unlock the following Pokemon -
 #The previous trainer is [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 ![Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
-#The next trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
-![Squidward](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+#The next trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
