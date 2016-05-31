@@ -36,9 +36,9 @@
 
 ![Misdreavus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/misdreavus.gif)
 
-#\#201 [Unknown](http://www.serebii.net/pokedex-xy/201.shtml) - Psychic 
+#\#201 [Unown](http://www.serebii.net/pokedex-xy/201.shtml) - Psychic 
 
-![Unknown](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/unknown.gif)
+![Unown](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/unown.gif)
 
 #\#202 [Wobbuffet](http://www.serebii.net/pokedex-xy/202.shtml) - Psychic
 
