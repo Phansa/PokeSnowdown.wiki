@@ -12,7 +12,7 @@
 + [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 + [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
 + [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Freddrick)
-+ [Hinata](https://github.com/Phansa/PokeSnowdown/wiki/Hinata)
++ [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Hinata-Hyuga)
 + [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
