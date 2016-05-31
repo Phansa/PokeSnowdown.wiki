@@ -8,4 +8,4 @@ Defeating Hinata allows you to unlock the following Pokemon -
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
 #The next trainer is [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
-![Neji Hyuga](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji-hyuga.gif)
+![Neji Hyuga](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png)
