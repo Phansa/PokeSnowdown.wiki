@@ -100,3 +100,9 @@
 #\#192 [Sunflora](http://www.serebii.net/pokedex-xy/192.shtml) - Grass
 
 ![Sunflora](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sunflora.gif)
+
+#The previous trainer is [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
+![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+#The next trainer is [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
