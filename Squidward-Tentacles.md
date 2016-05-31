@@ -118,3 +118,10 @@ Defeating Squidward allows you to unlock the following Pokemon -
 #\#456 [Finneon](http://www.serebii.net/pokedex-xy/456.shtml) - Water
 <br>
 ![Finneon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/finneon.gif)
+
+
+#The previous trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob)
+![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
+
+#The next trainer is [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
