@@ -13,6 +13,7 @@
 + [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
++ [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 
 3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
 + [One Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/One-Player-Mode)
