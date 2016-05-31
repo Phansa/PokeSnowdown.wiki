@@ -80,7 +80,7 @@ Defeating Bob allows you to unlock the following Pokemon -
 
 #\#259 [Marshstomp](http://www.serebii.net/pokedex-xy/259.shtml) - Water/Ground
 
-![Marshstomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/marshstomp.gif)
+![Marshstomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/marshtomp.gif)
 
 #\#260 [Swampert](http://www.serebii.net/pokedex-xy/260.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/260.shtml#mega) - Water/Ground | Water/Ground
 
