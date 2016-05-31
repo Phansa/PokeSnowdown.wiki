@@ -9,9 +9,9 @@ In this sub-wiki you will find a list of all the Pokemon unlock able in the game
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
-Unlocked by defeating Jason
+Unlocked by defeating Reaper
 
-![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
+![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
 #\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
