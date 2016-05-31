@@ -2,7 +2,7 @@
 
 ![Bug Catcher Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
-Defeating Bug Catcher allows you to unlock the following Pokemon -
+#Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 #\#049 [Venomoth](http://www.serebii.net/pokedex-xy/049.shtml) - Bug/Poison
 
