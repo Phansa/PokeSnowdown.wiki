@@ -5,28 +5,28 @@
 
 Defeating Baldman allows you to unlock the following Pokemon -
 
-#\#001 [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
+#[\#001](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
 
 ![Bulbasaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bulbasaur.gif)
 
-#\#002 [Ivysaur](http://www.serebii.net/pokedex-xy/002.shtml) - Grass/Poison
+#[\#002](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Ivysaur](http://www.serebii.net/pokedex-xy/002.shtml) - Grass/Poison
 
 ![Ivysaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ivysaur.gif)
 
-#\#003 [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/003.shtml#mega) - Grass/Poison | Grass/Poison
+#[\#003](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/003.shtml#mega) - Grass/Poison | Grass/Poison
 
 ![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
 ![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur-mega.gif)
 
-#\#004 [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)- Fire
+#[\#004](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Charmander](http://www.serebii.net/pokedex-xy/004.shtml)- Fire
 
 ![Charmander](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmander.gif)
 
-#\#005 [Charmeleon](http://www.serebii.net/pokedex-xy/005.shtml) - Fire
+#[\#005](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Charmeleon](http://www.serebii.net/pokedex-xy/005.shtml) - Fire
 
 ![Charmeleon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charmeleon.gif)
 
-#\#006 [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/006.shtml#mega) - Fire/Flying | Fire/Dragon | Fire/Flying
+#[\#006](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Charizard](http://www.serebii.net/pokedex-xy/006.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/006.shtml#mega) - Fire/Flying | Fire/Dragon | Fire/Flying
 
 ![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
 ![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
