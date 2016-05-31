@@ -212,3 +212,6 @@ Defeating Neji allows you to unlock the following Pokemon -
 #\#721 [Volcanion](http://www.serebii.net/pokedex-xy/721.shtml) - Fire/Water
 <br>
 ![Volcanion](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/volcanion.gif)
+
+#The previous trainer is [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
+![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
