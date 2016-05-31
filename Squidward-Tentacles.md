@@ -120,8 +120,8 @@ Defeating Squidward allows you to unlock the following Pokemon -
 ![Finneon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/finneon.gif)
 
 
-#The previous trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob)
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
+#The previous trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
 
 #The next trainer is [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 ![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
