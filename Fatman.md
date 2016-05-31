@@ -4,101 +4,101 @@
 
 Defeating Fatman unlocks the following Pokemon -
 
-#\#145 [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) - Electric/Flying
+#[\#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) - Electric/Flying
 
 ![Zapdos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zapdos.gif)
 
-#\#146 [Moltres](http://www.serebii.net/pokedex-xy/146.shtml) - Fire/Flying
+#[\#146](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Moltres](http://www.serebii.net/pokedex-xy/146.shtml) - Fire/Flying
 
 ![Moltres](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/moltres.gif)
 
-#\#147 [Dratini](http://www.serebii.net/pokedex-xy/147.shtml) - Dragon
+#[\#147](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dratini](http://www.serebii.net/pokedex-xy/147.shtml) - Dragon
 
 ![Dratini](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dratini.gif)
 
-#\#148 [Dragonair](http://www.serebii.net/pokedex-xy/148.shtml) - Dragon
+#[\#148](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonair](http://www.serebii.net/pokedex-xy/148.shtml) - Dragon
 
 ![Dragonair](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonair.gif)
 
-#\#149 [Dragonite](http://www.serebii.net/pokedex-xy/149.shtml) - Dragon/Flying
+#[\#149](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonite](http://www.serebii.net/pokedex-xy/149.shtml) - Dragon/Flying
 
 ![Dragonite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonite.gif)
 
-#\#150 [Mewtwo](http://www.serebii.net/pokedex-xy/150.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/150.shtml#mega) - Psychic | Psychic/Fighting | Pyschic
+#[\#150](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mewtwo](http://www.serebii.net/pokedex-xy/150.shtml)[(Mega X/Y)](http://www.serebii.net/pokedex-xy/150.shtml#mega) - Psychic | Psychic/Fighting | Pyschic
 
 ![Mewtwo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo.gif)
 ![Mega Mewtwo X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo-mega-x.gif)
 ![Mega Mewtwo Y](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo-mega-y.gif)
 
-#\#151 [Mew](http://www.serebii.net/pokedex-xy/151.shtml) - Psychic
+#[\#151](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mew](http://www.serebii.net/pokedex-xy/151.shtml) - Psychic
 
 ![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
 
-#\#152 [Chikorita](http://www.serebii.net/pokedex-xy/152.shtml) - Grass
+#[\#152](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Chikorita](http://www.serebii.net/pokedex-xy/152.shtml) - Grass
 
 ![Chikorita](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chikorita.gif)
 
-#\#153 [Bayleef](http://www.serebii.net/pokedex-xy/153.shtml) - Grass
+#[\#153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Bayleef](http://www.serebii.net/pokedex-xy/153.shtml) - Grass
 
 ![Bayleef](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bayleef.gif)
 
-#\#154 [Meganium](http://www.serebii.net/pokedex-xy/154.shtml) - Grass
+#[\#154](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Meganium](http://www.serebii.net/pokedex-xy/154.shtml) - Grass
 
 ![Meganium](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/meganium.gif)
 
-#\#155 [Cyndaquil](http://www.serebii.net/pokedex-xy/155.shtml) - Fire
+#[\#155](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Cyndaquil](http://www.serebii.net/pokedex-xy/155.shtml) - Fire
 
 ![Cyndaquil](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cyndaquil.gif)
 
-#\#156 [Quilava](http://www.serebii.net/pokedex-xy/156.shtml) - Fire
+#[\#156](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Quilava](http://www.serebii.net/pokedex-xy/156.shtml) - Fire
 
 ![Quilava](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quilava.gif)
 
-#\#157 [Typhlosion](http://www.serebii.net/pokedex-xy/157.shtml) - Fire
+#[\#157](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Typhlosion](http://www.serebii.net/pokedex-xy/157.shtml) - Fire
 
 ![Typhlosion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/typhlosion.gif)
 
-#\#158 [Totodile](http://www.serebii.net/pokedex-xy/158.shtml) - Water
+#[\#158](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Totodile](http://www.serebii.net/pokedex-xy/158.shtml) - Water
 
 ![Totodile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/totodile.gif)
 
-#\#159 [Croconaw](http://www.serebii.net/pokedex-xy/159.shtml) - Water
+#[\#159](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Croconaw](http://www.serebii.net/pokedex-xy/159.shtml) - Water
 
 ![Croconaw](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/croconaw.gif)
 
-#\#160 [Feraligatr](http://www.serebii.net/pokedex-xy/160.shtml) - Water
+#[\#160](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Feraligatr](http://www.serebii.net/pokedex-xy/160.shtml) - Water
 
 ![Feraligatr](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/feraligatr.gif)
 
-#\#161 [Sentret](http://www.serebii.net/pokedex-xy/161.shtml) - Normal
+#[\#161](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Sentret](http://www.serebii.net/pokedex-xy/161.shtml) - Normal
 
 ![Sentret](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sentret.gif)
 
-#\#162 [Furret](http://www.serebii.net/pokedex-xy/162.shtml) - Normal
+#[\#162](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Furret](http://www.serebii.net/pokedex-xy/162.shtml) - Normal
 
 ![Furret](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/furret.gif)
 
-#\#163 [Hoothoot](http://www.serebii.net/pokedex-xy/163.shtml) - Normal/Flying
+#[\#163](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Hoothoot](http://www.serebii.net/pokedex-xy/163.shtml) - Normal/Flying
 
 ![Hoothoot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hoothoot.gif)
 
-#\#164 [Noctowl](http://www.serebii.net/pokedex-xy/164.shtml) - Normal/Flying
+#[\#164](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Noctowl](http://www.serebii.net/pokedex-xy/164.shtml) - Normal/Flying
 
 ![Noctowl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/noctowl.gif)
 
-#\#165 [Ledyba](http://www.serebii.net/pokedex-xy/165.shtml) - Bug/Flying
+#[\#165](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ledyba](http://www.serebii.net/pokedex-xy/165.shtml) - Bug/Flying
 
 ![Ledyba](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ledyba.gif)
 
-#\#166 [Ledian](http://www.serebii.net/pokedex-xy/166.shtml) - Bug/Flying
+#[\#166](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ledian](http://www.serebii.net/pokedex-xy/166.shtml) - Bug/Flying
 
 ![Ledian](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ledian.gif)
 
-#\#167 [Spinarak](http://www.serebii.net/pokedex-xy/167.shtml) - Bug/Poison
+#[\#167](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Spinarak](http://www.serebii.net/pokedex-xy/167.shtml) - Bug/Poison
 
 ![Spinarak](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spinarak.gif)
 
-#\#168 [Ariados](http://www.serebii.net/pokedex-xy/168.shtml) - Bug/Poison
+#[\#168](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ariados](http://www.serebii.net/pokedex-xy/168.shtml) - Bug/Poison
 
 ![Ariados](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ariados.gif)
 
