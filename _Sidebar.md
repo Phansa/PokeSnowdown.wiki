@@ -15,7 +15,7 @@
 + [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
-+ [Suize](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
++ [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
 + [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 
 3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
