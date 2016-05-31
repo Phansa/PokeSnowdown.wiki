@@ -2,7 +2,7 @@
 
 ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)
 
-Defeating Beauty unlocks the following Pokemon -
+#Defeating Beauty unlocks the following Pokemon -
 
 #\#025 [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) - Electric
 
