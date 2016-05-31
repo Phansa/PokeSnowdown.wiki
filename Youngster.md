@@ -4,102 +4,102 @@
 
 Defeating Youngster allows you to unlock the following Pokemon -
 
-#\#193 [Yanma](http://www.serebii.net/pokedex-xy/193.shtml) - Bug/Flying
+#[\#193](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Yanma](http://www.serebii.net/pokedex-xy/193.shtml) - Bug/Flying
 
 ![Yanma](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/yanma.gif)
 
-#\#194 [Wooper](http://www.serebii.net/pokedex-xy/194.shtml) - Water/Ground
+#[\#194](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Wooper](http://www.serebii.net/pokedex-xy/194.shtml) - Water/Ground
 
 ![Wooper](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wooper.gif)
 
-#\#195 [Quagsire](http://www.serebii.net/pokedex-xy/195.shtml) - Water/Ground
+#[\#195](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Quagsire](http://www.serebii.net/pokedex-xy/195.shtml) - Water/Ground
 
 ![Quagsire](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quagsire.gif)
 
-#\#196 [Espeon](http://www.serebii.net/pokedex-xy/196.shtml) - Psychic
+#[\#196](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Espeon](http://www.serebii.net/pokedex-xy/196.shtml) - Psychic
 
 ![Espeon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/espeon.gif)
 
-#\#197 [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) - Dark
+#[\#197](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) - Dark
 
 ![Umbreon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/umbreon.gif)
 
-#\#198 [Murkrow](http://www.serebii.net/pokedex-xy/198.shtml) - Dark/Flying
+#[\#198](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Murkrow](http://www.serebii.net/pokedex-xy/198.shtml) - Dark/Flying
 
 ![Murkrow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/murkrow.gif)
 
-#\#199 [Slowking](http://www.serebii.net/pokedex-xy/199.shtml) - Water/Psychic
+#[\#199](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Slowking](http://www.serebii.net/pokedex-xy/199.shtml) - Water/Psychic
 
 ![Slowking](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/slowking.gif)
 
-#\#200 [Misdreavus](http://www.serebii.net/pokedex-xy/200.shtml) - Ghost
+#[\#200](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Misdreavus](http://www.serebii.net/pokedex-xy/200.shtml) - Ghost
 
 ![Misdreavus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/misdreavus.gif)
 
-#\#201 [Unown](http://www.serebii.net/pokedex-xy/201.shtml) - Psychic 
+#[\#201](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Unown](http://www.serebii.net/pokedex-xy/201.shtml) - Psychic 
 
 ![Unown](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/unown.gif)
 
-#\#202 [Wobbuffet](http://www.serebii.net/pokedex-xy/202.shtml) - Psychic
+#[\#202](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Wobbuffet](http://www.serebii.net/pokedex-xy/202.shtml) - Psychic
 
 ![Wobbuffet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wobbuffet.gif)
 
-#\#203 [Girafarig](http://www.serebii.net/pokedex-xy/203.shtml) - Normal/Psychic
+#[\#203](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Girafarig](http://www.serebii.net/pokedex-xy/203.shtml) - Normal/Psychic
 
 ![Girafarig](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/girafarig.gif)
 
-#\#204 [Pineco](http://www.serebii.net/pokedex-xy/204.shtml) - Bug
+#[\#204](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Pineco](http://www.serebii.net/pokedex-xy/204.shtml) - Bug
 
 ![Pineco](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pineco.gif)
 
-#\#205 [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) - Bug/Steel
+#[\#205](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) - Bug/Steel
 
 ![Forretress](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/forretress.gif)
 
-#\#206 [Dunsparce](http://www.serebii.net/pokedex-xy/206.shtml) - Normal
+#[\#206](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Dunsparce](http://www.serebii.net/pokedex-xy/206.shtml) - Normal
 
 ![Dunsparce](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dunsparce.gif)
 
-#\#207 [Gligar](http://www.serebii.net/pokedex-xy/207.shtml) - Ground/Flying
+#[\#207](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Gligar](http://www.serebii.net/pokedex-xy/207.shtml) - Ground/Flying
 
 ![Gligar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gligar.gif)
 
-#\#208 [Steelix](http://www.serebii.net/pokedex-xy/208.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/208.shtml#mega) - Steel/Ground | Steel/Ground
+#[\#208](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Steelix](http://www.serebii.net/pokedex-xy/208.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/208.shtml#mega) - Steel/Ground | Steel/Ground
 
 ![Steelix](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/steelix.gif)
 ![Mega Steelix](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/steelix-mega.gif)
 
-#\#209 [Snubbull](http://www.serebii.net/pokedex-xy/209.shtml) - Fairy
+#[\#209](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Snubbull](http://www.serebii.net/pokedex-xy/209.shtml) - Fairy
 
 ![Snubbull](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snubbull.gif)
 
-#\#210 [Granbull](http://www.serebii.net/pokedex-xy/210.shtml) - Fairy
+#[\#210](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Granbull](http://www.serebii.net/pokedex-xy/210.shtml) - Fairy
 
 ![Granbull](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/granbull.gif)
 
-#\#211 [Qwilfish](http://www.serebii.net/pokedex-xy/211.shtml) - Water/Poison
+#[\#211](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Qwilfish](http://www.serebii.net/pokedex-xy/211.shtml) - Water/Poison
 
 ![Qwilfish](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/qwilfish.gif)
 
-#\#212 [Scizor](http://www.serebii.net/pokedex-xy/212.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/212.shtml#mega) - Bug/Steel | Bug/Steel
+#[\#212](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Scizor](http://www.serebii.net/pokedex-xy/212.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/212.shtml#mega) - Bug/Steel | Bug/Steel
 
 ![Scizor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scizor.gif)
 ![Mega Scizor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scizor-mega.gif)
 
-#\#213 [Shuckle](http://www.serebii.net/pokedex-xy/213.shtml) - Bug/Rock
+#[\#213](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Shuckle](http://www.serebii.net/pokedex-xy/213.shtml) - Bug/Rock
 
 ![Shuckle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shuckle.gif)
 
-#\#214 [Heracross](http://www.serebii.net/pokedex-xy/214.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/214.shtml#mega) - Bug/Fighting
+#[\#214](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Heracross](http://www.serebii.net/pokedex-xy/214.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/214.shtml#mega) - Bug/Fighting
 
 ![Heracross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/heracross.gif)
 ![Mega Heracross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/heracross-mega.gif)
 
-#\#215 [Sneasel](http://www.serebii.net/pokedex-xy/215.shtml) - Dark/Ice
+#[\#215](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Sneasel](http://www.serebii.net/pokedex-xy/215.shtml) - Dark/Ice
 
 ![Sneasel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sneasel.gif)
 
-#\#216 [Teddiursa](http://www.serebii.net/pokedex-xy/216.shtml) - Normal
+#[\#216](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Teddiursa](http://www.serebii.net/pokedex-xy/216.shtml) - Normal
 
 ![Teddiursa](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/teddiursa.gif)
 
