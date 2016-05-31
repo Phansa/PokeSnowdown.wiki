@@ -2,7 +2,7 @@
 
 ![Falkner Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/falkner.png)
 
-Defeating Falkner allows you to unlock the following Pokemon - 
+#Defeating Falkner allows you to unlock the following Pokemon - 
 
 #\#121 [Starmie](http://www.serebii.net/pokedex-xy/121.shtml) - Water/Psychic
 
