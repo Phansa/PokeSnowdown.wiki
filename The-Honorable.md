@@ -7,6 +7,6 @@ Defeating The Honorable allow you to unlock the following Pokemon -
 #The previous trainer is [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 ![Professor Oak](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/professoroak.gif)
 
-#The next trainer is [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob
+#The next trainer is [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
 ![Bob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
 
