@@ -1,6 +1,6 @@
 ![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
 
-![GokuSprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/Goku.png)
+![Goku Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/goku.png)
 
 Defeating Gokuallows you to unlock the following Pokemon -
 
