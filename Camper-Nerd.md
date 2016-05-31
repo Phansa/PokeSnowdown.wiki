@@ -2,7 +2,7 @@
 
 ![Camper Nerd Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
-#Defeating Camper Nerd unlocks the following Pokemon - 
+Defeating Camper Nerd unlocks the following Pokemon - 
 
 #\#073 [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) - Water/Poison
 
