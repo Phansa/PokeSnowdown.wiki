@@ -13,7 +13,7 @@ Unlocked by defeating Jason
 
 ![Jason](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jason.gif)
 
-#\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml)
+#\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
 ![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
@@ -21,17 +21,16 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-#\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)
+#\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/359.shtml#mega) - Dark | Dark
 
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
-
 ![Mega-Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 
 Unlocked by defeating Hinata
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
-#\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml)
+#\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml) - Bug
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
@@ -39,7 +38,7 @@ Unlocked by defeating Dan
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-#\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml)
+#\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml) - Steel/Ghost
 
 ![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
 
@@ -47,10 +46,9 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#142 - [Arodactyl](http://www.serebii.net/pokedex-xy/142.shtml)
+#\#142 - [Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml)][(Mega)](http://www.serebii.net/pokedex-xy/142.shtml#mega) - Rock/Flying | Rock/Flying
 
 ![Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl.gif)
-
 ![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
 
 Unlocked by defeating Falkner
