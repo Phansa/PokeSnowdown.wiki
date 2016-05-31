@@ -5,5 +5,4 @@
 Defeating Suzie allows you to unlock the following Pokemon -
 
 #The previous trainer is [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
-
-![Bob][https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
+![Bob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
