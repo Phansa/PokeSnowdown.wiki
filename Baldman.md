@@ -32,78 +32,78 @@ Defeating Baldman allows you to unlock the following Pokemon -
 ![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
 ![Mega Charizard Y](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-y.gif)
 
-#\#007 [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml) - Water
+#[\#007](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Squirtle](http://www.serebii.net/pokedex-xy/007.shtml) - Water
 
 ![Squirtle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/squirtle.gif)
 
-#\#008 [Wartortle](http://www.serebii.net/pokedex-xy/008.shtml) - Water
+#[\#008](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Wartortle](http://www.serebii.net/pokedex-xy/008.shtml) - Water
 
 ![Wartortle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wartortle.gif)
 
-#\#009 [Blastoise(Mega)](http://www.serebii.net/pokedex-xy/009.shtml) - Water | Water
+#[\#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Blastoise(Mega)](http://www.serebii.net/pokedex-xy/009.shtml) - Water | Water
 
 ![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
 ![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise-mega.gif)
 
-#\#010 [Caterpie](http://www.serebii.net/pokedex-xy/010.shtml) - Bug
+#[\#010](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Caterpie](http://www.serebii.net/pokedex-xy/010.shtml) - Bug
 
 ![Caterpie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/caterpie.gif)
 
-#\#011 [Metapod](http://www.serebii.net/pokedex-xy/011.shtml) - Bug
+#[\#011](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Metapod](http://www.serebii.net/pokedex-xy/011.shtml) - Bug
 
 ![Metapod](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metapod.gif)
 
-#\#012 [Butterfree](http://www.serebii.net/pokedex-xy/012.shtml) - Bug/Flying
+#[\#012](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Butterfree](http://www.serebii.net/pokedex-xy/012.shtml) - Bug/Flying
 
 ![Butterfree](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/butterfree.gif)
 
-#\#013 [Weedle](http://www.serebii.net/pokedex-xy/013.shtml) - Bug/Poison
+#[\#013](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Weedle](http://www.serebii.net/pokedex-xy/013.shtml) - Bug/Poison
 
 ![Weedle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weedle.gif)
 
-#\#014 [Kakuna](http://www.serebii.net/pokedex-xy/014.shtml) - Bug/Poison
+#[\#014](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Kakuna](http://www.serebii.net/pokedex-xy/014.shtml) - Bug/Poison
 
 ![Kakuna](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kakuna.gif)
 
-#\#015 [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/015.shtml#mega) - Bug/Poison | Bug/Poison
+#[\#015](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/015.shtml#mega) - Bug/Poison | Bug/Poison
 
 ![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill.gif)
 ![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill-mega.gif)
 
-#\#016 [Pidgey](http://www.serebii.net/pokedex-xy/016.shtml) - Normal/Flying
+#[\#016](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pidgey](http://www.serebii.net/pokedex-xy/016.shtml) - Normal/Flying
 
 ![Pidgey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgey.gif)
 
-#\#017 [Pidgeotto](http://www.serebii.net/pokedex-xy/017.shtml) - Normal/Flying
+#[\#017](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pidgeotto](http://www.serebii.net/pokedex-xy/017.shtml) - Normal/Flying
 
 ![Pidgeotto](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeotto.gif)
 
-#\#018 [Pidgeot](http://www.serebii.net/pokedex-xy/018.shtml0)[(Mega)](http://www.serebii.net/pokedex-xy/018.shtml#mega) - Normal/Flying | Normal/Flying
+#[\#018](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pidgeot](http://www.serebii.net/pokedex-xy/018.shtml0)[(Mega)](http://www.serebii.net/pokedex-xy/018.shtml#mega) - Normal/Flying | Normal/Flying
 
 ![Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot.gif)
 ![Mega Pidgeot](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pidgeot-mega.gif)
 
-#\#019 [Rattata](http://www.serebii.net/pokedex-xy/019.shtml) - Normal
+#[\#019](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Rattata](http://www.serebii.net/pokedex-xy/019.shtml) - Normal
 
 ![Rattata](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rattata.gif)
 
-#\#020 [Raticate](http://www.serebii.net/pokedex-xy/020.shtml) - Normal
+#[\#020](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Raticate](http://www.serebii.net/pokedex-xy/020.shtml) - Normal
 
 ![Raticate](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raticate.gif)
 
-#\#021 [Spearow](http://www.serebii.net/pokedex-xy/021.shtml) - Normal/Flying
+#[\#021](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Spearow](http://www.serebii.net/pokedex-xy/021.shtml) - Normal/Flying
 
 ![Spearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spearow.gif)
 
-#\#022 [Fearow](http://www.serebii.net/pokedex-xy/022.shtml) - Normal/Flying
+#[\#022](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Fearow](http://www.serebii.net/pokedex-xy/022.shtml) - Normal/Flying
 
 ![Fearow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fearow.gif)
 
-#\#023 [Ekans](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
+#[\#023](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Ekans](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Ekans](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ekans.gif)
 
-#\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
+#[\#024](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
 
