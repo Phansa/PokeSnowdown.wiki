@@ -55,6 +55,7 @@ Defeating The Honorable allow you to unlock the following Pokemon -
 #\#229 [Houndoom](http://www.serebii.net/pokedex-xy/229.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/229.shtml#mega) - Dark/Fire | Dark/Fire
 
 ![Houndoom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/houndoom.gif)
+![Mega Houndoom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/houndoom-mega.gif)
 
 #\#230 [Kingdra](http://www.serebii.net/pokedex-xy/230.shtml) - Water/Dragon
 
