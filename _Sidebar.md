@@ -25,6 +25,7 @@
 + [Spongebob Squarepants](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
 + [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 + [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
++ [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
 + [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 
 3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
