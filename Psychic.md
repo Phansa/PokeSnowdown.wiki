@@ -4,100 +4,100 @@
 
 Defeating Psychic allows you to unlock the following Pokemon - 
 
-#\#169 [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) - Poison/Flying
+#[\#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) - Poison/Flying
 
 ![Crobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crobat.gif)
 
-#\#170 [Chinchou](http://www.serebii.net/pokedex-xy/170.shtml) - Water/Electric
+#[\#170](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Chinchou](http://www.serebii.net/pokedex-xy/170.shtml) - Water/Electric
 
 ![Chinchou](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chinchou.gif)
 
-#\#171 [Lanturn](http://www.serebii.net/pokedex-xy/171.shtml) - Water/Electric
+#[\#171](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Lanturn](http://www.serebii.net/pokedex-xy/171.shtml) - Water/Electric
 
 ![Lanturn](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lanturn.gif)
 
-#\#172 [Pichu](http://www.serebii.net/pokedex-xy/172.shtml) - Electric
+#[\#172](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Pichu](http://www.serebii.net/pokedex-xy/172.shtml) - Electric
 
 ![Pichu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pichu.gif)
 
-#\#173 [Cleffa](http://www.serebii.net/pokedex-xy/173.shtml) - Fairy
+#[\#173](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Cleffa](http://www.serebii.net/pokedex-xy/173.shtml) - Fairy
 
 ![Cleffa](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cleffa.gif)
 
-#\#174 [Igglybuff](http://www.serebii.net/pokedex-xy/174.shtml) - Normal/Fairy
+#[\#174](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Igglybuff](http://www.serebii.net/pokedex-xy/174.shtml) - Normal/Fairy
 
 ![Igglybuff](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/igglybuff.gif)
 
-#\#175 [Togepi](http://www.serebii.net/pokedex-xy/175.shtml) - Fairy
+#[\#175](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Togepi](http://www.serebii.net/pokedex-xy/175.shtml) - Fairy
 
 ![Togepi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/togepi.gif)
 
-#\#176 [Togetic](http://www.serebii.net/pokedex-xy/176.shtml) - Fairy/Flying
+#[\#176](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Togetic](http://www.serebii.net/pokedex-xy/176.shtml) - Fairy/Flying
 
 ![Togetic](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/togetic.gif)
 
-#\#177 [Natu](http://www.serebii.net/pokedex-xy/177.shtml) - Psychic/Flying
+#[\#177](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Natu](http://www.serebii.net/pokedex-xy/177.shtml) - Psychic/Flying
 
 ![Natu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/natu.gif)
 
-#\#178 [Xatu](http://www.serebii.net/pokedex-xy/178.shtml) - Psychic/Flying
+#[\#178](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Xatu](http://www.serebii.net/pokedex-xy/178.shtml) - Psychic/Flying
 
 ![Xatu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/xatu.gif)
 
-#\#179 [Mareep](http://www.serebii.net/pokedex-xy/179.shtml)
+#[\#179](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mareep](http://www.serebii.net/pokedex-xy/179.shtml)
 
 ![Mareep](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mareep.gif)
 
-#\#180 [Flaaffy](http://www.serebii.net/pokedex-xy/180.shtml) - Electric
+#[\#180](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Flaaffy](http://www.serebii.net/pokedex-xy/180.shtml) - Electric
 
 ![Flaaffy](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/flaaffy.gif)
 
-#\#181 [Ampharos](http://www.serebii.net/pokedex-xy/181.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/181.shtml#mega) - Electric | Electric/Dragon
+#[\#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ampharos](http://www.serebii.net/pokedex-xy/181.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/181.shtml#mega) - Electric | Electric/Dragon
 
 ![Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos.gif)
 ![Mega Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
 
-#\#182 [Bellossom](http://www.serebii.net/pokedex-xy/182.shtml) - Grass
+#[\#182](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Bellossom](http://www.serebii.net/pokedex-xy/182.shtml) - Grass
 
 ![Bellossom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bellossom.gif)
 
-#\#183 [Marill](http://www.serebii.net/pokedex-xy/183.shtml) - Water/Fairy
+#[\#183](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Marill](http://www.serebii.net/pokedex-xy/183.shtml) - Water/Fairy
 
 ![Marill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/marill.gif)
 
-#\#184 [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) - Water/Fairy
+#[\#184](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) - Water/Fairy
 
 ![Azumarill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azumarill.gif)
 
-#\#185 [Sudowoodo](http://www.serebii.net/pokedex-xy/185.shtml) - Rock
+#[\#185](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Sudowoodo](http://www.serebii.net/pokedex-xy/185.shtml) - Rock
 
 ![Sudowoodo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sudowoodo.gif)
 
-#\#186 [Politoed](http://www.serebii.net/pokedex-xy/186.shtml) - Water
+#[\#186](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Politoed](http://www.serebii.net/pokedex-xy/186.shtml) - Water
 
 ![Politoed](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/politoed.gif)
 
-#\#187 [Hoppip](http://www.serebii.net/pokedex-xy/187.shtml) - Grass/Flying
+#[\#187](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Hoppip](http://www.serebii.net/pokedex-xy/187.shtml) - Grass/Flying
 
 ![Hoppip](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hoppip.gif)
 
-#\#188 [Skiploom](http://www.serebii.net/pokedex-xy/188.shtml) - Grass/Flying
+#[\#188](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Skiploom](http://www.serebii.net/pokedex-xy/188.shtml) - Grass/Flying
 
 ![Skiploom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/skiploom.gif)
 
-#\#189 [Jumpluff](http://www.serebii.net/pokedex-xy/189.shtml) - Grass/Flying
+#[\#189](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Jumpluff](http://www.serebii.net/pokedex-xy/189.shtml) - Grass/Flying
 
 ![Jumpluff](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/jumpluff.gif)
 
-#\#190 [Aipom](http://www.serebii.net/pokedex-xy/190.shtml) - Normal
+#[\#190](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Aipom](http://www.serebii.net/pokedex-xy/190.shtml) - Normal
 
 ![Aipom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aipom.gif)
 
-#\#191 [Sunkern](http://www.serebii.net/pokedex-xy/191.shtml) - Grass
+#[\#191](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Sunkern](http://www.serebii.net/pokedex-xy/191.shtml) - Grass
 
 ![Sunkern](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sunkern.gif)
 
-#\#192 [Sunflora](http://www.serebii.net/pokedex-xy/192.shtml) - Grass
+#[\#192](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Sunflora](http://www.serebii.net/pokedex-xy/192.shtml) - Grass
 
 ![Sunflora](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sunflora.gif)
 
