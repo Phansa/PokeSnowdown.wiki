@@ -103,3 +103,8 @@ Defeating Bob allows you to unlock the following Pokemon -
 
 ![Linoone](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/linoone.gif)
 
+#The previous trainer is [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+
+#The next trainer is [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
+![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
