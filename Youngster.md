@@ -2,7 +2,7 @@
 
 ![Youngster Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/youngster.png)
 
-#Defeating Youngster allows you to unlock the following Pokemon -
+Defeating Youngster allows you to unlock the following Pokemon -
 
 #\#193 [Yanma](http://www.serebii.net/pokedex-xy/193.shtml) - Bug/Flying
 
