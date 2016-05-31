@@ -46,7 +46,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#142 - [Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml)][(Mega)](http://www.serebii.net/pokedex-xy/142.shtml#mega) - Rock/Flying | Rock/Flying
+#\#142 - [Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/142.shtml#mega) - Rock/Flying | Rock/Flying
 
 ![Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl.gif)
 ![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
