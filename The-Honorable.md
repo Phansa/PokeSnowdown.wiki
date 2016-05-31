@@ -2,4 +2,4 @@
 
 ![Honorable Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/honorable.png)
 
-Defeating the honorable allow you to unlock the following Pokemon -
+Defeating The Honorable allow you to unlock the following Pokemon -
