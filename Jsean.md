@@ -4,96 +4,96 @@
 
 Defeating Jsean allows you to unlock the following Pokemon -
 
-#\#457 [Lumineon](http://www.serebii.net/pokedex-xy/457.shtml) - Water
+#[\#457](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lumineon](http://www.serebii.net/pokedex-xy/457.shtml) - Water
 
 ![Lumineon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lumineon.gif)
 
-#\#458 [Mantyke](http://www.serebii.net/pokedex-xy/458.shtml) - Water/Flying
+#[\#458](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Mantyke](http://www.serebii.net/pokedex-xy/458.shtml) - Water/Flying
 
 ![Mantyke](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mantyke.gif)
 
-#\#459 [Snover](http://www.serebii.net/pokedex-xy/459.shtml) - Grass/Ice
+#[\#459](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Snover](http://www.serebii.net/pokedex-xy/459.shtml) - Grass/Ice
 
 ![Snover](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snover.gif)
 
-#\#460 [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
+#[\#460](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
 
 ![Abomasnow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Mega Abomasnow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
-#\#461 [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) - Dark/Ice
+#[\#461](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) - Dark/Ice
 
 ![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
 
-#\#462 [Magnezone](http://www.serebii.net/pokedex-xy/462.shtml) - Electric/Steel
+#[\#462](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Magnezone](http://www.serebii.net/pokedex-xy/462.shtml) - Electric/Steel
 
 ![Magnezone](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/magnezone.gif)
 
-#\#463 [Lickilicky](http://www.serebii.net/pokedex-xy/463.shtml) - Normal
+#[\#463](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Lickilicky](http://www.serebii.net/pokedex-xy/463.shtml) - Normal
 
 ![Lickilicky](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lickilicky.gif)
 
-#\#464 [Rhyperior](http://www.serebii.net/pokedex-xy/464.shtml) - Ground/Rock
+#[\#464](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Rhyperior](http://www.serebii.net/pokedex-xy/464.shtml) - Ground/Rock
 
 ![Rhyperior](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rhyperior.gif)
 
-#\#465 [Tangrowth](http://www.serebii.net/pokedex-xy/465.shtml) - Grass
+#[\#465](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Tangrowth](http://www.serebii.net/pokedex-xy/465.shtml) - Grass
 
 ![Tangrowth](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tangrowth.gif)
 
-#\#466 [Electivire](http://www.serebii.net/pokedex-xy/466.shtml) - Electric
+#[\#466](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Electivire](http://www.serebii.net/pokedex-xy/466.shtml) - Electric
 
 ![Electivire](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electivire.gif)
 
-#\#467 [Magmortar](http://www.serebii.net/pokedex-xy/467.shtml) - Fire
+#[\#467](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Magmortar](http://www.serebii.net/pokedex-xy/467.shtml) - Fire
 
 ![Magmortar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/magmortar.gif)
 
-#\#468 [Togekiss](http://www.serebii.net/pokedex-xy/468.shtml) - Fairy/Flying
+#[\#468](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Togekiss](http://www.serebii.net/pokedex-xy/468.shtml) - Fairy/Flying
 
 ![Togekiss](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/togekiss.gif)
 
-#\#469 [Yanmega](http://www.serebii.net/pokedex-xy/469.shtml) - Bug/Flying
+#[\#469](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Yanmega](http://www.serebii.net/pokedex-xy/469.shtml) - Bug/Flying
 
 ![Yanmega](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/yanmega.gif)
 
-#\#470 [Leafeon](http://www.serebii.net/pokedex-xy/470.shtml) - Green
+#[\#470](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Leafeon](http://www.serebii.net/pokedex-xy/470.shtml) - Green
 
 ![Leafeon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/leafeon.gif)
 
-#\#471 [Glaceon](http://www.serebii.net/pokedex-xy/471.shtml) - Green
+#[\#471](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Glaceon](http://www.serebii.net/pokedex-xy/471.shtml) - Green
 
 ![Glaceon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glaceon.gif)
 
-#\#472 [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) - Ground/Flying
+#[\#472](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) - Ground/Flying
 
 ![Gliscor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gliscor.gif)
 
-#\#473 [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) - Ice/Ground
+#[\#473](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) - Ice/Ground
 
 ![Mamoswine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mamoswine.gif)
 
-#\#474 [Porygon-Z](http://www.serebii.net/pokedex-xy/474.shtml) - Normal
+#[\#474](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Porygon-Z](http://www.serebii.net/pokedex-xy/474.shtml) - Normal
 
 ![Porygon-Z](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/porygonz.gif)
 
-#\#475 [Gallade](http://www.serebii.net/pokedex-xy/475.shtml) - Psychic/Fighting
+#[\#475](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gallade](http://www.serebii.net/pokedex-xy/475.shtml) - Psychic/Fighting
 
 ![Gallade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gallade.gif)
 
-#\#476 [Probopass](http://www.serebii.net/pokedex-xy/476.shtml) - Rock/Steel
+#[\#476](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Probopass](http://www.serebii.net/pokedex-xy/476.shtml) - Rock/Steel
 
 ![Probopass](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/probopass.gif)
 
-#\#477 [Dusknoir](http://www.serebii.net/pokedex-xy/477.shtml) - Ghost
+#[\#477](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Dusknoir](http://www.serebii.net/pokedex-xy/477.shtml) - Ghost
 
 ![Dusknoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dusknoir.gif)
 
-#\#478 [Froslass](http://www.serebii.net/pokedex-xy/478.shtml) - Ice/Ghost
+#[\#478](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Froslass](http://www.serebii.net/pokedex-xy/478.shtml) - Ice/Ghost
 
 ![Froslass](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/froslass.gif)
 
-#\#479 [Rotom](http://www.serebii.net/pokedex-xy/479.shtml)(Frost/Heat/Mow/Fan/Wash) - Electic/Ghost | Electic/Ice | Electic/Fire | Electic/Grass | Electic/Flying | Electic/Water
+#[\#479](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Rotom](http://www.serebii.net/pokedex-xy/479.shtml)(Frost/Heat/Mow/Fan/Wash) - Electic/Ghost | Electic/Ice | Electic/Fire | Electic/Grass | Electic/Flying | Electic/Water
 
 ![Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom.gif)
 ![Frost Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-frost.gif)
@@ -102,7 +102,7 @@ Defeating Jsean allows you to unlock the following Pokemon -
 ![Fan Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-fan.gif)
 ![Wash Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-wash.gif)
 
-#\#480 [Uxie](http://www.serebii.net/pokedex-xy/480.shtml) - Psychic
+#[\#480](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Uxie](http://www.serebii.net/pokedex-xy/480.shtml) - Psychic
 
 ![Uxie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/uxie.gif)
 
