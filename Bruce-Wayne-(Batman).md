@@ -116,7 +116,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-#\#383 [Groudon](http://www.serebii.net/pokedex-xy/383.shtml)(Primal)](http://www.serebii.net/pokedex-xy/383.shtml#mega) Ground | Ground/Fire
+#\#383 [Groudon](http://www.serebii.net/pokedex-xy/383.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/383.shtml#mega) Ground | Ground/Fire
 <br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
