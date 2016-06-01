@@ -25,103 +25,103 @@ Thunder Type Pokemon will defeat his flying type Pokemon, however you may want t
 
 Defeating Batman allows you to unlock the following Pokemon - 
 
-#\#361 [Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
+#[\#361](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Snorunt](http://www.serebii.net/pokedex-xy/361.shtml) - Ice
 <br>
 ![Snorunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorunt.gif)
 
-#\#362 [Glalie](http://www.serebii.net/pokedex-xy/362.shtml) - Ice
+#[\#362](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Glalie](http://www.serebii.net/pokedex-xy/362.shtml) - Ice
 <br>
 ![Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie.gif)
 
-#\#363 [Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
+#[\#363](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
 <br>
 ![Spheal](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spheal.gif)
 
-#\#364 [Sealeo](http://www.serebii.net/pokedex-xy/364.shtml) - Ice/Water
+#[\#364](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Sealeo](http://www.serebii.net/pokedex-xy/364.shtml) - Ice/Water
 <br>
 ![Sealeo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sealeo.gif)
 
-#\#365 [Walrein](http://www.serebii.net/pokedex-xy/365.shtml) - Ice/Water
+#[\#365](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Walrein](http://www.serebii.net/pokedex-xy/365.shtml) - Ice/Water
 <br>
 ![Walrein](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/walrein.gif)
 
-#\#366 [Clamperl](http://www.serebii.net/pokedex-xy/366.shtml) - Water
+#[\#366](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Clamperl](http://www.serebii.net/pokedex-xy/366.shtml) - Water
 <br>
 ![Clamperl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clamperl.gif)
 
-#\#367 [Huntail](http://www.serebii.net/pokedex-xy/367.shtml) - Water
+#[\#367](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Huntail](http://www.serebii.net/pokedex-xy/367.shtml) - Water
 <br>
 ![Huntail](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/huntail.gif)
 
-#\#368 [Gorebyss](http://www.serebii.net/pokedex-xy/368.shtml) - Water
+#[\#368](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Gorebyss](http://www.serebii.net/pokedex-xy/368.shtml) - Water
 <br>
 ![Gorebyss](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gorebyss.gif)
 
-#\#369 [Relicanth](http://www.serebii.net/pokedex-xy/369.shtml) - Water/Rock
+#[\#369](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Relicanth](http://www.serebii.net/pokedex-xy/369.shtml) - Water/Rock
 <br>
 ![Relicanth](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/relicanth.gif)
 
-#\#370 [Luvdisc](http://www.serebii.net/pokedex-xy/370.shtml) - Water
+#[\#370](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Luvdisc](http://www.serebii.net/pokedex-xy/370.shtml) - Water
 <br>
 ![Luvdisc](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/luvdisc.gif)
 
-#\#371 [Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
+#[\#371](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
 <br>
 ![Bagon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bagon.gif)
 
-#\#372 [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
+#[\#372](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Shelgon](http://www.serebii.net/pokedex-xy/372.shtml) - Dragon
 <br>
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
-#\#373 [Salamence(Mega)](http://www.serebii.net/pokedex-xy/373.shtml) Dragon/Flying | Dragon/Flying
+#[\#373](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Salamence(Mega)](http://www.serebii.net/pokedex-xy/373.shtml) Dragon/Flying | Dragon/Flying
 <br>
 ![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
 ![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence-mega.gif)
 
-#\#374 [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
+#[\#374](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
 <br>
 ![Beldum](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beldum.gif)
 
-#\#375 [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
+#[\#375](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Metang](http://www.serebii.net/pokedex-xy/375.shtml) - Steel/Psychic
 <br>
 ![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
-#\#376 [Metagross(Mega)](http://www.serebii.net/pokedex-xy/376.shtml) Steel/Psychic | Steel/Psychic
+#[\#376](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Metagross(Mega)](http://www.serebii.net/pokedex-xy/376.shtml) Steel/Psychic | Steel/Psychic
 <br>
 ![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
 ![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross-mega.gif)
 
-#\#377 [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
+#[\#377](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
 <br>
 ![Regirock](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regirock.gif)
 
-#\#378 [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
+#[\#378](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
 <br>
 ![Regice](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regice.gif)
 
-#\#379 [Registeel](http://www.serebii.net/pokedex-xy/379.shtml) - Steel
+#[\#379](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Registeel](http://www.serebii.net/pokedex-xy/379.shtml) - Steel
 <br>
 ![Registeel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/registeel.gif)
 
-#\#380 [Latias](http://www.serebii.net/pokedex-xy/380.shtml) - Dragon/Psychic
+#[\#380](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latias](http://www.serebii.net/pokedex-xy/380.shtml) - Dragon/Psychic
 <br>
 ![Latias](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latias.gif)
 
-#\#381 [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
+#[\#381](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
 <br>
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
-#\#382 [Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/382.shtml#mega) Water | Water
+#[\#382](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/382.shtml#mega) Water | Water
 <br>
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-#\#383 [Groudon](http://www.serebii.net/pokedex-xy/383.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/383.shtml#mega) Ground | Ground/Fire
+#[\#383](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Groudon](http://www.serebii.net/pokedex-xy/383.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/383.shtml#mega) Ground | Ground/Fire
 <br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
-#\#384 [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/384.shtml#mega) Dragon/Flying | Dragon/Flying 
+#[\#384](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/384.shtml#mega) Dragon/Flying | Dragon/Flying 
 <br>
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
