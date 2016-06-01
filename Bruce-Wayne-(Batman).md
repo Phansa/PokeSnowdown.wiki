@@ -111,17 +111,17 @@ Defeating Batman allows you to unlock the following Pokemon -
 <br>
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
 
-#\#382 [Kyogre(Primal)](http://www.serebii.net/pokedex-xy/382.shtml) Water | Water
+#\#382 [Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/382.shtml#mega) Water | Water
 <br>
 ![Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre.gif)
 ![Primal Kyogre](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyogre-primal.gif)
 
-#\#383 [Groudon(Primal)](http://www.serebii.net/pokedex-xy/383.shtml) Ground | Ground/Fire
+#\#383 [Groudon](http://www.serebii.net/pokedex-xy/383.shtml)(Primal)](http://www.serebii.net/pokedex-xy/383.shtml#mega) Ground | Ground/Fire
 <br>
 ![Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon.gif)
 ![Primal Groudon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/groudon-primal.gif)
 
-#\#384 [Rayquaza(Mega)](http://www.serebii.net/pokedex-xy/384.shtml) Dragon/Flying | Dragon/Flying 
+#\#384 [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/384.shtml#mega) Dragon/Flying | Dragon/Flying 
 <br>
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
