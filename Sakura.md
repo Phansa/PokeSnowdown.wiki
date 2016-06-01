@@ -89,16 +89,16 @@ Defeating Sakura allows you to unlock the following Pokemon -
 
 ![Tropius](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tropius.gif)
 
-#[\#358](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Chimecho](http://www.serebii.net/pokedex-xy/358.shtml) - Psychic
+#[\#358](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Chimecho](http://www.serebii.net/pokedex-xy/358.shtml) - Psychic
 
 ![Chimecho](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chimecho.gif)
 
-#[\#359](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Absol](http://www.serebii.net/pokedex-xy/359.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/359.shtml#mega) - Dark | Dark
+#[\#359](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Absol](http://www.serebii.net/pokedex-xy/359.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/359.shtml#mega) - Dark | Dark
 
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
 ![Mega Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 
-#[\#360](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Wynaut](http://www.serebii.net/pokedex-xy/360.shtml) - Psychic
+#[\#360](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Wynaut](http://www.serebii.net/pokedex-xy/360.shtml) - Psychic
 
 ![Wynaut](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wynaut.gif)
 
