@@ -8,65 +8,33 @@ Defeating Spongebob allows you to unlock the following Pokemon -
 
 ![Jirachi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/jirachi.gif)
 
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
-
 #[\#386](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Deoxys](http://www.serebii.net/pokedex-xy/386.shtml) - Psychic
 
 ![Deoxys](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/deoxys.gif)
-
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
 #[\#387](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Turtwig](http://www.serebii.net/pokedex-xy/387.shtml) - Grass
 
 ![Turtwig](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/turtwig.gif)
 
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
-
 #[\#388](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Grotle](http://www.serebii.net/pokedex-xy/388.shtml) - Grass
 
 ![Grotle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/grotle.gif)
-
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
 #[\#389](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Torterra](http://www.serebii.net/pokedex-xy/389.shtml) - Grass/Ground
 
 ![Torterra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/torterra.gif)
 
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
-
 #[\#390](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Chimchar](http://www.serebii.net/pokedex-xy/390.shtml) - Fire
 
 ![Chimchar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chimchar.gif)
-
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
 #[\#391](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Monferno](http://www.serebii.net/pokedex-xy/391.shtml) - Fire/Fighting
 
 ![Monferno](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/monferno.gif)
 
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
-
 #[\#392](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) - Fire/Fighting
 
 ![Infernape](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/infernape.gif)
-
-Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
-
-![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
 #[\#393](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Piplup](http://www.serebii.net/pokedex-xy/393.shtml) - Water
 
