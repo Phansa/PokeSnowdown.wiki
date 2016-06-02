@@ -4,6 +4,113 @@
 
 Defeating Angela allows you to unlock the following Pokemon -
 
+#[\#649](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Genesect](http://www.serebii.net/pokedex-xy/649.shtml) - Bug/Steel
+
+![Genesect](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/genesect.gif)
+
+#[\#650](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chespin](http://www.serebii.net/pokedex-xy/650.shtml) - Grass
+
+![Chespin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chespin.gif)
+
+#[\#651](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Quilladin](http://www.serebii.net/pokedex-xy/651.shtml) - Grass
+
+![Quilladin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quilladin.gif)
+
+#[\#652](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) - Grass/Fighting
+
+![Chesnaught](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chesnaught.gif)
+
+#[\#653](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Fennekin](http://www.serebii.net/pokedex-xy/653.shtml) - Fire
+
+![Fennekin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fennekin.gif)
+
+#[\#654](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Braixen](http://www.serebii.net/pokedex-xy/654.shtml) - Fire
+
+![Braixen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/braixen.gif)
+
+#[\#655](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Delphox](http://www.serebii.net/pokedex-xy/655.shtml) - Fire/Psychic
+
+![Delphox](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/delphox.gif)
+
+#[\#656](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Froakie](http://www.serebii.net/pokedex-xy/656.shtml) - Water
+
+![Froakie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/froakie.gif)
+
+#[\#657](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Frogadier](http://www.serebii.net/pokedex-xy/657.shtml) - Water
+
+![Frogadier](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/frogadier.gif)
+
+#[\#658](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Greninja](http://www.serebii.net/pokedex-xy/658.shtml) - Water/Dark
+
+![Greninja](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/greninja.gif)
+
+#[\#659](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bunnelby](http://www.serebii.net/pokedex-xy/659.shtml) - Normal
+
+![Bunnelby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bunnelby.gif)
+
+#[\#660](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) - Normal/Ground
+
+![Diggersby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diggersby.gif)
+
+#[\#661](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Fletchling](http://www.serebii.net/pokedex-xy/661.shtml) - Normal/Flying
+
+![Fletchling](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fletchling.gif)
+
+#[\#662](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Fletchinder](http://www.serebii.net/pokedex-xy/662.shtml) - Fire/Flying
+
+![Fletchinder](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/fletchinder.gif)
+
+#[\#663](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Talonflame](http://www.serebii.net/pokedex-xy/663.shtml) - Fire/Flying
+
+![Talonflame](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/talonflame.gif)
+
+#[\#664](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Scatterbug](http://www.serebii.net/pokedex-xy/664.shtml) - Bug
+
+![Scatterbug](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scatterbug.gif)
+
+#[\#665](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Spewpa](http://www.serebii.net/pokedex-xy/665.shtml) - Bug
+
+![Spewpa](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/spewpa.gif)
+
+#[\#666](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Vivillon](http://www.serebii.net/pokedex-xy/666.shtml) - Bug/Flying
+
+![Vivillon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/vivillon.gif)
+
+#[\#667](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Litleo](http://www.serebii.net/pokedex-xy/667.shtml) - Fire/Normal
+
+![Litleo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/litleo.gif)
+
+#[\#668](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pyroar](http://www.serebii.net/pokedex-xy/668.shtml) - Fire/Normal
+
+![Pyroar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pyroar.gif)
+
+#[\#669](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Flabébé](http://www.serebii.net/pokedex-xy/669.shtml) - Fairy
+
+![Flabébé](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/flabebe.gif)
+
+#[\#670](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Floette](http://www.serebii.net/pokedex-xy/670.shtml) - Fairy
+
+![Floette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/floette.gif)
+
+#[\#671](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Florges](http://www.serebii.net/pokedex-xy/671.shtml) - Fairy
+
+![Florges](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/florges.gif)
+
+#[\#672](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Skiddo](http://www.serebii.net/pokedex-xy/672.shtml) - Grass
+
+![Skiddo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/skiddo.gif)
+
+#[\#673](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Gogoat](http://www.serebii.net/pokedex-xy/673.shtml) - Grass
+
+![Gogoat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gogoat.gif)
+
+#[\#674](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pancham](http://www.serebii.net/pokedex-xy/674.shtml) - Fighting
+
+![Pancham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pancham.gif)
+
+#[\#675](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pangoro](http://www.serebii.net/pokedex-xy/675.shtml) - Fighting/Dark
+
+![Pangoro](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pangoro.gif)
 #The previous trainer is [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
