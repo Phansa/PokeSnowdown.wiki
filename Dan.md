@@ -52,6 +52,54 @@ Defeating Dan allows you to unlock the following Pokemon -
 
 ![Haxorus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/haxorus.gif)
 
+#[\#613](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cubchoo](http://www.serebii.net/pokedex-xy/613.shtml) - Ice
+
+![Cubchoo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cubchoo.gif)
+
+#[\#614](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Beartic](http://www.serebii.net/pokedex-xy/614.shtml) - Ice
+
+![Beartic](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beartic.gif)
+
+#[\#615](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cryogonal](http://www.serebii.net/pokedex-xy/615.shtml) - Ice
+
+![Cryogonal](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cryogonal.gif)
+
+#[\#616](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Shelmet](http://www.serebii.net/pokedex-xy/616.shtml) - Bug
+
+![Shelmet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelmet.gif)
+
+#[\#617](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml) - Bug
+
+![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
+
+#[\#618](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Stunfisk](http://www.serebii.net/pokedex-xy/618.shtml) - Ground/Electric
+
+![Stunfisk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/stunfisk.gif)
+
+#[\#619](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Mienfoo](http://www.serebii.net/pokedex-xy/619.shtml) - Fighting
+
+![Mienfoo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mienfoo.gif)
+
+#[\#620](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Mienshao](http://www.serebii.net/pokedex-xy/620.shtml) - Fighting
+
+![Mienshao](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mienshao.gif)
+
+#[\#621](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Druddigon](http://www.serebii.net/pokedex-xy/621.shtml) - Dragon
+
+![Druddigon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/druddigon.gif)
+
+#[\#622](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Golett](http://www.serebii.net/pokedex-xy/622.shtml) - Ground/Ghost
+
+![Golett](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/golett.gif)
+
+#[\#623](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Golurk](http://www.serebii.net/pokedex-xy/623.shtml) - Ground/Ghost
+
+![Golurk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/golurk.gif)
+
+#[\#624](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Pawniard](http://www.serebii.net/pokedex-xy/624.shtml) - Dark/Steel
+
+![Pawniard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pawniard.gif)
+
 #The previous trainer is [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 ![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
 
