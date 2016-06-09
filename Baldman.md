@@ -3,6 +3,24 @@
 
 ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
 
+![Mega Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
+![Mega Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
+![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcanine.gif)
+![Mega Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill-mega.gif)
+![Chandelure](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chandelure.gif)
+![Chesnaught](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chesnaught.gif)
+![Cobalion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cobalion.gif)
+![Cresselia](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cresselia.gif)
+![Mega Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar-mega.gif)
+![Nidoking](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoking.gif)
+![Nidoqueen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoqueen.gif)
+![Mega Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye.gif)
+![Mega Tyranitar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tyranitar-mega.gif)
+![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusau-mega.gif)
+![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
+
+Team (from left to right) -
+
 Defeating Baldman allows you to unlock the following Pokemon -
 
 #[\#001](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
