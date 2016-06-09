@@ -6,6 +6,7 @@
 ![Kabutops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kabutops.gif)
 
 Team (from left to right) -
+
 [Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying), [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
 
 Defeating Jsean allows you to unlock the following Pokemon -
