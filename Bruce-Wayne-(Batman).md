@@ -104,13 +104,15 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 ![Registeel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/registeel.gif)
 
-#[\#380](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latias](http://www.serebii.net/pokedex-xy/380.shtml) - Dragon/Psychic
+#[\#380](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latias](http://www.serebii.net/pokedex-xy/380.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/380.shtml#mega) - Dragon/Psychic | Dragon/Psychic
 
 ![Latias](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latias.gif)
+![Mega Latias](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latias-mega.gif)
 
-#[\#381](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latios](http://www.serebii.net/pokedex-xy/381.shtml) - Dragon/Psychic
+#[\#381](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latios](http://www.serebii.net/pokedex-xy/381.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/381.shtml#mega) - Dragon/Psychic | Dragon/Psychic
 
 ![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
+![Mega Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios-mega.gif)
 
 #[\#382](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Kyogre](http://www.serebii.net/pokedex-xy/382.shtml)[(Primal)](http://www.serebii.net/pokedex-xy/382.shtml#mega) Water | Water
 
