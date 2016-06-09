@@ -8,7 +8,7 @@ On this page you will find all of the Pokemon in alphabetical order.
 
 [This](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) page starts the Pokedex listed in numerical order.
 
-#\#460 - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
+#[\#460](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
 
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
@@ -17,7 +17,7 @@ Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reape
 
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
-#\#063 - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
+#[\#063](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
 ![Abra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abra.gif)
 
@@ -25,7 +25,7 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-#\#359 - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/359.shtml#mega) - Dark | Dark
+#[\#359](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) - [Absol](http://www.serebii.net/pokedex-xy/359.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/359.shtml#mega) - Dark | Dark
 
 ![Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol.gif)
 ![Mega-Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
@@ -34,7 +34,7 @@ Unlocked by defeating [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
-#\#617 - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml) - Bug
+#[\#617](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) - [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml) - Bug
 
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 
@@ -42,7 +42,7 @@ Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-#\#681 - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml) - Steel/Ghost
+#[\#681](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) - [Aegislash](http://www.serebii.net/pokedex-xy/681.shtml) - Steel/Ghost
 
 ![Aegislash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aegislash.gif)
 
@@ -50,7 +50,7 @@ Unlocked by defeating [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/N
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#142 - [Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/142.shtml#mega) - Rock/Flying | Rock/Flying
+#[\#142](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) - [Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/142.shtml#mega) - Rock/Flying | Rock/Flying
 
 ![Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl.gif)
 ![Mega-Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
@@ -59,7 +59,7 @@ Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falk
 
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
 
-#\#306 [Aggron](http://www.serebii.net/pokedex-xy/306.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/306.shtml#mega) - Steel/Rock | Steel
+#[\#306](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Aggron](http://www.serebii.net/pokedex-xy/306.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/306.shtml#mega) - Steel/Rock | Steel
 
 ![Aggron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aggron.gif)
 ![Mega Aggron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aggron-mega.gif)
@@ -68,7 +68,7 @@ Unlocked by defeating [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Fr
 
 ![Freddrick](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freddrick.gif)
 
-#\#190 [Aipom](http://www.serebii.net/pokedex-xy/190.shtml) - Normal
+#[\#190](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Aipom](http://www.serebii.net/pokedex-xy/190.shtml) - Normal
 
 ![Aipom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aipom.gif)
 
@@ -76,7 +76,7 @@ Unlocked by defeating [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psyc
 
 ![Psychic](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/psychic.gif)
 
-#\#065 [Alakazam](http://www.serebii.net/pokedex-xy/065.shtml0)[(Mega)](http://www.serebii.net/pokedex-xy/065.shtml#mega) - Psychic | Psychic
+#[\#065](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Alakazam](http://www.serebii.net/pokedex-xy/065.shtml0)[(Mega)](http://www.serebii.net/pokedex-xy/065.shtml#mega) - Psychic | Psychic
 
 ![Alakazam](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/alakazam.gif)
 ![Mega Alakazam](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/alakazam-mega.gif)
@@ -85,7 +85,7 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-#\#594 [Alomomola](http://www.serebii.net/pokedex-xy/594.shtml) - Water
+#[\#594](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Alomomola](http://www.serebii.net/pokedex-xy/594.shtml) - Water
 
 ![Alomomola](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/alomomola.gif)
 
@@ -93,7 +93,7 @@ Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 
 ![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
 
-#\#334 [Altaria](http://www.serebii.net/pokedex-xy/334.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/334.shtml#mega) - Dragon/Flying | Dragon/Fairy
+#[\#334](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Altaria](http://www.serebii.net/pokedex-xy/334.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/334.shtml#mega) - Dragon/Flying | Dragon/Fairy
 
 ![Altaria](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/altaria.gif)
 ![Mega Altaria](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/altaria-mega.gif)
@@ -102,7 +102,7 @@ Unlocked by defeating [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki
 
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
 
-#\#698 [Amaura](http://www.serebii.net/pokedex-xy/698.shtml) - Rock/Ice
+#[\#698](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Amaura](http://www.serebii.net/pokedex-xy/698.shtml) - Rock/Ice
 
 ![Amaura](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/amaura.gif)
 
@@ -110,7 +110,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#424 [Ambipom](http://www.serebii.net/pokedex-xy/424.shtml) - Normal
+#[\#424](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Ambipom](http://www.serebii.net/pokedex-xy/424.shtml) - Normal
 
 ![Ambipom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ambipom.gif)
 
@@ -118,7 +118,7 @@ Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Be
 
 ![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
 
-#\#591 [Amoonguss](http://www.serebii.net/pokedex-xy/591.shtml) - Grass/Poison
+#[\#591](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Amoonguss](http://www.serebii.net/pokedex-xy/591.shtml) - Grass/Poison
 
 ![Amoonguss](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/amoonguss.gif)
 
@@ -126,7 +126,7 @@ Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 
 ![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
 
-#\#181 [Ampharos](http://www.serebii.net/pokedex-xy/181.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/181.shtml#mega) - Electric | Electric/Dragon
+#[\#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ampharos](http://www.serebii.net/pokedex-xy/181.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/181.shtml#mega) - Electric | Electric/Dragon
 
 ![Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos.gif)
 ![Mega Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
@@ -135,7 +135,7 @@ Unlocked by defeating [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psyc
 
 ![Psychic](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/psychic.gif)
 
-#\#347 [Anorith](http://www.serebii.net/pokedex-xy/347.shtml) - Rock/Bug
+#[\#347](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Anorith](http://www.serebii.net/pokedex-xy/347.shtml) - Rock/Bug
 
 ![Anorith](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/anorith.gif)
 
@@ -143,7 +143,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-#\#024 [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
+#[\#024](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Arbok](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
 
 ![Arbok](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arbok.gif)
 
@@ -151,7 +151,7 @@ Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Bald
 
 ![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
 
-#\#059 [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) - Fire
+#[\#059](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) - Fire
 
 ![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcanine.gif)
 
@@ -159,7 +159,7 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-#\#493 [Arceus](http://www.serebii.net/pokedex-xy/493.shtml) - Normal
+#[\#493](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Arceus](http://www.serebii.net/pokedex-xy/493.shtml) - Normal
 
 ![Arceus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arceus.gif)
 
@@ -167,7 +167,7 @@ Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
 
-#\#566 [Archen](http://www.serebii.net/pokedex-xy/566.shtml) - Rock/Flying
+#[\#566](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Archen](http://www.serebii.net/pokedex-xy/566.shtml) - Rock/Flying
 
 ![Archen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/archen.gif)
 
@@ -175,7 +175,7 @@ Unlocked by defeating [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamch
 
 ![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
 
-#\#567 [Archeops](http://www.serebii.net/pokedex-xy/567.shtml) - Rock/Flying
+#[\#567](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Archeops](http://www.serebii.net/pokedex-xy/567.shtml) - Rock/Flying
 
 ![Archeops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/archeops.gif)
 
@@ -183,7 +183,7 @@ Unlocked by defeating [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamch
 
 ![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
 
-#\#168 [Ariados](http://www.serebii.net/pokedex-xy/168.shtml) - Bug/Poison
+#[\#168](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ariados](http://www.serebii.net/pokedex-xy/168.shtml) - Bug/Poison
 
 ![Ariados](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ariados.gif)
 
@@ -191,7 +191,7 @@ Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatma
 
 ![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
 
-#\#348 [Armaldo](http://www.serebii.net/pokedex-xy/348.shtml) - Rock/Bug
+#[\#348](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Armaldo](http://www.serebii.net/pokedex-xy/348.shtml) - Rock/Bug
 
 ![Armaldo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/armaldo.gif)
 
@@ -199,7 +199,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-#\#683 [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) - Fairy
+#[\#683](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) - Fairy
 
 ![Aromatisse](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/aromatisse.gif)
 
@@ -207,7 +207,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#304 [Aron](http://www.serebii.net/pokedex-xy/304.shtml) - Steel/Rock
+#[\#304](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Aron](http://www.serebii.net/pokedex-xy/304.shtml) - Steel/Rock
 
 ![Aron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aron.gif)
 
@@ -215,7 +215,7 @@ Unlocked by defeating [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Fr
 
 ![Freddrick](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freddrick.gif)
 
-#\#144 [Articuno](http://www.serebii.net/pokedex-xy/144.shtml) - Ice/Flying
+#[\#144](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Articuno](http://www.serebii.net/pokedex-xy/144.shtml) - Ice/Flying
 
 ![Articuno](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/articuno.gif)
 
@@ -223,7 +223,7 @@ Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falk
 
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
 
-#\#531 [Audino](http://www.serebii.net/pokedex-xy/531.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/531.shtml#mega) - Normal | Normal/Fairy
+#[\#531](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Audino](http://www.serebii.net/pokedex-xy/531.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/531.shtml#mega) - Normal | Normal/Fairy
 
 ![Audino](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/audino.gif)
 ![Mega Audino](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/audino-mega.gif)
@@ -232,7 +232,7 @@ Unlocked by defeating [Freiza](https://github.com/Phansa/PokeSnowdown/wiki/Freiz
 
 ![Freiza](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freiza.gif)
 
-#\#699 [Aurorus](http://www.serebii.net/pokedex-xy/699.shtml) - Rock/Ice
+#[\#699](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Aurorus](http://www.serebii.net/pokedex-xy/699.shtml) - Rock/Ice
 
 ![Aurorus](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/aurorus.gif)
 
@@ -240,7 +240,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#713 [Avalugg](http://www.serebii.net/pokedex-xy/713.shtml) - Ice
+#[\#713](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Avalugg](http://www.serebii.net/pokedex-xy/713.shtml) - Ice
 
 ![Avalugg](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/avalugg.gif)
 
@@ -248,7 +248,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#610 [Axew](http://www.serebii.net/pokedex-xy/610.shtml) - Dragon
+#[\#610](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Axew](http://www.serebii.net/pokedex-xy/610.shtml) - Dragon
 
 ![Axew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/axew.gif)
 
@@ -256,7 +256,7 @@ Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-#\#482 [Azelf](http://www.serebii.net/pokedex-xy/482.shtml) - Psychic
+#[\#482](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Azelf](http://www.serebii.net/pokedex-xy/482.shtml) - Psychic
 
 ![Azelf](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azelf.gif)
 
@@ -264,7 +264,7 @@ Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
 
-#\#184 [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) - Water/Fairy
+#[\#184](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) - Water/Fairy
 
 ![Azumarill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azumarill.gif)
 
@@ -272,7 +272,7 @@ Unlocked by defeating [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psyc
 
 ![Psychic](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/psychic.gif)
 
-#\#298 [Azurill](http://www.serebii.net/pokedex-xy/298.shtml) - Normal/Fairy
+#[\#298](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Azurill](http://www.serebii.net/pokedex-xy/298.shtml) - Normal/Fairy
 
 ![Azurill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azurill.gif)
 
@@ -280,7 +280,7 @@ Unlocked by defeating [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Fr
 
 ![Freddrick](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freddrick.gif)
 
-#\#371 [Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
+#[\#371](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Bagon](http://www.serebii.net/pokedex-xy/371.shtml) - Dragon
 
 ![Bagon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bagon.gif)
 
@@ -288,7 +288,7 @@ Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowd
 
 ![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
-#\#343 [Baltoy](http://www.serebii.net/pokedex-xy/343.shtml) - Ground/Psychic
+#[\#343](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Baltoy](http://www.serebii.net/pokedex-xy/343.shtml) - Ground/Psychic
 
 ![Baltoy](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/baltoy.gif)
 
@@ -296,7 +296,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-#\#354 [Banette](http://www.serebii.net/pokedex-xy/354.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/354.shtml#mega) - Ghost | Ghost
+#[\#354](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Banette](http://www.serebii.net/pokedex-xy/354.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/354.shtml#mega) - Ghost | Ghost
 
 ![Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette.gif)
 ![Mega Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette-mega.gif)
@@ -305,7 +305,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-#\#689 [Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml) - Rock/Water
+#[\#689](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Barbaracle](http://www.serebii.net/pokedex-xy/689.shtml) - Rock/Water
 
 ![Barbaracle](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/barbaracle.gif)
 
@@ -313,7 +313,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#339 [Barboach](http://www.serebii.net/pokedex-xy/339.shtml) - Water/Ground
+#[\#339](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Barboach](http://www.serebii.net/pokedex-xy/339.shtml) - Water/Ground
 
 ![Barboach](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/barboach.gif)
 
@@ -321,7 +321,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-#\#550 [Basculin](http://www.serebii.net/pokedex-xy/550.shtml) - Water
+#[\#550](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Basculin](http://www.serebii.net/pokedex-xy/550.shtml) - Water
 
 ![Basculin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/basculin.gif)
 
@@ -329,7 +329,7 @@ Unlocked by defeating [Freiza](https://github.com/Phansa/PokeSnowdown/wiki/Freiz
 
 ![Freiza](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freiza.gif)
 
-#\#411 [Bastiodon](http://www.serebii.net/pokedex-xy/411.shtml) - Rock/Steel
+#[\#411](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Bastiodon](http://www.serebii.net/pokedex-xy/411.shtml) - Rock/Steel
 
 ![Bastiodon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bastiodon.gif)
 
@@ -337,7 +337,7 @@ Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Be
 
 ![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
 
-#\#153 [Bayleef](http://www.serebii.net/pokedex-xy/153.shtml) - Grass
+#[\#153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Bayleef](http://www.serebii.net/pokedex-xy/153.shtml) - Grass
 
 ![Bayleef](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bayleef.gif)
 
@@ -345,7 +345,7 @@ Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatma
 
 ![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
 
-#\#614 [Beartic](http://www.serebii.net/pokedex-xy/614.shtml) - Ice
+#[\#614](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Beartic](http://www.serebii.net/pokedex-xy/614.shtml) - Ice
 
 ![Beartic](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beartic.gif)
 
@@ -353,7 +353,7 @@ Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-#\#267 [Beautifly](http://www.serebii.net/pokedex-xy/267.shtml) - Bug/Flying
+#[\#267](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Beautifly](http://www.serebii.net/pokedex-xy/267.shtml) - Bug/Flying
 
 ![Beautifly](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beautifly.gif)
 
@@ -361,7 +361,7 @@ Unlocked by defeating [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
 
 ![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
 
-#\#015 [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/015.shtml#mega) - Bug/Poison | Bug/Poison
+#[\#015](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/015.shtml#mega) - Bug/Poison | Bug/Poison
 
 ![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill.gif)
 ![Mega Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill-mega.gif)
@@ -370,7 +370,7 @@ Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Bald
 
 ![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
 
-#\#606 [Beheeyem](http://www.serebii.net/pokedex-xy/606.shtml) - Psychic
+#[\#606](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Beheeyem](http://www.serebii.net/pokedex-xy/606.shtml) - Psychic
 
 ![Beheeyem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beheeyem.gif)
 
@@ -378,7 +378,7 @@ Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
 
-#\#374 [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
+#[\#374](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Beldum](http://www.serebii.net/pokedex-xy/374.shtml) - Steel/Psychic
 
 ![Beldum](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beldum.gif)
 
@@ -386,7 +386,7 @@ Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowd
 
 ![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
-#\#182 [Bellossom](http://www.serebii.net/pokedex-xy/182.shtml) - Grass
+#[\#182](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Bellossom](http://www.serebii.net/pokedex-xy/182.shtml) - Grass
 
 ![Bellossom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bellossom.gif)
 
@@ -394,7 +394,7 @@ Unlocked by defeating [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psyc
 
 ![Psychic](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/psychic.gif)
 
-#\#069 [Bellsprout](http://www.serebii.net/pokedex-xy/069.shtml) - Grass/Poison
+#[\#069](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Bellsprout](http://www.serebii.net/pokedex-xy/069.shtml) - Grass/Poison
 
 ![Bellsprout](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bellsprout.gif)
 
@@ -450,3 +450,20 @@ Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reape
 Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 
 ![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
+
+#[\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Blaziken](http://www.serebii.net/pokedex-xy/257.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/257.shtml#mega) - Fire/Fighting | Fire/Fighting
+
+![Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken.gif)
+![Mega Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken-mega.gif)
+
+Unlocked by defeating [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
+
+![Bob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
+
+#[\#242](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Blissey](http://www.serebii.net/pokedex-xy/242.shtml) - Normal
+
+![Blissey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blissey.gif)
+
+Unlocked by defeating [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
+
+![Bob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
