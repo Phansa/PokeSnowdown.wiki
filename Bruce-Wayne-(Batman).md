@@ -29,9 +29,14 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 ![Snorunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorunt.gif)
 
-#[\#362](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Glalie](http://www.serebii.net/pokedex-xy/362.shtml) - Ice
+#\#362 [Glalie](http://www.serebii.net/pokedex-xy/362.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/362.shtml#mega) - Ice | Ice
 
 ![Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie.gif)
+![Mega Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie-mega.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
 #[\#363](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
 
