@@ -402,7 +402,7 @@ Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/
 
 ![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
-#\#712[Bergmite](http://www.serebii.net/pokedex-xy/712.shtml) - Ice
+#[\#712](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Bergmite](http://www.serebii.net/pokedex-xy/712.shtml) - Ice
 
 ![Bergmite](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/bergmite.gif)
 
@@ -410,7 +410,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#400 [Bibarel](http://www.serebii.net/pokedex-xy/400.shtml) - Normal
+#[\#400](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Bibarel](http://www.serebii.net/pokedex-xy/400.shtml) - Normal
 
 ![Bibarel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bibarel.gif)
 
