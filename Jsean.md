@@ -2,6 +2,12 @@
 
 ![Jsean Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/j-sean.png)
 
+![Scyther](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scyther.gif)
+![Kabutops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kabutops.gif)
+
+Team (from left to right) -
+[Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying), [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
+
 Defeating Jsean allows you to unlock the following Pokemon -
 
 #[\#457](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lumineon](http://www.serebii.net/pokedex-xy/457.shtml) - Water
