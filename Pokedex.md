@@ -433,3 +433,20 @@ Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Sp
 Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+
+#\#625 [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) - Dark/Steel
+
+![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
+
+Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
+
+![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+
+#[\#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051/) [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/009.shtml#mega) - Water | Water
+
+![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
+![Mega Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise-mega.gif)
+
+Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+
+![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
