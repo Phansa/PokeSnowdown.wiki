@@ -2,7 +2,7 @@
  *Note once all these trainer pages have been made, go back and update the trainer names with links to them.
 -->
 
-In this sub-wiki you will find a list of all the Pokemon unlock able in the game, and the trainers you need to fight in order to unlock them.
+In this sub-wiki you will find a list of all the Pokemon unlockable in the game, and the trainers you need to battle in order to unlock them.
 
 On this page you will find all of the Pokemon in alphabetical order.
 
