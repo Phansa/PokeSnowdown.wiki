@@ -21,6 +21,8 @@
 
 Team (from left to right) -
 
+![Mega Absol](http://www.serebii.net/pokedex-xy/359.shtml#mega)- Dark,
+
 Defeating Baldman allows you to unlock the following Pokemon -
 
 #[\#001](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Bulbasaur](http://www.serebii.net/pokedex-xy/001.shtml) - Grass/Poison
