@@ -418,7 +418,7 @@ Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Sp
 
 ![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
-#\#399 [Bidoof](http://www.serebii.net/pokedex-xy/399.shtml) - Normal
+#[\#399](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Bidoof](http://www.serebii.net/pokedex-xy/399.shtml) - Normal
 
 ![Bidoof](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bidoof.gif)
 
@@ -426,7 +426,7 @@ Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Sp
 
 ![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
-#\#688 [Binacle](http://www.serebii.net/pokedex-xy/688.shtml) - Rock/Water
+#[\#688](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Binacle](http://www.serebii.net/pokedex-xy/688.shtml) - Rock/Water
 
 ![Binacle](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/binacle.gif)
 
@@ -434,7 +434,7 @@ Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hy
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
 
-#\#625 [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) - Dark/Steel
+#[\#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) - Dark/Steel
 
 ![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
 
@@ -442,7 +442,7 @@ Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reape
 
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
-#[\#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051/) [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/009.shtml#mega) - Water | Water
+#[\#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/009.shtml#mega) - Water | Water
 
 ![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
 ![Mega Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise-mega.gif)
