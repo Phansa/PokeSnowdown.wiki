@@ -16,7 +16,7 @@
 ![Nidoqueen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoqueen.gif)
 ![Mega Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye.gif)
 ![Mega Tyranitar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tyranitar-mega.gif)
-![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusau-mega.gif)
+![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur-mega.gif)
 ![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
 
 Team (from left to right) -
