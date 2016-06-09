@@ -41,9 +41,10 @@ Defeating Falkner allows you to unlock the following Pokemon -
 
 ![Magikarp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/magikarp.gif)
 
-#[\#130](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Gyarados](http://www.serebii.net/pokedex-xy/130.shtml) - Water/Flying
+#[\#130](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Gyarados](http://www.serebii.net/pokedex-xy/130.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/130.shtml#mega) - Water/Flying | Water/Dark
 
 ![Gyarados](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gyarados.gif)
+![Mega Gyarados](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gyarados-mega.gif)
 
 #[\#131](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Lapras](http://www.serebii.net/pokedex-xy/131.shtml) - Water/Ice
 
