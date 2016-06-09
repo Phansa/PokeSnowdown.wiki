@@ -74,7 +74,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 ![Shelgon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shelgon.gif)
 
-#[\#373](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Salamence(Mega)](http://www.serebii.net/pokedex-xy/373.shtml) Dragon/Flying | Dragon/Flying
+#[\#373](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Salamence](http://www.serebii.net/pokedex-xy/373.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/373.shtml#mega) Dragon/Flying | Dragon/Flying
 
 ![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
 ![Mega Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence-mega.gif)
