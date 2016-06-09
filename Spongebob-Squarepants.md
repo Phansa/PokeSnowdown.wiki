@@ -90,7 +90,7 @@ Defeating Spongebob allows you to unlock the following Pokemon -
 
 #[\#406](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Budew](http://www.serebii.net/pokedex-xy/406.shtml) - Grass/Poison
 
-![Budew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/budew.gif
+![Budew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/budew.gif)
 
 #[\#407](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Roserade](http://www.serebii.net/pokedex-xy/407.shtml) - Grass/Poison
 
