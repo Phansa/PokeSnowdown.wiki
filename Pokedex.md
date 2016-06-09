@@ -1803,3 +1803,76 @@ Unlocked by defeating [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
 Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
 
 ![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#423](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Gastrodon](http://www.serebii.net/pokedex-xy/423.shtml) - Water/Ground
+
+![Gastrodon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gastrodon.gif)
+
+Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
+
+#[\#649](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Genesect](http://www.serebii.net/pokedex-xy/649.shtml) - Bug/Steel
+
+![Genesect](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/genesect.gif)
+
+Unlocked by defeating [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
+
+![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
+
+#[\#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Gengar](http://www.serebii.net/pokedex-xy/094.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/094.shtml#mega) - Ghost/Poison | Ghost/Poison
+
+![Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar.gif)
+![Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar-mega.gif)
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#074](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Geodude](http://www.serebii.net/pokedex-xy/074.shtml) - Rock/Ground
+
+![Geodude](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/geodude.gif)
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#443](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Gible](http://www.serebii.net/pokedex-xy/443.shtml) - Dragon/Ground
+
+![Gible](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gible.gif)
+
+Unlocked by defeating [Squidward](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
+
+![Squidward](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+
+#[\#526](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Gigalith](http://www.serebii.net/pokedex-xy/526.shtml) - Rock
+
+![Gigalith](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gigalith.gif)
+
+Unlocked by defeating [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
+
+![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
+
+#[\#203](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Girafarig](http://www.serebii.net/pokedex-xy/203.shtml) - Normal/Psychic
+
+![Girafarig](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/girafarig.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+#[\#487](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Giratina](http://www.serebii.net/pokedex-xy/487.shtml) - Ghost/Dragon
+
+![Giratina Origin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/giratina-origin.gif)
+
+Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
+
+![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+#\#471 [Glaceon](http://www.serebii.net/pokedex-xy/471.shtml) - Ice
+
+![Glaceon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glaceon.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
