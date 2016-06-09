@@ -68,10 +68,6 @@ Defeating Suzie allows you to unlock the following Pokemon -
 
 ![Ralts](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ralts.gif)
 
-Unlocked by defeating [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
-
-![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
-
 #[\#281](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Kirlia](http://www.serebii.net/pokedex-xy/281.shtml) - Psychic
 
 ![Kirlia](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kirlia.gif)
