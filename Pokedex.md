@@ -933,7 +933,7 @@ Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakur
 
 Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
 
-![Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
 
 #[\#546](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Cottonee](http://www.serebii.net/pokedex-xy/546.shtml) - Grass/Fairy
 
@@ -1102,7 +1102,7 @@ Unlocked by defeating [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Fr
 
 Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
 
-![Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
 
 #[\#655](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Delphox](http://www.serebii.net/pokedex-xy/655.shtml) - Fire/Psychic
 
@@ -1135,4 +1135,304 @@ Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/
 Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+#[\#483](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Dialga](http://www.serebii.net/pokedex-xy/483.shtml) - Steel/Dragon
+
+![Dialga](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dialga.gif)
+
+Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
+
+![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+#[\#719](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Diancie(Mega)](http://www.serebii.net/pokedex-xy/719.shtml) Rock/Fairy | Rock/Fairy 
+
+![Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie.gif)
+![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie-mega.gif)
+
+Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+
+![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+
+#[\#660](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) - Normal/Ground
+
+![Diggersby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diggersby.gif)
+
+Unlocked by defeating [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
+
+![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
+
+#[\#050](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Diglett](http://www.serebii.net/pokedex-xy/050.shtml) - Ground
+
+![Diglett](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diglett.gif)
+
+Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
+
+![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
+
+#[\#132](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Ditto](http://www.serebii.net/pokedex-xy/132.shtml) - Normal
+
+![Ditto](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ditto.gif)
+
+Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
+
+![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
+
+#[\#085](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Dodrio](http://www.serebii.net/pokedex-xy/085.shtml) - Normal/Flying
+
+![Dodrio](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dodrio.gif)
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#084](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Doduo](http://www.serebii.net/pokedex-xy/084.shtml) - Normal/Flying
+
+![Doduo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/doduo.gif) 
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#232](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Donphan](http://www.serebii.net/pokedex-xy/232.shtml) - Ground
+
+![Donphan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/donphan.gif)
+
+Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
+
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+
+#[\#680](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Doublade](http://www.serebii.net/pokedex-xy/680.shtml) - Steel/Ghost
+
+![Doublade](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/doublade.gif)
+
+Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+
+![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+
+#[\#691](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Dragalge](http://www.serebii.net/pokedex-xy/691.shtml) - Poison/Dragon
+
+![Dragalge](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/dragalge.gif)
+
+Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
+
+![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+
+#[\#148](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonair](http://www.serebii.net/pokedex-xy/148.shtml) - Dragon
+
+![Dragonair](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonair.gif)
+
+Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
+
+![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+#[\#149](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonite](http://www.serebii.net/pokedex-xy/149.shtml) - Dragon/Flying
+
+![Dragonite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonite.gif)
+
+Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
+
+![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+#[\#452](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) - Poison/Dark
+
+![Drapion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drapion.gif)
+
+Unlocked by defeating [Squidward](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
+
+![Squidward](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+
+#[\#147](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dratini](http://www.serebii.net/pokedex-xy/147.shtml) - Dragon
+
+![Dratini](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dratini.gif)
+
+Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
+
+![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+#[\#426](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drifblim](http://www.serebii.net/pokedex-xy/426.shtml) - Ghost/Flying
+
+![Drifblim](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drifblim.gif)
+
+Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
+
+#[\#425](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drifloon](http://www.serebii.net/pokedex-xy/425.shtml) - Ghost/Flying
+
+![Drifloon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drifloon.gif)
+
+Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
+
+#[\#529](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Drilbur](http://www.serebii.net/pokedex-xy/529.shtml) - Ground
+
+![Drilbur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drilbur.gif)
+
+Unlocked by defeating [Freiza](https://github.com/Phansa/PokeSnowdown/wiki/Freiza)
+
+![Freiza](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freiza.gif)
+
+#[\#096](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Drowzee](http://www.serebii.net/pokedex-xy/096.shtml) - Psychic
+
+![Drowzee](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drowzee.gif)
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#621](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Druddigon](http://www.serebii.net/pokedex-xy/621.shtml) - Dragon
+
+![Druddigon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/druddigon.gif)
+
+Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
+
+![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
+
+#[\#580](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Ducklett](http://www.serebii.net/pokedex-xy/580.shtml) - Water/Flying
+
+![Ducklett](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ducklett.gif)
+
+Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
+
+![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
+
+#[\#051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Dugtrio](http://www.serebii.net/pokedex-xy/051.shtml) - Ground
+
+![Dugtrio](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dugtrio.gif)
+
+Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
+
+![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif
+
+#[\#206](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Dunsparce](http://www.serebii.net/pokedex-xy/206.shtml) - Normal
+
+![Dunsparce](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dunsparce.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+#[\#578](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Duosion](http://www.serebii.net/pokedex-xy/578.shtml) - Psychic
+
+![Duosion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/duosion.gif)
+
+Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
+
+![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
+
+#[\#632](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Durant](http://www.serebii.net/pokedex-xy/632.shtml) - Bug/Steel
+
+![Durant](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/durant.gif)
+
+Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
+
+![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+
+#[\#356](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Dusclops](http://www.serebii.net/pokedex-xy/356.shtml) - Ghost
+
+![Dusclops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dusclops.gif)
+
+Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
+
+![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
+
+#[\#477](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Dusknoir](http://www.serebii.net/pokedex-xy/477.shtml) - Ghost
+
+![Dusknoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dusknoir.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[\#355](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Duskull](http://www.serebii.net/pokedex-xy/355.shtml) - Ghost
+
+![Duskull](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/duskull.gif)
+
+Unlocked by defeating [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
+
+![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
+
+#[\#269](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Dustox](http://www.serebii.net/pokedex-xy/269.shtml) - Bug/Poison
+
+![Dustox](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dustox.gif)
+
+Unlocked by defeating [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
+
+![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
+
+#[\#557](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Dwebble](http://www.serebii.net/pokedex-xy/557.shtml) - Bug/Rock
+
+![Dwebble](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dwebble.gif)
+
+Unlocked by defeating [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
+
+![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
+
+#[\#603](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektrik](http://www.serebii.net/pokedex-xy/603.shtml) - Electric
+
+![Eelektrik](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektrik.gif)
+
+Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
+
+![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
+
+#[\#604](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektross](http://www.serebii.net/pokedex-xy/604.shtml) - Electric
+
+![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
+
+Unlocked by defeating [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
+
+![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
+
+#[\#133](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Eevee](http://www.serebii.net/pokedex-xy/133.shtml) - Normal
+
+![Eevee](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eevee.gif)
+
+Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
+
+![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
+
+#[\#023](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Ekans](http://www.serebii.net/pokedex-xy/023.shtml) - Poison
+
+![Ekans](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ekans.gif)
+
+Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+
+![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
+
+#[\#125](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Electabuzz](http://www.serebii.net/pokedex-xy/125.shtml) - Electric
+
+![Electabuzz](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electabuzz.gif)
+
+Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
+
+![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
+
+#[\#466](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Electivire](http://www.serebii.net/pokedex-xy/466.shtml) - Electric
+
+![Electivire](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electivire.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[\#309](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Electrike](http://www.serebii.net/pokedex-xy/309.shtml) - Electric
+
+![Electrike](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electrike.gif)
+
+Unlocked by defeating [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Freddrick)
+
+![Freddrick](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freddrick.gif)
+
+#[\#101](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Electrode](http://www.serebii.net/pokedex-xy/101.shtml) - Electric
+
+![Electrode](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electrode.gif) 
+
+Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
+
+![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
+
+
+
 
