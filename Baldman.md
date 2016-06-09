@@ -14,7 +14,7 @@
 ![Mega Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar-mega.gif)
 ![Nidoking](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoking.gif)
 ![Nidoqueen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoqueen.gif)
-![Mega Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye.gif)
+![Mega Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye-mega.gif)
 ![Mega Tyranitar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tyranitar-mega.gif)
 ![Mega Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur-mega.gif)
 ![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
