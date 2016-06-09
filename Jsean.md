@@ -77,9 +77,10 @@ Defeating Jsean allows you to unlock the following Pokemon -
 
 ![Porygon-Z](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/porygonz.gif)
 
-#[\#475](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gallade](http://www.serebii.net/pokedex-xy/475.shtml) - Psychic/Fighting
+#[\#475](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gallade](http://www.serebii.net/pokedex-xy/475.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/475.shtml#mega) - Psychic/Fighting | Psychic/Fighting
 
 ![Gallade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gallade.gif)
+![Mega Gallade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gallade-mega.gif)
 
 #[\#476](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Probopass](http://www.serebii.net/pokedex-xy/476.shtml) - Rock/Steel
 
