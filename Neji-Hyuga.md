@@ -32,16 +32,20 @@ To defeat him it would be wise to bring along Psychic or Flying type Pokemon, bu
 
 Defeating Neji allows you to unlock the following Pokemon -
 
-#\#676 [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)- Normal
-<br>
+#[\#676](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Furfrou](http://www.serebii.net/pokedex-xy/676.shtml)- Normal
+
 ![Furfrou](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/furfrou.gif)
 
-#\#677 [Espurr](http://www.serebii.net/pokedex-xy/677.shtml) - Psychic
+#[\#677](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Espurr](http://www.serebii.net/pokedex-xy/677.shtml) - Psychic
 <br>
 ![Espurr](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/espurr.gif)
 
-#\#679 [Honedge](http://www.serebii.net/pokedex-xy/679.shtml)- Steel/Ghost
-<br>
+#[\#678](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Meowstic](http://www.serebii.net/pokedex-xy/678.shtml) - Psychic
+
+![Meowstic](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/meowstic.gif)
+
+#[\#679](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Honedge](http://www.serebii.net/pokedex-xy/679.shtml)- Steel/Ghost
+
 ![Honedge](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/honedge.gif)
 
 #\#680 [Doublade](http://www.serebii.net/pokedex-xy/680.shtml) - Steel/Ghost
