@@ -18,7 +18,7 @@ Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's 
 ![Gliscor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gliscor.gif)
 
 Team (from left to right) - 
-<br>
+
 [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) (Poison/Flying), [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel), [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark), [Swoobat](http://www.serebii.net/pokedex-xy/528.shtml) (Psychic/Flying), [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) (Flying/Dragon) and [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) (Ground/Flying).
 
 Thunder Type Pokemon will defeat his flying type Pokemon, however you may want to bring a Pokemon that knows an Ice type move to defeat Gliscor and a Pokemon that knows a Fighting type move to defeat Bisharp.
@@ -29,14 +29,10 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 ![Snorunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorunt.gif)
 
-#\#362 [Glalie](http://www.serebii.net/pokedex-xy/362.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/362.shtml#mega) - Ice | Ice
+#[\#362](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Glalie](http://www.serebii.net/pokedex-xy/362.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/362.shtml#mega) - Ice | Ice
 
 ![Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie.gif)
 ![Mega Glalie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glalie-mega.gif)
-
-Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
-
-![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
 #[\#363](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Spheal](http://www.serebii.net/pokedex-xy/363.shtml) - Ice/Water
 
