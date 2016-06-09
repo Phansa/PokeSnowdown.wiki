@@ -28,9 +28,10 @@ Defeating Falkner allows you to unlock the following Pokemon -
 
 ![Magmar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/magmar.gif)
 
-#[\#127](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Pinsir](http://www.serebii.net/pokedex-xy/127.shtml) - Bug
+#[\#127](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Pinsir](http://www.serebii.net/pokedex-xy/127.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/127.shtml#mega) - Bug | Bug/Flying
 
 ![Pinsir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pinsir.gif)
+![Mega Pinsir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pinsir-mega.gif)
 
 #[\#128](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Tauros](http://www.serebii.net/pokedex-xy/128.shtml) - Normal
 
