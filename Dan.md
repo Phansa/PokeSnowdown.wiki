@@ -20,9 +20,9 @@ Defeating Dan allows you to unlock the following Pokemon -
 
 ![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
 
-#[\#605](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektross](http://www.serebii.net/pokedex-xy/605.shtml) - Electric
+#[\#605](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Elgyem](http://www.serebii.net/pokedex-xy/605.shtml) - Psychic
 
-![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
+![Elgyem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/elgyem.gif)
 
 #[\#606](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Beheeyem](http://www.serebii.net/pokedex-xy/606.shtml) - Psychic
 
