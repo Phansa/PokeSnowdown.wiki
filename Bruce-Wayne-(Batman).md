@@ -87,7 +87,7 @@ Defeating Batman allows you to unlock the following Pokemon -
 
 ![Metang](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metang.gif)
 
-#[\#376](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Metagross(Mega)](http://www.serebii.net/pokedex-xy/376.shtml) Steel/Psychic | Steel/Psychic
+#[\#376](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Metagross](http://www.serebii.net/pokedex-xy/376.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/376.shtml#mega) Steel/Psychic | Steel/Psychic
 
 ![Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross.gif)
 ![Mega Metagross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/metagross-mega.gif)
