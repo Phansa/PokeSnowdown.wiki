@@ -83,9 +83,10 @@ Defeating Squidward allows you to unlock the following Pokemon -
 <br>
 ![Riolu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/riolu.gif)
 
-#[\#448](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lucario](http://www.serebii.net/pokedex-xy/448.shtml) - Fighting/Steel
-<br>
+#[\#448](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lucario](http://www.serebii.net/pokedex-xy/448.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/448.shtml#mega) - Fighting/Steel | Fighting/Steel
+
 ![Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario.gif)
+![Mega Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario-mega.gif)
 
 #[\#449](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Hippopotas](http://www.serebii.net/pokedex-xy/449.shtml) - Ground
 <br>
