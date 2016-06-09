@@ -32,9 +32,10 @@ Defeating Camper Nerd unlocks the following Pokemon -
 
 ![Slowpoke](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/slowpoke.gif)
 
-#[\#080](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Slowbro](http://www.serebii.net/pokedex-xy/080.shtml) - Water/Psychic
+#[\#080](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Slowbro](http://www.serebii.net/pokedex-xy/080.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/080.shtml#mega) - Water/Psychic | Water/Psychic
 
 ![Slowbro](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/slowbro.gif)
+![Mega Slowbro](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/slowbro-mega.gif)
 
 #[\#081](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Magnemite](http://www.serebii.net/pokedex-xy/081.shtml) - Electric/Steel
 
