@@ -21,7 +21,7 @@
 
 Team (from left to right) -
 
-![Mega Absol](http://www.serebii.net/pokedex-xy/359.shtml#mega)- Dark,
+[Mega Absol](http://www.serebii.net/pokedex-xy/359.shtml#mega) (Dark), [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml#mega)(Electric/Dragon), [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) (Fire), [Mega Beedrill](http://www.serebii.net/pokedex-xy/015.shtml#mega) (Bug/Flying), [Chandelure](http://www.serebii.net/pokedex-xy/609.shtml) (Ghost/Fire), [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting), [Cobalion](http://www.serebii.net/pokedex-xy/638.shtml) (Steel/Fighting), [Cresselia](http://www.serebii.net/pokedex-xy/488.shtml) (Psychic), [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison), [Nidoking](http://www.serebii.net/pokedex-xy/034.shtml) (Poison/Ground), [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground), [Mega Sableye](http://www.serebii.net/pokedex-xy/302.shtml#mega) (Dark/Ghost), [Mega Tyranitar](http://www.serebii.net/pokedex-xy/248.shtml#mega) (Rock/Dark), [Mega Venusaur](http://www.serebii.net/pokedex-xy/003.shtml#mega) (Grass/Poison), [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) (Dark/Ice)
 
 Defeating Baldman allows you to unlock the following Pokemon -
 
