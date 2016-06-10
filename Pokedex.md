@@ -4358,7 +4358,7 @@ Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatma
 
 ![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
 
-#\[#497](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) - Grass
+#[\#497](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) - Grass
 
 ![Serperior](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/serperior.gif)
 
