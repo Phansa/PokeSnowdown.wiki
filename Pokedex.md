@@ -4665,4 +4665,52 @@ Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wik
 
 ![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
 
+#[\#238](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Smoochum](http://www.serebii.net/pokedex-xy/238.shtml) - Ice/Psychic
+
+![Smoochum](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/smoochum.gif)
+
+Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
+
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+
+#[\#215](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Sneasel](http://www.serebii.net/pokedex-xy/215.shtml) - Dark/Ice
+
+![Sneasel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sneasel.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+#[\#495](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Snivy](http://www.serebii.net/pokedex-xy/495.shtml) - Grass
+
+![Snivy](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snivy.gif)
+
+Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
+
+![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+#[\#143](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Snorlax](http://www.serebii.net/pokedex-xy/143.shtml) - Normal
+
+![Snorlax](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorlax.gif)
+
+Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
+
+![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
+
+#[\#459](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Snover](http://www.serebii.net/pokedex-xy/459.shtml) - Grass/Ice
+
+![Snover](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snover.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[\#209](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Snubbull](http://www.serebii.net/pokedex-xy/209.shtml) - Fairy
+
+![Snubbull](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snubbull.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
 
