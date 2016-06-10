@@ -209,9 +209,10 @@ Defeating Neji allows you to unlock the following Pokemon -
 ![Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie.gif)
 ![Mega Diancie](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/diancie-mega.gif)
 
-#[\#720](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) - Psychic/Dark
+#[\#720](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Hoopa](http://www.serebii.net/pokedex-xy/720.shtml)(Unbound) - Psychic/Ghost | Psychic/Dark
 
 ![Hoopa](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/hoopa.gif)
+![Hoopa Unbound](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/hoopa-unbound.gif)
 
 #[\#721](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Volcanion](http://www.serebii.net/pokedex-xy/721.shtml) - Fire/Water
 
