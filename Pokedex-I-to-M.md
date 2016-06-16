@@ -1029,3 +1029,5 @@ Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Yo
 Unlocked by defeating [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
 
 ![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
+
+#[Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
