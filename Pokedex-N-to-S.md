@@ -1,6 +1,4 @@
-#[Pokedex] 
-
-
+#[Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 
 #[\#177](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Natu](http://www.serebii.net/pokedex-xy/177.shtml) - Psychic/Flying
 
