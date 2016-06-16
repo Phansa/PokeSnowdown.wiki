@@ -1,4 +1,4 @@
-#[Pokedex A to G](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-G)
+#[Pokedex A to F](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-F)
 
 #[\#444](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Gabite](http://www.serebii.net/pokedex-xy/444.shtml) - Dragon/Ground
 
