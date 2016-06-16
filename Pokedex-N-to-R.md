@@ -1,6 +1,5 @@
 #[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
-#[To Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
-
+#[Previous Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 #Pokedex N to R
 
 #[\#177](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Natu](http://www.serebii.net/pokedex-xy/177.shtml) - Psychic/Flying
@@ -804,4 +803,4 @@ Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reape
 
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
-#[To Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
+#[Next Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
