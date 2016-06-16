@@ -803,4 +803,4 @@ Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reape
 
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
 
-#[To Pokedex S to Z](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S-to-Z)
+#[To Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
