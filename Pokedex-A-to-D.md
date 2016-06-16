@@ -1361,4 +1361,4 @@ Unlocked by defeating [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamch
 
 ![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
 
-#[To Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
+#[Next Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
