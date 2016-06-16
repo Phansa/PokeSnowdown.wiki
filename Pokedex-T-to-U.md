@@ -1,4 +1,5 @@
-#[Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
+#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#[To Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
 #Pokedex T to U
 #[\#276](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Taillow](http://www.serebii.net/pokedex-xy/276.shtml) - Normal/Flying
 
