@@ -1,5 +1,5 @@
 #[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
-#[To Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
+#[Previous Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 #Pokedex I to M
 
 #[\#174](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Igglybuff](http://www.serebii.net/pokedex-xy/174.shtml) - Normal/Fairy
@@ -1033,4 +1033,4 @@ Unlocked by defeating [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
 
 ![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
 
-#[To Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
+#[Next Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
