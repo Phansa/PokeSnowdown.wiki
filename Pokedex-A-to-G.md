@@ -2121,4 +2121,4 @@ Unlocked by defeating [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falk
 
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
 
-#[Pokedex H to Q]
+#[Pokedex H to Q](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-H-to-Q)
