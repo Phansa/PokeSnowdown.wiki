@@ -562,3 +562,242 @@ Unlocked by defeating [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angel
 
 ![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
 
+
+#[\#195](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Quagsire](http://www.serebii.net/pokedex-xy/195.shtml) - Water/Ground
+
+![Quagsire](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quagsire.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+#[\#156](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Quilava](http://www.serebii.net/pokedex-xy/156.shtml) - Fire
+
+![Quilava](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quilava.gif)
+
+Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
+
+![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+#[\#651](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Quilladin](http://www.serebii.net/pokedex-xy/651.shtml) - Grass
+
+![Quilladin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/quilladin.gif)
+
+Unlocked by defeating [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
+
+![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
+
+#[\#211](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Qwilfish](http://www.serebii.net/pokedex-xy/211.shtml) - Water/Poison
+
+![Qwilfish](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/qwilfish.gif)
+
+Unlocked by defeating [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+#[\#026](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Raichu](http://www.serebii.net/pokedex-xy/026.shtml) - Electric
+
+![Raichu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raichu.gif)
+
+Unlocked by defeating [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
+
+![Beauty](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beauty.gif)
+
+#[\#243](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Raikou](http://www.serebii.net/pokedex-xy/243.shtml) - Electric 
+
+![Raikou](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raikou.gif)
+
+Unlocked by defeating [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
+
+![Bob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bob.gif)
+
+#[\#280](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Ralts](http://www.serebii.net/pokedex-xy/280.shtml) - Psychic
+
+![Ralts](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ralts.gif)
+
+Unlocked by defeating [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
+
+![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
+
+#[\#409](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Rampardos](http://www.serebii.net/pokedex-xy/409.shtml) - Rock
+
+![Rampardos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rampardos.gif)
+
+Unlocked by defeating [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
+
+![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
+
+#[\#078](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Rapidash](http://www.serebii.net/pokedex-xy/078.shtml) - Fire
+
+![Rapidash](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rapidash.gif)
+
+Unlocked by defeating [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
+
+![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+#[\#020](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Raticate](http://www.serebii.net/pokedex-xy/020.shtml) - Normal
+
+![Raticate](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raticate.gif)
+
+Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+
+![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
+
+#[\#019](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Rattata](http://www.serebii.net/pokedex-xy/019.shtml) - Normal
+
+![Rattata](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rattata.gif)
+
+Unlocked by defeating [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+
+![Baldman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/baldman.gif)
+
+#[\#384](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/384.shtml#mega) Dragon/Flying | Dragon/Flying 
+
+![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
+![Mega Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/aed93327da85662876e1019b8133b5fb675ad8df/data/sprites/rayquaza-mega.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+#[\#378](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Regice](http://www.serebii.net/pokedex-xy/378.shtml) - Ice
+
+![Regice](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regice.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+#[\#486](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Regigigas](http://www.serebii.net/pokedex-xy/486.shtml) - Normal
+
+![Regigigas](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regigigas.gif)
+
+Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
+
+![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+#[\#377](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Regirock](http://www.serebii.net/pokedex-xy/377.shtml) - Rock
+
+![Regirock](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regirock.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+#[\#379](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Registeel](http://www.serebii.net/pokedex-xy/379.shtml) - Steel
+
+![Registeel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/registeel.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+#[\#369](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Relicanth](http://www.serebii.net/pokedex-xy/369.shtml) - Water/Rock
+
+![Relicanth](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/relicanth.gif)
+
+Unlocked by defeating [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
+
+![Batman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
+
+#[\#223](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Remoraid](http://www.serebii.net/pokedex-xy/223.shtml) - Water
+
+![Remoraid](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/remoraid.gif)
+
+Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
+
+![The Honorable](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/honorable.gif)
+
+#[\#643](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Reshiram](http://www.serebii.net/pokedex-xy/643.shtml) - Dragon/Fire
+
+![Reshiram](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/reshiram.gif)
+
+Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
+
+![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+
+#[\#579](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Reuniclus](http://www.serebii.net/pokedex-xy/579.shtml) - Psychic
+
+![Reuniclus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/reuniclus.gif)
+
+Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
+
+![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
+
+#[\#112](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Rhydon](http://www.serebii.net/pokedex-xy/112.shtml) - Rock/Ground
+
+![Rhydon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rhydon.gif)
+
+Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
+
+![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
+
+#[\#111](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Rhyhorn](http://www.serebii.net/pokedex-xy/111.shtml) - Ground/Rock
+
+![Rhyhorn](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rhyhorn.gif)
+
+Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
+
+![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
+
+#[\#464](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Rhyperior](http://www.serebii.net/pokedex-xy/464.shtml) - Ground/Rock
+
+![Rhyperior](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rhyperior.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[\#447](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Riolu](http://www.serebii.net/pokedex-xy/447.shtml) - Fighting
+
+![Riolu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/riolu.gif)
+
+Unlocked by defeating [Squidward](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
+
+![Squidward](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+
+#[\#524](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561)  [Roggenrola](http://www.serebii.net/pokedex-xy/524.shtml) - Rock
+
+![Roggenrola](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/roggenrola.gif)
+
+Unlocked by defeating [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
+
+![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
+
+#[\#315](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Roselia](http://www.serebii.net/pokedex-xy/315.shtml) - Grass/Poison
+
+![Roselia](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/roselia.gif)
+
+Unlocked by defeating [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Hinata-Hyuga)
+
+![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
+
+#[\#407](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Roserade](http://www.serebii.net/pokedex-xy/407.shtml) - Grass/Poison
+
+![Roserade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/roserade.gif)
+
+Unlocked by defeating [Spongebob](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
+
+![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
+
+#[\#479](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Rotom](http://www.serebii.net/pokedex-xy/479.shtml)(Frost/Heat/Mow/Fan/Wash) - Electic/Ghost | Electic/Ice | Electic/Fire | Electic/Grass | Electic/Flying | Electic/Water
+
+![Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom.gif)
+![Frost Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-frost.gif)
+![Heat Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-heat.gif)
+![Mow Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-mow.gif)
+![Fan Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-fan.gif)
+![Wash Rotom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rotom-wash.gif)
+
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
+
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[\#627](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Rufflet](http://www.serebii.net/pokedex-xy/627.shtml) - Normal/Flying
+
+![Rufflet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rufflet.gif)
+
+Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
+
+![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+
