@@ -1,0 +1,1 @@
+#[Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
