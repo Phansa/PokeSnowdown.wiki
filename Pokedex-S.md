@@ -1,4 +1,5 @@
-#[Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
+#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#[To Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
 #Pokedex S
 #[\#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Sableye](http://www.serebii.net/pokedex-xy/302.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/302.shtml#mega) - Dark/Ghost | Dark/Ghost
 
