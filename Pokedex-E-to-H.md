@@ -1,5 +1,5 @@
-#[Pokedex A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
-
+#[To Pokedex A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
+#Pokedex E to H
 #[\#603](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektrik](http://www.serebii.net/pokedex-xy/603.shtml) - Electric
 
 ![Eelektrik](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektrik.gif)
@@ -977,5 +977,5 @@ Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki
 
 ![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
 
-#[Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
+#[To Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 
