@@ -1,3 +1,4 @@
+#[Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 #[\#174](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Igglybuff](http://www.serebii.net/pokedex-xy/174.shtml) - Normal/Fairy
 
 ![Igglybuff](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/igglybuff.gif)
