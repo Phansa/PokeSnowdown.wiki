@@ -1308,4 +1308,3 @@ Unlocked by defeating [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angel
 
 ![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
 
-#[\#195](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Quagsire](http://www.serebii.net/pokedex-xy/195.shtml) - Water/Ground
