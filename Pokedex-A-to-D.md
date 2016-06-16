@@ -1295,7 +1295,7 @@ Unlocked by defeating [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 
 Unlocked by defeating [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 
-![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif
+![Bug Catcher](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/bugcatcher.gif)
 
 #[\#206](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Dunsparce](http://www.serebii.net/pokedex-xy/206.shtml) - Normal
 
