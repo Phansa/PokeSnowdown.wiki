@@ -48,6 +48,7 @@
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 + [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 + [N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
++ [S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
 + [#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
 + [#052 to #102](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102)
 + [#103 to #153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153)
