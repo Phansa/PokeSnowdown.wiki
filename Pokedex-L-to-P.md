@@ -1,3 +1,4 @@
+#[Pokedex 
 #[\#305](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Lairon](http://www.serebii.net/pokedex-xy/305.shtml) - Steel/Rock
 
 ![Lairon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lairon.gif)
