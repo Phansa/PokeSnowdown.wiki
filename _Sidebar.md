@@ -44,6 +44,10 @@
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
 
 6.[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
++ [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
++ [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
++ [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
++ [N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
 + [#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
 + [#052 to #102](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102)
 + [#103 to #153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153)
