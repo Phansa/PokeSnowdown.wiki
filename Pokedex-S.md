@@ -1,5 +1,5 @@
 #[Pokedex N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
-#Pokedex S to Z
+#Pokedex S
 #[\#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Sableye](http://www.serebii.net/pokedex-xy/302.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/302.shtml#mega) - Dark/Ghost | Dark/Ghost
 
 ![Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye.gif)
@@ -824,3 +824,4 @@ Unlocked by defeating [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
 Unlocked by defeating [Neji](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 
 ![Neji](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/neji_hyuga.gif)
+#[To Pokedex T to U](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-T-to-U)
