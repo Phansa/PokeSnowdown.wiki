@@ -4,14 +4,29 @@
 
 In this sub-wiki you will find a list of all the Pokemon unlockable in the game, and the trainers you need to battle in order to unlock them.
 
-On this page you will find all of the Pokemon in alphabetical order.
+On this page you will find all the pages of the Pokedex available. You can also look at the sidebar to find this same information.
 
-[This](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) page starts the Pokedex listed in numerical order.
-
-
-
-#[Pokedex Continued](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-Continued)
-
++ [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
++ [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
++ [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
++ [N to R](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-N-to-R)
++ [S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
++ [T to U](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-T-to-U)
++ [V to Z](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-V-to-Z)
++ [#001 to #051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051)
++ [#052 to #102](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102)
++ [#103 to #153](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153)
++ [#154 to #204](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204)
++ [#205 to #255](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255)
++ [#256 to #306](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306)
++ [#307 to #357](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357)
++ [#358 to #408](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408)
++ [#409 to #459](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459)
++ [#460 to #510](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510)
++ [#511 to #561](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561)
++ [#562 to #612](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612)
++ [#613 to #663](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663)
++ [#664 to #721](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721)
 
 
 
