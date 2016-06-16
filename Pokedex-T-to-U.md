@@ -1,6 +1,7 @@
 #[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
-#[To Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
+#[Previous Pokedex S](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-S)
 #Pokedex T to U
+
 #[\#276](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Taillow](http://www.serebii.net/pokedex-xy/276.shtml) - Normal/Flying
 
 ![Taillow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/taillow.gif)
@@ -332,4 +333,4 @@ Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 
 ![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
 
-#[To Pokedex V to Z](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-V-to-Z)
+#[Next Pokedex V to Z](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-V-to-Z)
