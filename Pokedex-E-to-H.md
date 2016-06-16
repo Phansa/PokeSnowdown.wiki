@@ -1,3 +1,4 @@
+#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
 #[To Pokedex A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 #Pokedex E to H
 #[\#603](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektrik](http://www.serebii.net/pokedex-xy/603.shtml) - Electric
