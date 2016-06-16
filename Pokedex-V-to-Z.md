@@ -1,4 +1,5 @@
-#[Pokedex T to U](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-T-to-U)
+#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#[To Pokedex T to U](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-T-to-U)
 #Pokedex V to Z
 
 #[\#583](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Vanillish](http://www.serebii.net/pokedex-xy/583.shtml) - Ice
