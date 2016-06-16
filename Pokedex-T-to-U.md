@@ -330,3 +330,5 @@ Unlocked by defeating [The Honorable](https://github.com/Phansa/PokeSnowdown/wik
 Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 
 ![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
+
+#[To Pokedex V to Z](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-V-to-Z)
