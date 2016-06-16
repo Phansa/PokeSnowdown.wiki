@@ -1,5 +1,5 @@
-#[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
-
+#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#Pokedex A to D
 #[\#460](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
 
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
@@ -1361,4 +1361,4 @@ Unlocked by defeating [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamch
 
 ![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
 
-#[Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
+#[To Pokedex E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
