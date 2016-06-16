@@ -1737,4 +1737,4 @@ Unlocked by defeating [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatma
 
 ![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
 
-#[Pokedex H to Q](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-G-to-P)
+#[Pokedex G to K](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-G-to-K
