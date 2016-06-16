@@ -977,5 +977,5 @@ Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki
 
 ![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
 
-#[Pokedex I to J](https://github.com/Phansa/PokeSnowdown/wiki/Pokdex-I-to-J)
+#[Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 
