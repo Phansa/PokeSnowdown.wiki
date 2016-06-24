@@ -6,6 +6,12 @@ In this sub-wiki you will find a list of all the Pokemon unlockable in the game,
 
 On this page you will find all the pages of the Pokedex available. You can also look at the sidebar to find this same information.
 
+Clicking the link on the Pokemon name will take you to a serebii.com page containing that Pokemon's information.
+For example:
+![Abomasnow1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
+![Abomasnow2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
+
+
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 + [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
