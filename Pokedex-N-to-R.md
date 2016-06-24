@@ -1,4 +1,4 @@
-#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#[To Main Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
 #[Previous Pokedex I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
 #Pokedex N to R
 
