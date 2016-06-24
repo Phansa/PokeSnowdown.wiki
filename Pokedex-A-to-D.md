@@ -7,7 +7,7 @@
 
 Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 
-![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jsean.gif)
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/j-sean.gif)
 
 #[\#063](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
