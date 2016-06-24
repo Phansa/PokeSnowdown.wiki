@@ -134,7 +134,7 @@ Unlocked by defeating [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki
 
 ![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
 
-#\#119 [Seaking](http://www.serebii.net/pokedex-xy/119.shtml) - Water
+#[\#119](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Seaking](http://www.serebii.net/pokedex-xy/119.shtml) - Water
 
 ![Seaking](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/seaking.gif)
 
