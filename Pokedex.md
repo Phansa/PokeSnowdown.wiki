@@ -11,6 +11,9 @@ For example:
 ![Abomasnow1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
 ![Abomasnow2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii2.png)
 
+Clicking on a Pokemon's Pokedex number on an alphabetical order pages will take you to the numerical Pokedex page containing that Pokemon, and vice versa.
+
+Clicking on any trainer link will send you to that trainer's wiki page. Clicking on the Pokemon's Pokedex number will send you to the numerical page containing that Pokemon.
 
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
