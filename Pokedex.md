@@ -24,6 +24,7 @@ Clicking on a Pokemon's Pokedex number on an alphabetical order pages will take 
 ![Alpha4](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/alpha_4.png)
 
 Clicking on any trainer link will send you to that trainer's wiki page. Clicking on the Pokemon's Pokedex number will send you to the numerical page containing that Pokemon.
+
 ![Trainer1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_1.png)
 
 ![Trainer2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_2.png)
