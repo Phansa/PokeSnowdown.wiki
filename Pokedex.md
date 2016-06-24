@@ -9,7 +9,7 @@ On this page you will find all the pages of the Pokedex available. You can also 
 Clicking the link on the Pokemon name will take you to a serebii.com page containing that Pokemon's information.
 For example:
 ![Abomasnow1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
-![Abomasnow2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
+![Abomasnow2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii2.png)
 
 
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
