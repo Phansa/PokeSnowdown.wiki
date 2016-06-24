@@ -5,9 +5,9 @@
 ![Abomasnow Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Abomansow Mega Picture](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow-mega.gif)
 
-Unlocked by defeating [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
+Unlocked by defeating [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 
-![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+![Jsean](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/jsean.gif)
 
 #[\#063](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) - [Abra](http://www.serebii.net/pokedex-xy/063.shtml) - Psychic
 
