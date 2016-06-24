@@ -1,4 +1,4 @@
-#[To Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+#[To Main Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
 #Pokedex A to D
 #[\#460](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) - [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml)[(Mega)](http://www.serebii.net/pokedex-xy/460.shtml#mega) - Grass/Ice | Grass/Ice
 
