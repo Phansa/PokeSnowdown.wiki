@@ -500,7 +500,7 @@ Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
 
-#\#471 [Glaceon](http://www.serebii.net/pokedex-xy/471.shtml) - Ice
+#[\#471](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Glaceon](http://www.serebii.net/pokedex-xy/471.shtml) - Ice
 
 ![Glaceon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/glaceon.gif)
 
