@@ -8,19 +8,28 @@ On this page you will find all the pages of the Pokedex available. You can also 
 
 Clicking the link on the Pokemon name will take you to a serebii.com page containing that Pokemon's information.
 For example:
+
 ![Abomasnow1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii.png)
+
 ![Abomasnow2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/Abomasnow%20Serebii2.png)
 
 Clicking on a Pokemon's Pokedex number on an alphabetical order pages will take you to the numerical Pokedex page containing that Pokemon, and vice versa.
+
 ![Alpha1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/alpha_1.png)
+
 ![Alpha2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/alpha_2.png)
+
 ![Alpha3](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/alpha_3.png)
+
 ![Alpha4](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/alpha_4.png)
 
 Clicking on any trainer link will send you to that trainer's wiki page. Clicking on the Pokemon's Pokedex number will send you to the numerical page containing that Pokemon.
 ![Trainer1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_1.png)
+
 ![Trainer2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_2.png)
+
 ![Trainer3](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_3.png)
+
 ![Trainer4](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_4.png)
 
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
