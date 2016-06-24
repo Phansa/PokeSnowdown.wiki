@@ -33,6 +33,8 @@ Clicking on any trainer link will send you to that trainer's wiki page. Clicking
 
 ![Trainer4](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/trainer_4.png)
 
+Below are quick links to all of the Pokedex Wiki Pages
+
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 + [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
