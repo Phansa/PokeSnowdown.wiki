@@ -21,7 +21,7 @@
 Team(from left to right) -
 
 Defeating Camper Nerd unlocks the following Pokemon - 
-[Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting), [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon), [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire), Magnezone(http://www.serebii.net/pokedex-xy/462.shtml) (Electric/Steel), [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric)
+[Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting), [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon), [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire), [Magnezone](http://www.serebii.net/pokedex-xy/462.shtml) (Electric/Steel), [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric), [Raikou](http://www.serebii.net/pokedex-xy/243.shtml) (Electric), [Snorlax](http://www.serebii.net/pokedex-xy/143.shtml) (Normal), [Suicune](http://www.serebii.net/pokedex-xy/245.shtml) (Water), [Mega Swampert](http://www.serebii.net/pokedex-xy/260.shtml#mega) (Water/Ground), [Talonflame](http://www.serebii.net/pokedex-xy/663.shtml) (Fire/Flying), [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison), [Thundurus](http://www.serebii.net/pokedex-bw/642.shtml) (Electric/Flying), [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark), [Whimsicott](http://www.serebii.net/pokedex-xy/547.shtml) (Grass/Fairy), [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
 
 #[\#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) - Water/Poison
 
