@@ -20,6 +20,22 @@
 
 Team(from left to right) -
 
++ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml)
++ [#342](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Crawdaunt](http://www.serebii.net/pokedex-xy/342.shtml)
++ [#149](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonite](http://www.serebii.net/pokedex-xy/149.shtml)
++ [#691](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Dragalge](http://www.serebii.net/pokedex-xy/691.shtml)
++ [#478](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Froslass](http://www.serebii.net/pokedex-xy/478.shtml)
++ [#445](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Garchomp](http://www.serebii.net/pokedex-xy/445.shtml)
++ [#612](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Haxorus](http://www.serebii.net/pokedex-xy/612.shtml)
++ [#230](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Kingdra](http://www.serebii.net/pokedex-xy/230.shtml)
++ [#646](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Kyurem](http://www.serebii.net/pokedex-xy/646.shtml)
++ [#146](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Moltres](http://www.serebii.net/pokedex-xy/146.shtml)
++ [#380](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latias](http://www.serebii.net/pokedex-xy/380.shtml)
++ [#381](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Latios](http://www.serebii.net/pokedex-xy/381.shtml)
++ [#373](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Salamence](http://www.serebii.net/pokedex-xy/373.shtml)
++ [#227](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Skarmory](http://www.serebii.net/pokedex-xy/227.shtml)
++ [#494](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Victini](http://www.serebii.net/pokedex-xy/494.shtml)
+
 Defeating Dragon Tamer allows you to unlock the following Pokemon -
 
 #[\#097](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Hypno](http://www.serebii.net/pokedex-xy/097.shtml) - Psychic
