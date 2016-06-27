@@ -20,7 +20,7 @@
 
 Team(from left to right) -
 
-+ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Steel/Dark)
++ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
 + [#342](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Crawdaunt](http://www.serebii.net/pokedex-xy/342.shtml) (Water/Dark)
 + [#149](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Dragonite](http://www.serebii.net/pokedex-xy/149.shtml) (Dragon/Flying)
 + [#691](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Dragalge](http://www.serebii.net/pokedex-xy/691.shtml) (Poison/Dragon)
