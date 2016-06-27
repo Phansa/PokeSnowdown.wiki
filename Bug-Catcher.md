@@ -33,7 +33,8 @@ Team(from left to right) -
 + [#497](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) (Grass)
 + [#319](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Sharpedo](http://www.serebii.net/pokedex-xy/319.shtml) (Water/Dark)
 + [#492](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Shaymin](http://www.serebii.net/pokedex-xy/492.shtml) (Grass)
-+ [#685](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) (Fairy), [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
++ [#685](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) (Fairy)
++ [#637] [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
 
 Defeating Bug Catcher allows you to unlock the following Pokemon -
 
