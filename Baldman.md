@@ -29,7 +29,7 @@ Team (from left to right) -
 + [\#652](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting)
 + [\#638](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Cobalion](http://www.serebii.net/pokedex-xy/638.shtml) (Steel/Fighting)
 + [\#488](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Cresselia](http://www.serebii.net/pokedex-xy/488.shtml) (Psychic)
-+ [#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison)
++ [\#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison)
 + [\#034](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoking](http://www.serebii.net/pokedex-xy/034.shtml) (Poison/Ground)
 + [\#031](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground)
 + [\#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306)[Mega Sableye](http://www.serebii.net/pokedex-xy/302.shtml#mega) (Dark/Ghost)
