@@ -2,6 +2,24 @@
 
 ![Bug Catcher Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
+![Breloom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/breloom.gif)
+![Celebi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/celebi.gif)
+![Ferrothorn](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ferrothorn.gif)
+![Mandibuzz](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mandibuzz.gif)
+![Milotic](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/milotic.gif)
+![Mega Pinsir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pinsir.gif)
+![Reuniclus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/reuniclus.gif)
+![Roserade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/roserade.gif)
+![Scizor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scizor.gif)
+![Scolipede](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scolipede.gif)
+![Serperior](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/serperior.gif)
+![Sharpedo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sharpedo.gif)
+![Shaymin](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/shaymin.gif)
+![Slurpuff](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/slurpuff.gif)
+![Volcarona](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/volcarona.gif)
+
+Team(from left to right) -
+
 Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 #[\#049](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Venomoth](http://www.serebii.net/pokedex-xy/049.shtml) - Bug/Poison
