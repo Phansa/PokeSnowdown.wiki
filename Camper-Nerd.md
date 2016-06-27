@@ -2,7 +2,26 @@
 
 ![Camper Nerd Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
+![Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken.gif)
+![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
+![Entei](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/entei.gif)
+![Magnezone](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/magnezone.gif)
+![Mega Manectric](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/manectric-mega.gif)
+![Raikou](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/raikou.gif)
+![Snorlax](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/snorlax.gif)
+![Suicune](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/suicune.gif)
+![Mega Swampert](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/swampert-mega.gif)
+![Talonflame](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/talonflame.gif)
+![Tentacruel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacruel.gif)
+![Thundurus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/thundurus.gif)
+![Umbreon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/umbreon.gif)
+![Whimsicott](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/whimsicott.gif)
+![Zapdos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zapdos.gif)
+
+Team(from left to right) -
+
 Defeating Camper Nerd unlocks the following Pokemon - 
+[Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting), [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon), [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire), Magnezone(http://www.serebii.net/pokedex-xy/462.shtml) (Electric/Steel), [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric)
 
 #[\#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) - Water/Poison
 
