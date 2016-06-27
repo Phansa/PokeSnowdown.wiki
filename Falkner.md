@@ -20,21 +20,21 @@
 
 Team(from left to right) - 
 
-+ [#142](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mega Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml#mega)
-+ [#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml)
-+ [#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml)
-+ [#160](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Feraligatr](http://www.serebii.net/pokedex-xy/160.shtml)
-+ [#472](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml)
-+ [#130](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Gyarados](http://www.serebii.net/pokedex-xy/130.shtml)
-+ [#490](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Manaphy](http://www.serebii.net/pokedex-xy/490.shtml)
-+ [#715](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Noivern](http://www.serebii.net/pokedex-xy/715.shtml)
-+ [#675](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pangoro](http://www.serebii.net/pokedex-xy/675.shtml)
-+ [#213](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Shuckle](http://www.serebii.net/pokedex-xy/213.shtml)
-+ [#641](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Tornadus](http://www.serebii.net/pokedex-xy/641.shtml)
-+ [#134](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Vaporeon](http://www.serebii.net/pokedex-xy/134.shtml)
-+ [#049](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Venomoth](http://www.serebii.net/pokedex-xy/049.shtml)
-+ [#469](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Yanmega](http://www.serebii.net/pokedex-xy/469.shtml)
-+ [#571](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Zoroark](http://www.serebii.net/pokedex-xy/571.shtml)
++ [#142](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mega Aerodactyl](http://www.serebii.net/pokedex-xy/142.shtml#mega) (Rock/Flying)
++ [#009](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Blastoise](http://www.serebii.net/pokedex-xy/009.shtml) (Water)
++ [#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) (Poison/Flying)
++ [#160](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Feraligatr](http://www.serebii.net/pokedex-xy/160.shtml) (Water)
++ [#472](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) (Ground/Flying)
++ [#130](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Gyarados](http://www.serebii.net/pokedex-xy/130.shtml) (Water/Flying)
++ [#490](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Manaphy](http://www.serebii.net/pokedex-xy/490.shtml) (Water)
++ [#715](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) (Flying/Dragon)
++ [#675](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pangoro](http://www.serebii.net/pokedex-xy/675.shtml) (Fighting/Dark)
++ [#213](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Shuckle](http://www.serebii.net/pokedex-xy/213.shtml) (Bug/Rock)
++ [#641](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Tornadus](http://www.serebii.net/pokedex-xy/641.shtml) (Flying)
++ [#134](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Vaporeon](http://www.serebii.net/pokedex-xy/134.shtml) (Water)
++ [#049](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Venomoth](http://www.serebii.net/pokedex-xy/049.shtml) (Bug/Poison)
++ [#469](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Yanmega](http://www.serebii.net/pokedex-xy/469.shtml) (Bug/Flying)
++ [#571](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Zoroark](http://www.serebii.net/pokedex-xy/571.shtml) (Dark)
 
 Defeating Falkner allows you to unlock the following Pokemon - 
 
