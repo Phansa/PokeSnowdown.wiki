@@ -1,5 +1,6 @@
 The NPC's in the Tournament mode of this game are very challenging to beat. You must defeat all of them in order to battle Professor Oak (the final boss) and this will be a very difficult journey that only the most experience Pokemon masters can undertake. Luckily, this guide will profile each NPC and the type of Pokemon they use.
 
+List of NPCs in the game -
 + [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 + [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
