@@ -27,7 +27,13 @@ Team(from left to right) -
 + [232](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Donphan](http://www.serebii.net/pokedex-xy/232.shtml) (Ground)
 + [205](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) (Bug/Steel)
 + [596](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Galvantula](http://www.serebii.net/pokedex-xy/596.shtml) (Bug/Electric)
-+ [282](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy), [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) (Electric/Normal), [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) (Fire/Fighting), [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy), [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) (Ground/Dark), [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) (Ice/Ground), [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
++ [282](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy)
++ [695](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) (Electric/Normal)
++ [392](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) (Fire/Fighting)
++ [707](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy)
++ [553](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) (Ground/Dark)
++ [473](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) (Ice/Ground)
++ [700](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
 
 Defeating Beauty unlocks the following Pokemon -
 
