@@ -19,7 +19,8 @@
 ![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
 
 Team(from left to right) -
-+ [184](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
++ [184](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy)
++ [036](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
 + [091](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Cloyster](http://www.serebii.net/pokedex-xy/091.shtml) (Water/Ice)
 + [555](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Darmanitan](http://www.serebii.net/pokedex-xy/555.shtml) (Fire)
 + [719](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Mega-Diancie](http://www.serebii.net/pokedex-xy/719.shtml#mega) (Rock/Fairy)
