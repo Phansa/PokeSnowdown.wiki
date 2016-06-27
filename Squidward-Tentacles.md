@@ -10,15 +10,15 @@
 
 Everyone's favorite Squid from Bikini Bottom makes an appearance in this game as a rather simple NPC to fight again. The denizens of Bikini Bottom as not so good at Pokemon Battles and tend to have a very simple approach to battles.
 
-![Tentacruel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacruel.gif)
-![Octillery](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/octillery.gif)
 ![Malamar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/malamar.gif)
+![Octillery](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/octillery.gif)
+![Tentacruel](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tentacruel.gif)
 
 Team (from left to right) - 
 
-+ [#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison)
-+ [#224](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Octillery](http://www.serebii.net/pokedex-xy/224.shtml) (Water) 
 + [#687](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Malamar](http://www.serebii.net/pokedex-xy/687.shtml) (Dark/Psychic)
++ [#224](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Octillery](http://www.serebii.net/pokedex-xy/224.shtml) (Water) 
++ [#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison)
 
 Squidward uses mostly Water type Pokemon so he should be easy to defeat by using Electirc or Grass type Pokemon. To defeat Malamar you can use a Pokemon that knows a bug type move.
 
