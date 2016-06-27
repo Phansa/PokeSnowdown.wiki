@@ -4,6 +4,14 @@
 
 Defeating Beauty unlocks the following Pokemon -
 
+![Azumarill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azumarill.gif)
+![Clefable](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clefable.gif)
+![Cloyster](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cloyster.gif)
+![Darmanitan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/darmanitan.gif)
+![Mega-Diancie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diancie-mega.gif)
+
+Team(from left to right) -
+
 #[\#025](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) - Electric
 
 ![Pikachu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pikachu.gif)
