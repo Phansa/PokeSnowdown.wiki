@@ -20,8 +20,20 @@
 
 Team(from left to right) -
 
-[Breloom](http://www.serebii.net/pokedex-xy/286.shtml) (Grass/Fighting), [Celebi](http://www.serebii.net/pokedex-xy/251.shtml) (Psychic/Grass), [Ferrothorn](http://www.serebii.net/pokedex-xy/598.shtml) (Grass/Steel), [Mandibuzz](http://www.serebii.net/pokedex-xy/630.shtml) (Dark/Flying), [Milotic](http://www.serebii.net/pokedex-xy/350.shtml) (Water)
-[Mega Pinsir](http://www.serebii.net/pokedex-xy/127.shtml#mega) (Bug/Flying), [Reuniclus](http://www.serebii.net/pokedex-xy/579.shtml) (Psychic), [Roserade](http://www.serebii.net/pokedex-xy/407.shtml) (Grass/Poison), [Scizor](http://www.serebii.net/pokedex-xy/212.shtml) (Bug/Steel), [Scolipede](http://www.serebii.net/pokedex-xy/545.shtml) (Bug/Poison), [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) (Grass), [Sharpedo](http://www.serebii.net/pokedex-xy/319.shtml) (Water/Dark), [Shaymin](http://www.serebii.net/pokedex-xy/492.shtml) (Grass), [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) (Fairy), [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
++ [#286](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Breloom](http://www.serebii.net/pokedex-xy/286.shtml) (Grass/Fighting)
++ [#251](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Celebi](http://www.serebii.net/pokedex-xy/251.shtml) (Psychic/Grass)
++ [#598](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Ferrothorn](http://www.serebii.net/pokedex-xy/598.shtml) (Grass/Steel)
++ [#630](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Mandibuzz](http://www.serebii.net/pokedex-xy/630.shtml) (Dark/Flying)
++ [#350](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Milotic](http://www.serebii.net/pokedex-xy/350.shtml) (Water)
++ [#127](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mega Pinsir](http://www.serebii.net/pokedex-xy/127.shtml#mega) (Bug/Flying)
++ [#579](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Reuniclus](http://www.serebii.net/pokedex-xy/579.shtml) (Psychic)
++ [#407](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Roserade](http://www.serebii.net/pokedex-xy/407.shtml) (Grass/Poison)
++ [#212](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Scizor](http://www.serebii.net/pokedex-xy/212.shtml) (Bug/Steel)
++ [#545](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Scolipede](http://www.serebii.net/pokedex-xy/545.shtml) (Bug/Poison)
++ [#497](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) (Grass)
++ [#319](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Sharpedo](http://www.serebii.net/pokedex-xy/319.shtml) (Water/Dark)
++ [#492](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Shaymin](http://www.serebii.net/pokedex-xy/492.shtml) (Grass)
++ [#685](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) (Fairy), [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
 
 Defeating Bug Catcher allows you to unlock the following Pokemon -
 
