@@ -23,7 +23,19 @@ Team(from left to right) -
 Defeating Camper Nerd unlocks the following Pokemon - 
 + [\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting)
 + [\#006](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon)
-+ [\#244](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire), [Magnezone](http://www.serebii.net/pokedex-xy/462.shtml) (Electric/Steel), [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric), [Raikou](http://www.serebii.net/pokedex-xy/243.shtml) (Electric), [Snorlax](http://www.serebii.net/pokedex-xy/143.shtml) (Normal), [Suicune](http://www.serebii.net/pokedex-xy/245.shtml) (Water), [Mega Swampert](http://www.serebii.net/pokedex-xy/260.shtml#mega) (Water/Ground), [Talonflame](http://www.serebii.net/pokedex-xy/663.shtml) (Fire/Flying), [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison), [Thundurus](http://www.serebii.net/pokedex-bw/642.shtml) (Electric/Flying), [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark), [Whimsicott](http://www.serebii.net/pokedex-xy/547.shtml) (Grass/Fairy), [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
++ [\#244](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire)
++ [\#462](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Magnezone](http://www.serebii.net/pokedex-xy/462.shtml) (Electric/Steel),
++ [\#310](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric)
++ [\#243](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Raikou](http://www.serebii.net/pokedex-xy/243.shtml) (Electric)
++ [\#143](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Snorlax](http://www.serebii.net/pokedex-xy/143.shtml) (Normal)
++ [\#245](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Suicune](http://www.serebii.net/pokedex-xy/245.shtml) (Water)
++ [\#260](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Swampert](http://www.serebii.net/pokedex-xy/260.shtml#mega) (Water/Ground)
++ [\#663](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Talonflame](http://www.serebii.net/pokedex-xy/663.shtml) (Fire/Flying)
++ [\#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) (Water/Poison)
++ [\#642](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Thundurus](http://www.serebii.net/pokedex-bw/642.shtml) (Electric/Flying)
++ [\#197](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark)
++ [\#547](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Whimsicott](http://www.serebii.net/pokedex-xy/547.shtml) (Grass/Fairy)
++ [\#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
 
 #[\#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) - Water/Poison
 
