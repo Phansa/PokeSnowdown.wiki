@@ -19,6 +19,8 @@
 ![Volcarona](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/volcarona.gif)
 
 Team(from left to right) -
+[Breloom](http://www.serebii.net/pokedex-xy/286.shtml) (Grass/Fighting), [Celebi](http://www.serebii.net/pokedex-xy/251.shtml) (Psychic/Grass), [Ferrothorn](http://www.serebii.net/pokedex-xy/598.shtml) (Grass/Steel), [Mandibuzz](http://www.serebii.net/pokedex-xy/630.shtml) (Dark/Flying), [Milotic](http://www.serebii.net/pokedex-xy/350.shtml) (Water)
+[Mega Pinsir](http://www.serebii.net/pokedex-xy/127.shtml#mega) (Bug/Flying), [Reuniclus](http://www.serebii.net/pokedex-xy/579.shtml) (Psychic), [Roserade](http://www.serebii.net/pokedex-xy/407.shtml) (Grass/Poison), [Scizor](http://www.serebii.net/pokedex-xy/212.shtml) (Bug/Steel), [Scolipede](http://www.serebii.net/pokedex-xy/545.shtml) (Bug/Poison), [Serperior](http://www.serebii.net/pokedex-xy/497.shtml) (Grass), [Sharpedo](http://www.serebii.net/pokedex-xy/319.shtml) (Water/Dark), [Shaymin](http://www.serebii.net/pokedex-xy/492.shtml) (Grass), [Slurpuff](http://www.serebii.net/pokedex-xy/685.shtml) (Fairy), [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
 
 Defeating Bug Catcher allows you to unlock the following Pokemon -
 
