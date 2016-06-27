@@ -20,7 +20,6 @@
 
 Team(from left to right) -
 
-Defeating Camper Nerd unlocks the following Pokemon - 
 + [\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting)
 + [\#006](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon)
 + [\#244](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire)
@@ -36,6 +35,8 @@ Defeating Camper Nerd unlocks the following Pokemon -
 + [\#197](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark)
 + [\#547](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Whimsicott](http://www.serebii.net/pokedex-xy/547.shtml) (Grass/Fairy)
 + [\#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
+
+Defeating Camper Nerd unlocks the following Pokemon - 
 
 #[\#073](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Tentacruel](http://www.serebii.net/pokedex-xy/073.shtml) - Water/Poison
 
