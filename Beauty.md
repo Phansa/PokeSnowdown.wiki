@@ -10,7 +10,7 @@
 ![Donphan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/donphan.gif)
 ![Forretress](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/forretress.gif)
 ![Galvantula](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/galvantula.gif)
-![Gardevoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gardevoir-mega.gif)
+![Mega Gardevoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gardevoir-mega.gif)
 ![Heliolisk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/heliolisk.gif)
 ![Infernape](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/infernape.gif)
 ![Klefki](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/klefki.gif)
@@ -19,7 +19,7 @@
 ![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
 
 Team(from left to right) -
-[Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
+[Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy), [Cloyster](http://www.serebii.net/pokedex-xy/091.shtml) (Water/Ice), [Darmanitan](http://www.serebii.net/pokedex-xy/555.shtml) (Fire), [Mega-Diancie](http://www.serebii.net/pokedex-xy/719.shtml#mega) (Rock/Fairy), [Donphan](http://www.serebii.net/pokedex-xy/232.shtml) (Ground), [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) (Bug/Steel), [Galvantula](http://www.serebii.net/pokedex-xy/596.shtml) (Bug/Electric), [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy), [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) (Electric/Normal), [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) (Fire/Fighting), [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy), [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) (Ground/Dark), [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) (Ice/Ground), [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
 
 Defeating Beauty unlocks the following Pokemon -
 
