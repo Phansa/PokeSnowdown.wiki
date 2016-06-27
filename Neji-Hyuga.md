@@ -27,7 +27,8 @@ A skilled ninja from Konohagakure and a member of Hyuga clan, [Neji](http://naru
 Team (from left to right) -
 
 + [#107](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Hitmonchan](http://www.serebii.net/pokedex-xy/107.shtml) (Fighting)
-+ [#068](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting), [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
++ [#068](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting)
++ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
 + [#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric/Dragon) 
 + [#308](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Medicham](http://www.serebii.net/pokedex-xy/308.shtml) (Fighting/Psychic).
 
