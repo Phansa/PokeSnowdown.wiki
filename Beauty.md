@@ -9,6 +9,16 @@ Defeating Beauty unlocks the following Pokemon -
 ![Cloyster](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cloyster.gif)
 ![Darmanitan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/darmanitan.gif)
 ![Mega-Diancie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diancie-mega.gif)
+![Donphan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/donphan.gif)
+![Forretress](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/forretress.gif)
+![Galvantula](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/galvantula.gif)
+![Gardevoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gardevoir-mega.gif)
+![Heliolisk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/heliolisk.gif)
+![Infernape](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/infernape.gif)
+![Klefki](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/klefki.gif)
+![Krookodile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/krookodile.gif)
+![Mamoswine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mamoswine.gif)
+![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
 
 Team(from left to right) -
 
