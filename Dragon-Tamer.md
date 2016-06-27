@@ -2,6 +2,24 @@
 
 ![Dragon Tamer Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/dragontamer.png)
 
+![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
+![Crawdaunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crawdaunt.gif)
+![Dragonite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonite.gif)
+![Dragalge](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragalge.gif)
+![Froslass](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/froslass.gif)
+![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
+![Haxorus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/haxorus.gif)
+![Kingdra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kingdra.gif)
+![Kyurem](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kyurem.gif)
+![Moltres](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/moltres.gif)
+![Latias](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latias.gif)
+![Latios](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/latios.gif)
+![Salamence](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/salamence.gif)
+![Skarmory](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/skarmory.gif)
+![Victini](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/victini.gif)
+
+Team(from left to right) -
+
 Defeating Dragon Tamer allows you to unlock the following Pokemon -
 
 #[\#097](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Hypno](http://www.serebii.net/pokedex-xy/097.shtml) - Psychic
