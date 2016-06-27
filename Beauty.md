@@ -2,8 +2,6 @@
 
 ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)
 
-Defeating Beauty unlocks the following Pokemon -
-
 ![Azumarill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azumarill.gif)
 ![Clefable](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clefable.gif)
 ![Cloyster](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cloyster.gif)
@@ -21,6 +19,9 @@ Defeating Beauty unlocks the following Pokemon -
 ![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
 
 Team(from left to right) -
+[Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
+
+Defeating Beauty unlocks the following Pokemon -
 
 #[\#025](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) - Electric
 
