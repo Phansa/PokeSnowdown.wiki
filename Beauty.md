@@ -19,7 +19,14 @@
 ![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
 
 Team(from left to right) -
-[Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy), [Cloyster](http://www.serebii.net/pokedex-xy/091.shtml) (Water/Ice), [Darmanitan](http://www.serebii.net/pokedex-xy/555.shtml) (Fire), [Mega-Diancie](http://www.serebii.net/pokedex-xy/719.shtml#mega) (Rock/Fairy), [Donphan](http://www.serebii.net/pokedex-xy/232.shtml) (Ground), [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) (Bug/Steel), [Galvantula](http://www.serebii.net/pokedex-xy/596.shtml) (Bug/Electric), [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy), [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) (Electric/Normal), [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) (Fire/Fighting), [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy), [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) (Ground/Dark), [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) (Ice/Ground), [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
++ [184](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Azumarill](http://www.serebii.net/pokedex-xy/184.shtml) (Water/Fairy), [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
++ [091](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Cloyster](http://www.serebii.net/pokedex-xy/091.shtml) (Water/Ice)
++ [555](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Darmanitan](http://www.serebii.net/pokedex-xy/555.shtml) (Fire)
++ [719](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Mega-Diancie](http://www.serebii.net/pokedex-xy/719.shtml#mega) (Rock/Fairy)
++ [232](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Donphan](http://www.serebii.net/pokedex-xy/232.shtml) (Ground)
++ [205](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Forretress](http://www.serebii.net/pokedex-xy/205.shtml) (Bug/Steel)
++ [596](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Galvantula](http://www.serebii.net/pokedex-xy/596.shtml) (Bug/Electric)
++ [282](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy), [Heliolisk](http://www.serebii.net/pokedex-xy/695.shtml) (Electric/Normal), [Infernape](http://www.serebii.net/pokedex-xy/392.shtml) (Fire/Fighting), [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy), [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) (Ground/Dark), [Mamoswine](http://www.serebii.net/pokedex-xy/473.shtml) (Ice/Ground), [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
 
 Defeating Beauty unlocks the following Pokemon -
 
