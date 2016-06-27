@@ -34,7 +34,7 @@ Team (from left to right) -
 + [\#031](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground)
 + [\#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306)[Mega Sableye](http://www.serebii.net/pokedex-xy/302.shtml#mega) (Dark/Ghost)
 + [\#248](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Mega Tyranitar](http://www.serebii.net/pokedex-xy/248.shtml#mega) (Rock/Dark)
-+ [#\003](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Venusaur](http://www.serebii.net/pokedex-xy/003.shtml#mega) (Grass/Poison)
++ [\#003](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Venusaur](http://www.serebii.net/pokedex-xy/003.shtml#mega) (Grass/Poison)
 + [\#461](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) (Dark/Ice)
 
 Defeating Baldman allows you to unlock the following Pokemon -
