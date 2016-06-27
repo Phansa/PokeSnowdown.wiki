@@ -21,7 +21,21 @@
 
 Team (from left to right) -
 
-[Mega Absol](http://www.serebii.net/pokedex-xy/359.shtml#mega) (Dark), [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml#mega)(Electric/Dragon), [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) (Fire), [Mega Beedrill](http://www.serebii.net/pokedex-xy/015.shtml#mega) (Bug/Flying), [Chandelure](http://www.serebii.net/pokedex-xy/609.shtml) (Ghost/Fire), [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting), [Cobalion](http://www.serebii.net/pokedex-xy/638.shtml) (Steel/Fighting), [Cresselia](http://www.serebii.net/pokedex-xy/488.shtml) (Psychic), [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison), [Nidoking](http://www.serebii.net/pokedex-xy/034.shtml) (Poison/Ground), [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground), [Mega Sableye](http://www.serebii.net/pokedex-xy/302.shtml#mega) (Dark/Ghost), [Mega Tyranitar](http://www.serebii.net/pokedex-xy/248.shtml#mega) (Rock/Dark), [Mega Venusaur](http://www.serebii.net/pokedex-xy/003.shtml#mega) (Grass/Poison), [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) (Dark/Ice)
++ [\#359](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Mega Absol](http://www.serebii.net/pokedex-xy/359.shtml#mega) (Dark)
++ [\#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml#mega)(Electric/Dragon)
++ [\#059](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) (Fire)
++ [\#015](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Beedrill](http://www.serebii.net/pokedex-xy/015.shtml#mega) (Bug/Flying)
++ [\#609](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Chandelure](http://www.serebii.net/pokedex-xy/609.shtml) (Ghost/Fire)
++ [\#652](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting)
++ [\#638](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Cobalion](http://www.serebii.net/pokedex-xy/638.shtml) (Steel/Fighting)
++ [\#488](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Cresselia](http://www.serebii.net/pokedex-xy/488.shtml) (Psychic)
++ [\#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison)
++ [\#034](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoking](http://www.serebii.net/pokedex-xy/034.shtml) (Poison/Ground)
++ [\#031](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground)
++ [\#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306)[Mega Sableye](http://www.serebii.net/pokedex-xy/302.shtml#mega) (Dark/Ghost)
++ [\#248](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Mega Tyranitar](http://www.serebii.net/pokedex-xy/248.shtml#mega) (Rock/Dark)
++ [#\003](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Venusaur](http://www.serebii.net/pokedex-xy/003.shtml#mega) (Grass/Poison)
++ [\#461](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) (Dark/Ice)
 
 Defeating Baldman allows you to unlock the following Pokemon -
 
