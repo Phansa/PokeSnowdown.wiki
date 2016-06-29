@@ -14,6 +14,10 @@ Old Team -  ![Team](https://github.com/Phansa/PokeSnowdown/blob/master/Documenta
 
 ![NejiSprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png)
 
+Quotes -
++ "The curse represents a mark of the bird in a cage..."
++  "It is..."
++ "The symbol of being tied to an inescapable destiny."
 
 A skilled ninja from Konohagakure and a member of Hyuga clan, [Neji](http://naruto.wikia.com/wiki/Neji_Hy%C5%ABga) makes his appearance in this game as martial artist which is reflected in his fierce Fighting type Pokemon. 
 
