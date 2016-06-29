@@ -2,6 +2,13 @@
 
 ![Fatman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/fatman.png)
 
+Quotes - 
++ "I'm not fat, I'm big boned."
++ "I will fight you to the death"
++ "With some kung fu fighting"
++ "Kicks fast as lightning"
++ "A little bit frightening"
+
 ![Abomasnow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
 ![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
 ![Mega Aggron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aggron-mega.gif)
