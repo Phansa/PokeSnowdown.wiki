@@ -142,7 +142,7 @@ The final result of these steps
 
 Repeat these steps if you are using a trainer portrait that is not on the sprite sheet.
 
-Adding Carlton Spongebob through github.com -
+Adding Spongebob through github.com -
 
 ![paint50](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint50.png)
 ![paint51](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint51.png)
@@ -151,7 +151,7 @@ The final result of adding Spongebob
 
 ![paint55](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint55.png)
 
-Adding Dab Squidward through command line from the folder located at PokeSnowdown -> data -> tournament -> NPC -> Trainer-Portraits
+Adding Squidward through command line from the folder located at PokeSnowdown -> data -> tournament -> NPC -> Trainer-Portraits
 
 git add squidward.jpg
 
