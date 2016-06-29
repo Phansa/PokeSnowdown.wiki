@@ -19,7 +19,6 @@
 ![Zapdos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zapdos.gif)
 
 Team(from left to right) -
-
 + [\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Blaziken](http://www.serebii.net/pokedex-xy/257.shtml) (Fire/Fighting)
 + [\#006](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Mega Charizard X](http://www.serebii.net/pokedex-xy/006.shtml#mega) (Fire/Dragon)
 + [\#244](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Entei](http://www.serebii.net/pokedex-xy/244.shtml) (Fire)
