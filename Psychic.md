@@ -2,6 +2,29 @@
 
 ![Psychic Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/psychic.png)
 
+Quotes - 
++ "I knew you would choose me"
++ "But what can I say, I'm psychic"
++ "Or crazy. Your pick."
+
+![Mega Alakazam](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/alakazam-mega.gif)
+![Azelf](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azelf.gif)
+![Braviary](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/braviary.gif)
+![Bronzong](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bronzong.gif)
+![Camerupt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/camerupt.gif)
+![Cinccino](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cinccino.gif)
+![Clawitzer](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clawitzer.gif)
+![Cofagrigus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cofagrigus.gif)
+![Delphox](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/delphox.gif)
+![Deoxys](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/deoxys.gif)
+![Doublade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/doublade.gif)
+![Espeon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/espeon.gif)
+![Hoopa](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hoopa.gif)
+![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
+![Starmie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/starmie.gif)
+
+Team(from left to right)
+
 Defeating Psychic allows you to unlock the following Pokemon - 
 
 #[\#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) - Poison/Flying
