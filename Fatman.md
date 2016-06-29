@@ -27,14 +27,14 @@ Team(from left to right) -
 + [#424](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Ambipom](http://www.serebii.net/pokedex-xy/424.shtml) (Normal)
 + [#591](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Amoonguss](http://www.serebii.net/pokedex-xy/591.shtml) (Grass/Poison)
 + [#683](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) (Fairy)
-+ [Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette.gif)
-+ [Conkeldurr](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/conkeldurr.gif)
-+ [Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario.gif)
-+ [Machamp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/machamp.gif)
-+ [Mega Medicham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/medicham-mega.gif)
-+ [Mienshao](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mienshao.gif)
-+ [Terrakion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/terrakion.gif)
-+ [Toxicroak](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/toxicroak.gif)
++ [#354](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Banette](http://www.serebii.net/pokedex-xy/354.shtml) (Ghost)
++ [#534](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Conkeldurr](http://www.serebii.net/pokedex-xy/534.shtml) (Fighting)
++ [#448](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lucario](http://www.serebii.net/pokedex-xy/448.shtml) (Fighting/Steel)
++ [#068](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting)
++ [#308](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Medicham](http://www.serebii.net/pokedex-xy/308.shtml#mega) (Fighting/Psychic)
++ [#620](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Mienshao](http://www.serebii.net/pokedex-xy/620.shtml) (Fighting)
++ [#639](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Terrakion](http://www.serebii.net/pokedex-xy/639.shtml) (Rock/Fighting)
++ [#454](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Toxicroak](http://www.serebii.net/pokedex-xy/454.shtml)
 
 
 Defeating Fatman unlocks the following Pokemon -
