@@ -144,12 +144,12 @@ Repeat these steps if you are using a trainer portrait that is not on the sprite
 
 Adding Spongebob through github.com -
 
-![paint50](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint50.png)
-![paint51](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint51.png)
+![Sponge New](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/sponge_new.png)
+![Sponge New 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/sponge_new2.png)
 
 The final result of adding Spongebob
 
-![paint55](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/paint55.png)
+![Sponge New 3](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/sponge_new3.png)
 
 Adding Squidward through command line from the folder located at PokeSnowdown -> data -> tournament -> NPC -> Trainer-Portraits
 
