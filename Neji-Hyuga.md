@@ -228,3 +228,6 @@ Defeating Neji allows you to unlock the following Pokemon -
 
 #The previous trainer is [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 ![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
+
