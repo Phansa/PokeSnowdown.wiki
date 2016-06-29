@@ -41,7 +41,7 @@ Team(from left to right) -
 + [#308](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Medicham](http://www.serebii.net/pokedex-xy/308.shtml#mega) (Fighting/Psychic)
 + [#620](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Mienshao](http://www.serebii.net/pokedex-xy/620.shtml) (Fighting)
 + [#639](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Terrakion](http://www.serebii.net/pokedex-xy/639.shtml) (Rock/Fighting)
-+ [#454](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Toxicroak](http://www.serebii.net/pokedex-xy/454.shtml)
++ [#454](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Toxicroak](http://www.serebii.net/pokedex-xy/454.shtml) (Poison/Fighting)
 
 
 Defeating Fatman unlocks the following Pokemon -
