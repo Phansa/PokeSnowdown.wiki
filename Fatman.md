@@ -2,6 +2,41 @@
 
 ![Fatman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/fatman.png)
 
+![Abomasnow](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/abomasnow.gif)
+![Accelgor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/accelgor.gif)
+![Mega Aggron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aggron-mega.gif)
+![Alomomola](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/alomomola.gif)
+![Ambipom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ambipom.gif)
+![Amoonguss](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/amoonguss.gif)
+![Aromatisse](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aromatisse.gif)
+![Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette.gif)
+![Conkeldurr](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/conkeldurr.gif)
+![Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario.gif)
+![Machamp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/machamp.gif)
+![Mega Medicham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/medicham-mega.gif)
+![Mienshao](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mienshao.gif)
+![Terrakion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/terrakion.gif)
+![Toxicroak](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/toxicroak.gif)
+
+Team(from left to right) -
+
++ [#460](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Abomasnow](http://www.serebii.net/pokedex-xy/460.shtml) (Grass/Ice)
++ [#617](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Accelgor](http://www.serebii.net/pokedex-xy/617.shtml) (Bug)
++ [#306](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Aggron](http://www.serebii.net/pokedex-xy/306.shtml#mega) (Steel)
++ [#594](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Alomomola](http://www.serebii.net/pokedex-xy/594.shtml) (Water)
++ [#424](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Ambipom](http://www.serebii.net/pokedex-xy/424.shtml) (Normal)
++ [#591](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Amoonguss](http://www.serebii.net/pokedex-xy/591.shtml) (Grass/Poison)
++ [#683](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Aromatisse](http://www.serebii.net/pokedex-xy/683.shtml) (Fairy)
++ [Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette.gif)
++ [Conkeldurr](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/conkeldurr.gif)
++ [Lucario](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lucario.gif)
++ [Machamp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/machamp.gif)
++ [Mega Medicham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/medicham-mega.gif)
++ [Mienshao](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mienshao.gif)
++ [Terrakion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/terrakion.gif)
++ [Toxicroak](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/toxicroak.gif)
+
+
 Defeating Fatman unlocks the following Pokemon -
 
 #[\#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) - Electric/Flying
