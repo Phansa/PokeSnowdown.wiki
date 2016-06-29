@@ -36,7 +36,7 @@ Team (from left to right) -
 + [#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric/Dragon) 
 + [#308](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Medicham](http://www.serebii.net/pokedex-xy/308.shtml) (Fighting/Psychic).
 
-To defeat him it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats! Powerful Psychic moves can make quick work of his team and you can always switch out to the counters you have brought along.
+To defeat Neji it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats! Powerful Psychic moves can make quick work of his team and you can always switch out to the counters you have brought along.
 
 Defeating Neji allows you to unlock the following Pokemon -
 
