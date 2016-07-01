@@ -2,6 +2,47 @@
 
 ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
 
+Quotes - 
++ "I am Chirag's Mother."
++ "I will rekt you harder than Chirag rekts Piazza."
++ "My heart is ice cold."
++ "And I am fairy mean."
++ "Prepare yourself mate."
+
+![Chansey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chansey.gif)
+![Diggersby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diggersby.gif)
+![Drapion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drapion.gif)
+![Druddigon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/druddigon.gif)
+![Dugtrio](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dugtrio.gif)
+![Durant](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/durant.gif)
+![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
+![Emboar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/emboar.gif)
+![Escavalier](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/escavalier.gif)
+![Exploud](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/exploud.gif)
+![Excadrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/excadrill.gif)
+![Hippowdon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippowdon.gif)
+![Lopunny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lopunny.gif)
+![Staraptor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/staraptor.gif)
+![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zygarde.gif)
+
+Team(from left to right) - 
+
++ [#113](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Chansey](http://www.serebii.net/pokedex-xy/113.shtml) (Fighting)
++ [#660](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) (Normal/Ground)
++ [#452](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) (Poison/Dark)
++ [#621](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Druddigon](http://www.serebii.net/pokedex-xy/621.shtml) (Dragon)
++ [#050](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Dugtrio](http://www.serebii.net/pokedex-xy/051.shtml) (Ground)
++ [Durant](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/durant.gif)
++ [Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
++ [Emboar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/emboar.gif)
++ [Escavalier](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/escavalier.gif)
++ [Exploud](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/exploud.gif)
++ [Excadrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/excadrill.gif)
++ [Hippowdon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippowdon.gif)
++ [Lopunny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lopunny.gif)
++ [Staraptor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/staraptor.gif)
++ [Zygarde](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zygarde.gif)
+
 Defeating Angela allows you to unlock the following Pokemon -
 
 #[\#649](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Genesect](http://www.serebii.net/pokedex-xy/649.shtml) - Bug/Steel
