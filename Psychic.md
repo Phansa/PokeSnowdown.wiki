@@ -23,7 +23,10 @@ Quotes -
 ![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
 ![Starmie](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/starmie.gif)
 
-Team(from left to right)
+Team(from left to right) -
+
++ [#065](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Alakazam](http://www.serebii.net/pokedex-xy/065.shtml#mega) (Psychic)
+
 
 Defeating Psychic allows you to unlock the following Pokemon - 
 
