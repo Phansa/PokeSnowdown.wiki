@@ -2,6 +2,10 @@
 
 ![Dan Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/dan.png)
 
+Quotes - 
++ "Dr. Dan here."
++ "Prepare to be electrocuted!"
+
 Defeating Dan allows you to unlock the following Pokemon -
 
 #[\#601](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Klinklang](http://www.serebii.net/pokedex-xy/601.shtml) - Steel
