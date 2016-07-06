@@ -4,6 +4,14 @@
 
 (Source - https://www.facebook.com/lilspongebobniga/photos/pb.146178402420991.-2207520000.1462658145./206199616418869/?type=3&theater)
 
+Quotes - 
++ "I wish for only the worst!"
++ "It hot outside, and I'm not talking about me."
++ "Girls are mean!!"
++ "Why don't you join my oni-chan army, oni-chan?"
++ "*inaudible weaboo noises*"
++ "This is the wrong neighborhood."
+
 ![Squid Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
 
 ![Squid Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/squidward.png)
