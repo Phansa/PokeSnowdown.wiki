@@ -2,6 +2,11 @@
 
 ![Jsean Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/j-sean.png)
 
+Quotes - 
++ "..."
++ "..."
++ "..."
+
 ![Scyther](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scyther.gif)
 ![Kabutops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kabutops.gif)
 
