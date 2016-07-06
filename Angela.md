@@ -38,7 +38,7 @@ Team(from left to right) -
 + [#450](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Hippowdon](http://www.serebii.net/pokedex-xy/450.shtml) (Ground)
 + [#428](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lopunny](http://www.serebii.net/pokedex-xy/428.shtml) (Normal)
 + [#398](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Staraptor](http://www.serebii.net/pokedex-xy/398.shtml) (Normal/Flying)
-+ [#718](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Zygarde](http://www.serebii.net/pokedex-xy/718.shtml)
++ [#718](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Zygarde](http://www.serebii.net/pokedex-xy/718.shtml) (Dragon/Ground)
 
 Defeating Angela allows you to unlock the following Pokemon -
 
