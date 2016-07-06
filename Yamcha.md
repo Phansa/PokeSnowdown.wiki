@@ -2,6 +2,10 @@
 
 ![Yamcha Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/yamcha.png)
 
+Quotes - 
++ "Let me have a crack at 'em!"
++ "I've really gotten stronger, I swear!"
+
 Defeating Yamcha allows you to unlock the following Pokemon -
 
 #[\#553](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Krookodile](http://www.serebii.net/pokedex-xy/553.shtml) - Ground/Dark
