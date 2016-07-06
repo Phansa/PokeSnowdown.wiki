@@ -2,6 +2,12 @@
 
 ![Goku Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/goku.png)
 
+Quotes - 
++ "I am the hope of the universe"
++ "I am the protector of the innocent"
++ "I am the light in the darkness"
++ "I am truth. Ally to good! Nightmare to you!"
+
 Defeating Goku allows you to unlock the following Pokemon -
 
 #[\#505](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Watchog](http://www.serebii.net/pokedex-xy/505.shtml) - Normal
