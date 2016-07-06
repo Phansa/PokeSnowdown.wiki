@@ -2,6 +2,13 @@
 
 ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png)
 
+Quotes - 
++ "I heard joke once: Man goes to doctor. Says he's depressed. Life seems harsh, and cruel."
++ "Says he feels all alone in threatening world. Doctor says: 'Treatment is simple.'"
++ "The great clown - Pagliacci - is in town. Go see him. That should pick you up."
++ "Man bursts into tears. 'But doctor...' he says 'I am Pagliacci.'"
++ "Good joke. Everybody laugh. Roll on snare drum. Curtains."
+
 Defeating Beast Boy allows you to unlock the following Pokemon -
 
 #[\#409](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Rampardos](http://www.serebii.net/pokedex-xy/409.shtml) - Rock
