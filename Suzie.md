@@ -2,6 +2,10 @@
 
 ![Suzie Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/suzie.png)
 
+Quotes - 
++ "The most powerful thing in the universe... still just a puppet."
++ "We are all puppets, Laurie. I'm just the puppet who can see the strings."
+
 Defeating Suzie allows you to unlock the following Pokemon -
 
 #[\#265](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Wurmple](http://www.serebii.net/pokedex-xy/265.shtml) - Bug
