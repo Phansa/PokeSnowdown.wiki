@@ -2,6 +2,11 @@
 
 ![Freddrick Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/freddrick.png)
 
+Quotes - 
++ "I'm coming."
++ "You can't hide."
++ "The only thing to fear, is fear himself!"
+
 Defeating Freddrick allows you to unlock the following Pokemon -
 
 #[\#289](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Slaking](http://www.serebii.net/pokedex-xy/289.shtml) - Normal
