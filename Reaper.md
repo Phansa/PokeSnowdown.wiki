@@ -2,6 +2,12 @@
 
 ![Reaper Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/reaper.png)
 
+Quotes - 
++ "I am the angel of death."
++ "Time to reap."
++ "Like lambs to the slaughter."
++ "Die, Die, Die."
+
 Defeating Reaper allows you to unlock the following Pokemon -
 
 #[\#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) - Dark/Steel
