@@ -2,6 +2,12 @@
 
 ![Pope Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/pope.png)
 
+Quotes - 
++ "Glasses."
++ "Jacket."
++ "Shirt."
++ "Call me Glasses, Jacket, Shirt man."
+
 Defeating the Pope allows you to unlock the following Pokemon -
 #[\#481](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Mesprit](http://www.serebii.net/pokedex-xy/481.shtml) - Psychic
 
