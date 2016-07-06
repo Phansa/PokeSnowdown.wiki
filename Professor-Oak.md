@@ -2,6 +2,13 @@
 
 ![Professor Oak Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/ProfOak.png)
 
+Quotes - 
++ "I see. You have beat everyone I've thrown at you."
++ "Team Rocket cannot have someone as strong as you"
++ "interrupting our Hunger Games"
++ "...err Pokemon Snowdown"
++ "Time to show you why they call me Professor."
+
 Defeating Professor Oak allows you to unlock the following Pokemon -
 
 #[\#144](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Articuno](http://www.serebii.net/pokedex-xy/144.shtml) - Ice/Flying
