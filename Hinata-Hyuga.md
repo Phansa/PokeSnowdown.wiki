@@ -2,6 +2,12 @@
 
 ![Hinata Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/hinata.png)
 
+Quotes - 
++ "They claim their labors are to build a heaven, yet their heaven is populated by horror."
++ "Perhaps the world is not made. Perhaps nothing is made."
++ "A clock without a craftsman. It's too late"
++ "Always has been, always will be. Too late."
+
 Defeating Hinata allows you to unlock the following Pokemon -
 
 #[\#313](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Volbeat](http://www.serebii.net/pokedex-xy/313.shtml) - Bug
