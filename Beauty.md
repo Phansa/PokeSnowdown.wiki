@@ -2,6 +2,13 @@
 
 ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)
 
+Quotes - 
++ "I am Chirag's Mother."
++ "I will rekt you harder than Chirag rekts Piazza."
++ "My heart is ice cold."
++ "And I am fairy mean."
++ "Prepare yourself mate."
+
 ![Azumarill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/azumarill.gif)
 ![Clefable](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clefable.gif)
 ![Cloyster](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cloyster.gif)
