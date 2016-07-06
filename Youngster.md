@@ -2,6 +2,11 @@
 
 ![Youngster Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/youngster.png)
 
+Quotes - 
++ "You do know I'm underage right."
++ "You can't pick on someone your own size?"
++ "But I guess I'll stand my ground."
+
 Defeating Youngster allows you to unlock the following Pokemon -
 
 #[\#193](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Yanma](http://www.serebii.net/pokedex-xy/193.shtml) - Bug/Flying
