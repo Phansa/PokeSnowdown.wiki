@@ -2,6 +2,14 @@
 
 ![Camper Nerd Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
+Quotes - 
++ "What is this game?"
++ "What is life?"
++ "Am I shocking?"
++ "Am I hot?"
++ "What am I?"
++ "What is life?"
+
 ![Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken.gif)
 ![Mega Charizard X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard-mega-x.gif)
 ![Entei](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/entei.gif)
