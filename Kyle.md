@@ -2,6 +2,10 @@
 
 ![Kyle Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/kyle.png)
 
+Quotes - 
++ "Let the music flow through you..."
++ "To play music is my real quest, to master it is my cause!"
+
 Defeating Kyle allows you to unlock the following Pokemon -
 
 #[\#577](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Solosis](http://www.serebii.net/pokedex-xy/577.shtml) - Psychic
