@@ -2,6 +2,11 @@
 
 ![Bug Catcher Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/campernerd.png)
 
+Quotes - 
++ "I'm gonna bug you so hard."
++ "But please don't flame me if I lose."
++ "I'll probably lose if you flame me though."
+
 ![Breloom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/breloom.gif)
 ![Celebi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/celebi.gif)
 ![Ferrothorn](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ferrothorn.gif)
