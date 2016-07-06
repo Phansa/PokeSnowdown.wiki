@@ -2,6 +2,10 @@
 
 ![Falkner Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/falkner.png)
 
+Quotes - 
++ "Please don't interrupt me."
++ "In bird culture that is considered a duck move."
+
 ![Mega Aerodactyl](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aerodactyl-mega.gif)
 ![Blastoise](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blastoise.gif)
 ![Crobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crobat.gif)
