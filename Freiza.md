@@ -2,6 +2,13 @@
 
 ![Freiza Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/freiza.png)
 
+Quotes - 
++ "I never imagined that there would be a fool who’d dare to challenge Freezer!"
++ "I applaud your overconfidence, sir!"
++ "I desire but one tiny little wish, for the one thing I don't already have:"
++ "The power of Eternal Life."
++ "How? How did you get this incredible power?"
+
 Defeating Freiza allows you to unlock the following Pokemon -
 
 #[\#529](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Drilbur](http://www.serebii.net/pokedex-xy/529.shtml) - Ground
