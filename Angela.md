@@ -3,11 +3,8 @@
 ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
 
 Quotes - 
-+ "I am Chirag's Mother."
-+ "I will rekt you harder than Chirag rekts Piazza."
-+ "My heart is ice cold."
-+ "And I am fairy mean."
-+ "Prepare yourself mate."
++ "Let's go!"
++ "This is gonna be fun!"
 
 ![Chansey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chansey.gif)
 ![Diggersby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diggersby.gif)
