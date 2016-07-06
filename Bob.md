@@ -2,6 +2,11 @@
 
 ![Bob Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/bob.png)
 
+Quotes - 
++ "Tread carefully."
++ "Enforced equilibrium."
++ "You're already dead, you just haven't caught up yet."
+
 Defeating Bob allows you to unlock the following Pokemon - 
 #[\#241](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Miltank](http://www.serebii.net/pokedex-xy/241.shtml) - Normal
 
