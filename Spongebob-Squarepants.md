@@ -2,6 +2,14 @@
 
 ![Spongebob Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/spongebob.png)
 
+Quotes - 
++ "Have you heard of the..."
++ "The sash wringing..."
++ "The trash thinging..."
++ "Mash flinging..."
++ "The flash spring, bringing the the crash thinging the..."
++ "The hash-slinging slasher."
+
 Defeating Spongebob allows you to unlock the following Pokemon -
 
 #[\#385](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Jirachi](http://www.serebii.net/pokedex-xy/385.shtml) - Steel/Psychic
