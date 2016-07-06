@@ -3,6 +3,14 @@
 
 ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
 
+Quotes - 
++ "I am Brutal Bill."
++ "I am a dark and twisted man."
++ "I've been reported in League of Legends for toxicity."
++ "But most of all, I am your father."
++ "Sike."
+
+
 ![Mega Absol](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/absol-mega.gif)
 ![Mega Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
 ![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcanine.gif)
