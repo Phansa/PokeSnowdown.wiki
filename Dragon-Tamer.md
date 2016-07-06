@@ -2,6 +2,10 @@
 
 ![Dragon Tamer Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/dragontamer.png)
 
+Quotes - 
++ "I am a Targaryen."
++ "Prepare to be bathed in my Houses' Blood."
+
 ![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
 ![Crawdaunt](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crawdaunt.gif)
 ![Dragonite](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dragonite.gif)
