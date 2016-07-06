@@ -2,6 +2,11 @@
 
 ![Honorable Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/honorable.png)
 
+Quotes -
++ "Save the Concord? There is no situation with the Concord."
++ "It would be unwise to pursue this line of questioning."
++ "Peaceful Protest? There is no such thing. Bring out the poice and arrest these agitators."
+
 Defeating The Honorable allow you to unlock the following Pokemon -
 
 #[\#217](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Ursaring](http://www.serebii.net/pokedex-xy/217.shtml) - Normal
