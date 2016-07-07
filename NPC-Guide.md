@@ -1,6 +1,6 @@
 The NPC's in the Tournament mode of this game are very challenging to beat. You must defeat all of them in order to battle Professor Oak (the final boss) and this will be a very difficult journey that only the most experience Pokemon masters can undertake. Luckily, this guide will profile each NPC and the type of Pokemon they use.
 
-List of NPCs in the game -
+List of NPCs in alphabetical order-
 + [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 + [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
@@ -31,3 +31,35 @@ List of NPCs in the game -
 + [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
 + [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
 + [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
+
+List of NPCs in Numerical Order -
++ [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
++ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
++ [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
++ [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
++ [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
++ [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
++ [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
++ [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
++ [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
++ [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
++ [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
++ [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
++ [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
++ [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Freddrick)
++ [Hinata Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Hinata-Hyuga)
++ [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
++ [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
++ [Spongebob Squarepants](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
++ [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
++ [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
++ [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
++ [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
++ [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
++ [Freiza](https://github.com/Phansa/PokeSnowdown/wiki/Freiza)
++ [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
++ [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
++ [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
++ [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
++ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
++ [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
