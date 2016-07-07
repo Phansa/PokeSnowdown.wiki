@@ -9,6 +9,13 @@ Quotes -
 + "Man bursts into tears. 'But doctor...' he says 'I am Pagliacci.'"
 + "Good joke. Everybody laugh. Roll on snare drum. Curtains."
 
+![Wobbuffet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wobbuffet.gif)
+![Psyduck](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/psyduck.gif)
+![Mega Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken-mega.gif)
+
+Team(from left to right) - 
+
+
 Defeating Beast Boy allows you to unlock the following Pokemon -
 
 #[\#409](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Rampardos](http://www.serebii.net/pokedex-xy/409.shtml) - Rock
