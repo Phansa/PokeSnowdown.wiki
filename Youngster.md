@@ -19,7 +19,7 @@ Quotes -
 ![Exploud](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/exploud.gif)
 ![Excadrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/excadrill.gif)
 ![Hippowdon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippowdon.gif)
-![Lopunny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lopunny.gif)
+![Mega Lopunny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lopunny-mega.gif)
 ![Staraptor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/staraptor.gif)
 ![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zygarde.gif)
 
@@ -27,6 +27,19 @@ Team(from left to right) -
 
 + [\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Chansey](http://www.serebii.net/pokedex-xy/113.shtml) (Normal)
 + [\#660](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) (Normal/Ground)
++ [\#452](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) (Poison/Dark)
++ [\#621](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Druddigon](http://www.serebii.net/pokedex-xy/621.shtml) (Dragon)
++ [\#051](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Dugtrio](http://www.serebii.net/pokedex-xy/051.shtml) (Ground)
++ [\#632](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Durant](http://www.serebii.net/pokedex-bw/632.shtml) (Bug/Steel)
++ [\#604](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektross](http://www.serebii.net/pokedex-xy/604.shtml) (Electric)
++ [\#500](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Emboar](http://www.serebii.net/pokedex-xy/500.shtml) (Fire/Fighting)
++ [\#589](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Escavalier](http://www.serebii.net/pokedex-xy/589.shtml) (Bug/Steel)
++ [\#295](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Exploud](http://www.serebii.net/pokedex-xy/295.shtml) (Normal)
++ [\#530](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Excadrill](http://www.serebii.net/pokedex-xy/530.shtml) (Ground/Steel)
++ [\#450](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Hippowdon](http://www.serebii.net/pokedex-xy/450.shtml) (Ground)
++ [\#530](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Mega Lopunny](http://www.serebii.net/pokedex-xy/530.shtml) (Normal/Fighting)
++ [\#398](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Staraptor](http://www.serebii.net/pokedex-xy/398.shtml) (Normal/Flying)
++ [\#718](http://www.serebii.net/pokedex-xy/718.shtml) [Zygarde](http://www.serebii.net/pokedex-xy/450.shtml) (Dragon/Ground)
 
 Defeating Youngster allows you to unlock the following Pokemon -
 
