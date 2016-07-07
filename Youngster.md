@@ -7,6 +7,27 @@ Quotes -
 + "You can't pick on someone your own size?"
 + "But I guess I'll stand my ground."
 
+![Chansey](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chansey.gif)
+![Diggersby](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/diggersby.gif)
+![Drapion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/drapion.gif)
+![Druddigon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/druddigon.gif)
+![Dugtrio](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dugtrio.gif)
+![Durant](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/durant.gif)
+![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
+![Emboar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/emboar.gif)
+![Escavalier](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/escavalier.gif)
+![Exploud](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/exploud.gif)
+![Excadrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/excadrill.gif)
+![Hippowdon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hippowdon.gif)
+![Lopunny](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/lopunny.gif)
+![Staraptor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/staraptor.gif)
+![Zygarde](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zygarde.gif)
+
+Team(from left to right) -
+
++ [\#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Chansey](http://www.serebii.net/pokedex-xy/113.shtml) (Normal)
++ [\#660](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) (Normal/Ground)
+
 Defeating Youngster allows you to unlock the following Pokemon -
 
 #[\#193](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Yanma](http://www.serebii.net/pokedex-xy/193.shtml) - Bug/Flying
