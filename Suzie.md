@@ -110,3 +110,5 @@ Defeating Suzie allows you to unlock the following Pokemon -
 
 #The next trainer is [Freddrick](https://github.com/Phansa/PokeSnowdown/wiki/Freddrick)
 ![Freddrick](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freddrick.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
