@@ -114,4 +114,4 @@ Defeating Hinata allows you to unlock the following Pokemon -
 #The next trainer is [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
 ![Sakura](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/sakura.gif)
 
-
+Created by [Adeet Phanse](https://github.com/phansa)
