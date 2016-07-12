@@ -113,3 +113,5 @@ Defeating Bob allows you to unlock the following Pokemon -
 
 #The next trainer is [Suzie](https://github.com/Phansa/PokeSnowdown/wiki/Suzie)
 ![Suzie](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/suzie.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
