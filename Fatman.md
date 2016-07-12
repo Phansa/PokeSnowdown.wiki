@@ -149,3 +149,5 @@ Defeating Fatman unlocks the following Pokemon -
 
 #The next trainer is [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/psychic.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
