@@ -146,3 +146,5 @@ Defeating Falkner allows you to unlock the following Pokemon -
 
 #The next trainer is [Fatman](https://github.com/Phansa/PokeSnowdown/wiki/Fatman)
 ![Fatman](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/fatman.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
