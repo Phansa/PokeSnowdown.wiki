@@ -120,3 +120,5 @@ Defeating Beast Boy allows you to unlock the following Pokemon -
 
 #The next trainer is [Squidward Tentacles](https://github.com/Phansa/PokeSnowdown/wiki/Squidward-Tentacles)
 ![Squidward](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
