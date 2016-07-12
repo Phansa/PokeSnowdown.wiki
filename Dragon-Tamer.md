@@ -144,3 +144,5 @@ Defeating Dragon Tamer allows you to unlock the following Pokemon -
 
 #The next trainer is [Falkner](https://github.com/Phansa/PokeSnowdown/wiki/Falkner)
 ![Falkner](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/falkner.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
