@@ -1,4 +1,5 @@
 On this page you will find pictures of each NPC along with their names.
+
 ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
 [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
