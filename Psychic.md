@@ -132,3 +132,5 @@ Defeating Psychic allows you to unlock the following Pokemon -
 
 #The next trainer is [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 ![Youngster](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/youngster.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
