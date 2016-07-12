@@ -113,3 +113,5 @@ Defeating Spongebob allows you to unlock the following Pokemon -
 
 #The next trainer is [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
 ![Beast Boy](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/beastboy.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
