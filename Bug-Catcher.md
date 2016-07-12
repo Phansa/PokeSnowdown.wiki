@@ -145,3 +145,5 @@ Defeating Bug Catcher allows you to unlock the following Pokemon -
 
 #The next trainer is [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
 ![Camper Nerd](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/campernerd.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
