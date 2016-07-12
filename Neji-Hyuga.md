@@ -230,4 +230,3 @@ Defeating Neji allows you to unlock the following Pokemon -
 ![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
 
 Created by [Adeet Phanse](https://github.com/phansa)
-
