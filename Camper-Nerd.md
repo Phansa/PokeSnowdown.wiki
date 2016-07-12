@@ -149,3 +149,5 @@ Defeating Camper Nerd unlocks the following Pokemon -
 
 #The next trainer is [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
 ![Dragon Tamer](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dragontamer.gif)
+
+Created by [Matthew Zang](https://github.com/maZang) & [Chirag Bharadwaj](https://github.com/chiragbharadwaj)
