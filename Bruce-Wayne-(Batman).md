@@ -146,3 +146,4 @@ Defeating Batman allows you to unlock the following Pokemon -
 #The next trainer is [Spongebob Squarepants](https://github.com/Phansa/PokeSnowdown/wiki/Spongebob-Squarepants)
 ![Spongebob](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/spongebob.gif)
 
+Created by [Adeet Phanse](https://github.com/phansa)
