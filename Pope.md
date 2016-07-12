@@ -33,8 +33,6 @@ Defeating the Pope allows you to unlock the following Pokemon -
 
 ![Regigigas](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/regigigas.gif)
 
-Unlocked by defeating [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
-
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
 
 #[\#487](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Giratina](http://www.serebii.net/pokedex-xy/487.shtml) - Ghost/Dragon
