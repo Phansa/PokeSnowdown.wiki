@@ -2,7 +2,8 @@ The NPC's in the Tournament mode of this game are very challenging to beat. You 
 
 List of NPCs in alphabetical order-
 + [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
-+ [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
+![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
+- [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 + [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
 + [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
 + [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
