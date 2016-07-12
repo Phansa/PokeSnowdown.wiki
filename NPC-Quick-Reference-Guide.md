@@ -1,4 +1,5 @@
-+ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
+![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
+ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
 + [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
 + [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
