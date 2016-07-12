@@ -9,7 +9,7 @@ Quotes -
 + "It hot outside, and I'm not talking about me."
 + "Girls are mean!!"
 + "Why don't you join my oni-chan army, oni-chan?"
-+ "*inaudible weaboo noises*"
++ \*inaudible weaboo noises\*
 + "This is the wrong neighborhood."
 
 ![Squid Portrait](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/squidward.gif)
