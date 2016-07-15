@@ -12,8 +12,8 @@ Quotes -
 
 Team (from left to right) -
 
-+[#123](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying)
-+[#141](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
++ [#123](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying)
++ [#141](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
 
 Defeating Jsean allows you to unlock the following Pokemon -
 
