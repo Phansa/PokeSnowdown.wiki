@@ -114,3 +114,4 @@ Defeating Sakura allows you to unlock the following Pokemon -
 #The next trainer is [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 ![Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/batman.gif)
 
+Created by [Adeet Phanse](https://github.com/phansa)
