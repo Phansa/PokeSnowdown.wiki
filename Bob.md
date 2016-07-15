@@ -23,9 +23,17 @@ Quotes -
 ![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
 ![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
 
-Team(fromt left to right) -
+Team(from left to right) -
+
++ [#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric)
++ [#059](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Arcanine](http://www.serebii.net/pokedex-xy/059.shtml) (Fire)
++ [#015](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml) (Bug/Poison)
++ [#609](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Chandelure](http://www.serebii.net/pokedex-xy/609.shtml) (Ghost/Fire)
++ [#652](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting)
+
 
 Defeating Bob allows you to unlock the following Pokemon - 
+
 #[\#241](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Miltank](http://www.serebii.net/pokedex-xy/241.shtml) - Normal
 
 ![Miltank](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/miltank.gif)
