@@ -111,3 +111,5 @@ Defeating Goku allows you to unlock the following Pokemon -
 
 #The next trainer is [Freiza](https://github.com/Phansa/PokeSnowdown/wiki/Freiza)
 ![Freiza](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/freiza.gif)
+
+Created by [Jacob Arriola](https://github.com/Arrioj)
