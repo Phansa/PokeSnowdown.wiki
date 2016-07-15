@@ -7,6 +7,24 @@ Quotes -
 + "Enforced equilibrium."
 + "You're already dead, you just haven't caught up yet."
 
+![Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos.gif)
+![Arcanine](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/arcanine.gif)
+![Beedrill](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/beedrill.gif)
+![Chandelure](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chandelure.gif)
+![Chesnaught](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chesnaught.gif)
+![Cobalion](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cobalion.gif)
+![Cresselia](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cresselia.gif)
+![Mega Gardevoir](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gardevoir-mega.gif)
+![Mega Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar-mega.gif)
+![Nidoking](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoking.gif)
+![Nidoqueen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/nidoqueen.gif)
+![Sableye](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sableye.gif)
+![Tyranitar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/tyranitar.gif)
+![Venusaur](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/venusaur.gif)
+![Weavile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/weavile.gif)
+
+Team(fromt left to right) -
+
 Defeating Bob allows you to unlock the following Pokemon - 
 #[\#241](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Miltank](http://www.serebii.net/pokedex-xy/241.shtml) - Normal
 
