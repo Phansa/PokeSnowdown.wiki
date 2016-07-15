@@ -14,6 +14,14 @@ Quotes -
 ![Golurk](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/golurk.gif)
 
 Team(from left to right) -
++ [#354](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Banette](http://www.serebii.net/pokedex-xy/354.shtml) (Ghost)
++ [#477](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Dusknoir](http://www.serebii.net/pokedex-xy/477.shtml) (Ghost)
++ [#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Gengar](http://www.serebii.net/pokedex-xy/094.shtml) (Ghost/Poison)
++ [#487](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Giratina Origin Forme](http://www.serebii.net/pokedex-xy/487.shtml) (Ghost/Dragon)
++ [#623](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Golurk](http://www.serebii.net/pokedex-xy/623.shtml) (Ghost/Poison)
+
+
+
 Defeating Freddrick allows you to unlock the following Pokemon -
 
 #[\#289](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Slaking](http://www.serebii.net/pokedex-xy/289.shtml) - Normal
