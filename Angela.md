@@ -24,7 +24,7 @@ Quotes -
 
 Team(from left to right) - 
 
-+ [#113](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Chansey](http://www.serebii.net/pokedex-xy/113.shtml) (Fighting)
++ [#113](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Chansey](http://www.serebii.net/pokedex-xy/113.shtml) (Normal)
 + [#660](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Diggersby](http://www.serebii.net/pokedex-xy/660.shtml) (Normal/Ground)
 + [#452](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Drapion](http://www.serebii.net/pokedex-xy/452.shtml) (Poison/Dark)
 + [#621](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Druddigon](http://www.serebii.net/pokedex-xy/621.shtml) (Dragon)
