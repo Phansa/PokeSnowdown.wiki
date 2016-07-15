@@ -112,3 +112,5 @@ Defeating the Pope allows you to unlock the following Pokemon -
 
 #The next trainer is [Goku](https://github.com/Phansa/PokeSnowdown/wiki/Goku)
 ![Goku](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/goku.gif)
+
+Created by [Adeet Phanse](https://github.com/phansa)
