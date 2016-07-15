@@ -26,7 +26,20 @@ Quotes -
 Team(from left to right) -
 
 + [#065](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Alakazam](http://www.serebii.net/pokedex-xy/065.shtml#mega) (Psychic)
-
++ [#482](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Azelf](http://www.serebii.net/pokedex-xy/482.shtml) (Psychic)
++ [#628](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Braviary](http://www.serebii.net/pokedex-xy/628.shtml) (Normal/Flying)
++ [#437](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Bronzong](http://www.serebii.net/pokedex-xy/437.shtml) (Steel/Psychic)
++ [#323](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Camerupt](http://www.serebii.net/pokedex-xy/323.shtml) (Fire/Ground)
++ [#573](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cinccino](http://www.serebii.net/pokedex-xy/573.shtml) (Normal)
++ [#693](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Clawitzer](http://www.serebii.net/pokedex-xy/693.shtml) (Water)
++ [#563](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cofagrigus](http://www.serebii.net/pokedex-xy/563.shtml) (Ghost)
++ [#655](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Delphox](http://www.serebii.net/pokedex-xy/655.shtml) (Fire/Psychic)
++ [#386](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Deoxys](http://www.serebii.net/pokedex-xy/386.shtml) (Psychic)
++ [#680](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Doublade](http://www.serebii.net/pokedex-xy/680.shtml) (Steel/Ghost)
++ [#196](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Espeon](http://www.serebii.net/pokedex-xy/196.shtml) (Psychic)
++ [#720](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Hoopa](http://www.serebii.net/pokedex-xy/720.shtml) (Psychic/Ghost)
++ [#151](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mew](http://www.serebii.net/pokedex-xy/151.shtml) (Psychic)
++ [#151](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Starmie](http://www.serebii.net/pokedex-xy/121.shtml) (Water/Psychic)
 
 Defeating Psychic allows you to unlock the following Pokemon - 
 
