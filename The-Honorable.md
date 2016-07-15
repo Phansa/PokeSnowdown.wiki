@@ -7,6 +7,18 @@ Quotes -
 + "It would be unwise to pursue this line of questioning."
 + "Peaceful Protest? There is no such thing. Bring out the poice and arrest these agitators."
 
+![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
+![Persian](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/persian.gif)
+![Primeape](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/primeape.gif)
+![Zebstrika](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zebstrika.gif)
+
+Team(from left to right) -
++ [#151](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mew](http://www.serebii.net/pokedex-xy/151.shtml) (Psychic)
++ [#053](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Persian](http://www.serebii.net/pokedex-xy/053.shtml) (Normal)
++ [#057](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Primeape](http://www.serebii.net/pokedex-xy/057.shtml) (Fighting)
++ [#523](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Zebstrika](http://www.serebii.net/pokedex-bw/523.shtml) (Electric)
+
+
 Defeating The Honorable allow you to unlock the following Pokemon -
 
 #[\#217](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Ursaring](http://www.serebii.net/pokedex-xy/217.shtml) - Normal
