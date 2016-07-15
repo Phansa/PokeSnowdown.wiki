@@ -9,12 +9,17 @@ Quotes -
 + "Man bursts into tears. 'But doctor...' he says 'I am Pagliacci.'"
 + "Good joke. Everybody laugh. Roll on snare drum. Curtains."
 
-![Wobbuffet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wobbuffet.gif)
-![Psyduck](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/psyduck.gif)
 ![Mega Blaziken](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/blaziken-mega.gif)
+![Psyduck](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/psyduck.gif)
+![Wobbuffet](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wobbuffet.gif)
 
 Team(from left to right) - 
 
++ [#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Blaziken](http://www.serebii.net/pokedex-xy/257.shtml#mega) (Fire/Fighting)
+
++ [#054](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Psyduck](http://www.serebii.net/pokedex-xy/054.shtml) (Water)
+
++ [#202](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Wobbuffet](http://www.serebii.net/pokedex-xy/202.shtml) (Psychic)
 
 Defeating Beast Boy allows you to unlock the following Pokemon -
 
