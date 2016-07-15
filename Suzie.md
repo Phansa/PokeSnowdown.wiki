@@ -6,6 +6,21 @@ Quotes -
 + "The most powerful thing in the universe... still just a puppet."
 + "We are all puppets, Laurie. I'm just the puppet who can see the strings."
 
+![Mega Aggron](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/aggron-mega.gif)
+![Dialga](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dialga.gif)
+![Jirachi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/jirachi.gif)
+![Omastar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/omastar.gif)
+![Suicune](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/suicune.gif)
+
+Team(from left to right) - 
+
++ [#306](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mega Aggron](http://www.serebii.net/pokedex-xy/306.shtml#mega) (Steel)
++ [#483](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Dialga](http://www.serebii.net/pokedex-xy/483.shtml) (Steel/Dragon)
++ [#385](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Jirachi](http://www.serebii.net/pokedex-xy/385.shtml) (Steel/Psychic)
++ [#139](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Omastar](http://www.serebii.net/pokedex-xy/139.shtml) (Water)
++ [#245](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Suicune](http://www.serebii.net/pokedex-xy/245.shtml) (Water)
+
+
 Defeating Suzie allows you to unlock the following Pokemon -
 
 #[\#265](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Wurmple](http://www.serebii.net/pokedex-xy/265.shtml) - Bug
