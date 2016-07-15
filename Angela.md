@@ -154,3 +154,5 @@ Defeating Angela allows you to unlock the following Pokemon -
 
 #The next trainer is [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 ![Neji Hyuga](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png)
+
+Created by [Alvin Leung](https://github.com/aleung013)
