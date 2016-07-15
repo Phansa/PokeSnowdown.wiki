@@ -8,6 +8,26 @@ Quotes -
 + "I-its not like I want to battle you or anything."
 + "B-baka."
 
+![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
+![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
+![Mega Mewtwo X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo-megax.gif)
+![Pikachu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pikachu.gif)
+![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
+![Samurott](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/samurott.gif)
+![Vaporeon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/vaporeon.gif)
+![Zebstrika](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zebstrika.gif)
+
+Team(from left to right) - 
+
++ [#006](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Charizard](http://www.serebii.net/pokedex-xy/006.shtml) (Fire/Flying)
++ [#445](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Garchomp](http://www.serebii.net/pokedex-xy/445.shtml) (Dragon/Ground)
++ [#150](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mega Mewtwo X](http://www.serebii.net/pokedex-xy/150.shtml#mega) (Psychic)
++ [#025](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) (Electric)
++ [#384](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Rayquaza](http://www.serebii.net/pokedex-xy/384.shtml) (Dragon/Flying)
++ [#503](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Samurott](http://www.serebii.net/pokedex-xy/503.shtml) (Water)
++ [#134](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Vaporeon](http://www.serebii.net/pokedex-xy/134.shtml) (Water)
++ [#523](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Zebstrika](http://www.serebii.net/pokedex-bw/523.shtml) (Electric)
+
 Defeating Sakura allows you to unlock the following Pokemon -
 
 #[\#337](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Lunatone](http://www.serebii.net/pokedex-xy/337.shtml) - Rock/Psychic
