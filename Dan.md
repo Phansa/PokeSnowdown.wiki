@@ -109,3 +109,5 @@ Defeating Dan allows you to unlock the following Pokemon -
 
 #The next trainer is [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
 ![Reaper](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/reaper.gif)
+
+Created by [Matt Bu](https://github.com/mbu13)
