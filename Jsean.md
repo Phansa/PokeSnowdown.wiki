@@ -12,7 +12,8 @@ Quotes -
 
 Team (from left to right) -
 
-[Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying), [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
++[#123](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying)
++[#141](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
 
 Defeating Jsean allows you to unlock the following Pokemon -
 
@@ -124,3 +125,5 @@ Defeating Jsean allows you to unlock the following Pokemon -
 
 #The next trainer is [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 ![Pope](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/pope.gif)
+
+[Jacob Arriola](https://github.com/Arrioj)
