@@ -118,3 +118,5 @@ Defeating Reaper allows you to unlock the following Pokemon -
 
 #The next trainer is [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
 ![Angela](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/angela.gif)
+
+Created by [Alvin Leung](https://github.com/aleung013)
