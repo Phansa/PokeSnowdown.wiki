@@ -28,7 +28,7 @@ Team(from left to right) -
 + [#311](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Plusle](http://www.serebii.net/pokedex-xy/311.shtml) (Electric)
 + [#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
 
-To defeat Spongebob it would be wise to bring along Pokemon that know Ground or Rock type moves in order to defeat his electric based team. Ground type Pokemon will be immune to all electric moves so you should bring some along
+To defeat Spongebob it would be wise to bring along Pokemon that know Ground or Rock type moves in order to defeat his electric based team. Ground type Pokemon will be immune to all electric moves so you should bring some along.
 
 Defeating Spongebob allows you to unlock the following Pokemon -
 
