@@ -10,7 +10,7 @@ Quotes -
 
 ![Charizard](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/charizard.gif)
 ![Garchomp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/garchomp.gif)
-![Mega Mewtwo X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo-megax.gif)
+![Mega Mewtwo X](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo-mega-x.gif)
 ![Pikachu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pikachu.gif)
 ![Rayquaza](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/rayquaza.gif)
 ![Samurott](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/samurott.gif)
