@@ -115,3 +115,5 @@ Defeating Freddrick allows you to unlock the following Pokemon -
 
 #The next trainer is [Hinata](https://github.com/Phansa/PokeSnowdown/wiki/Hinata-Hyuga)
 ![Hinata](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/hinata.gif)
+
+Created by [Jacob Arriola](https://github.com/Arrioj)
