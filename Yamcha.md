@@ -110,3 +110,5 @@ Defeating Yamcha allows you to unlock the following Pokemon -
 
 #The next trainer is [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 ![Kyle](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/kyle.gif)
+
+Created by [Jacob Arriola](https://github.com/Arrioj)
