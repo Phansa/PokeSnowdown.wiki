@@ -10,6 +10,24 @@ Quotes -
 + "The flash spring, bringing the the crash thinging the..."
 + "The hash-slinging slasher."
 
+![Elekid](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/elekid.gif)
+![Jolteon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/jolteon.gif)
+![Minun](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/minun.gif)
+![Pichu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pichu.gif)
+![Pikachu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pikachu.gif)
+![Plusle](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/plusle.gif)
+![Zapdos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/zapdos.gif)
+
+Team(from left to right) - 
+
++ [#239](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Elekid](http://www.serebii.net/pokedex-xy/239.shtml) (Electric)
++ [#135](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Jolteon](http://www.serebii.net/pokedex-xy/135.shtml) (Electric)
++ [#312](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Minun](http://www.serebii.net/pokedex-xy/312.shtml) (Electric)
++ [#172](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Pichu](http://www.serebii.net/pokedex-xy/172.shtml) (Electric)
++ [#025](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) (Electric)
++ [#311](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Plusle](http://www.serebii.net/pokedex-xy/311.shtml) (Electric)
++ [#145](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Zapdos](http://www.serebii.net/pokedex-xy/145.shtml) (Electric/Flying)
+
 Defeating Spongebob allows you to unlock the following Pokemon -
 
 #[\#385](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Jirachi](http://www.serebii.net/pokedex-xy/385.shtml) - Steel/Psychic
