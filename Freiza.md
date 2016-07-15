@@ -113,3 +113,5 @@ Defeating Freiza allows you to unlock the following Pokemon -
 
 #The next trainer is [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
 ![Yamcha](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/yamcha.gif)
+
+Created by [Jacob Arriola](https://github.com/Arrioj)
