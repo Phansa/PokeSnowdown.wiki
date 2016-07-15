@@ -30,7 +30,16 @@ Team(from left to right) -
 + [#015](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Beedrill](http://www.serebii.net/pokedex-xy/015.shtml) (Bug/Poison)
 + [#609](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Chandelure](http://www.serebii.net/pokedex-xy/609.shtml) (Ghost/Fire)
 + [#652](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Chesnaught](http://www.serebii.net/pokedex-xy/652.shtml) (Grass/Fighting)
-
++ [#638](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Cobalion](http://www.serebii.net/pokedex-bw/638.shtml) (Steel/Fighting)
++ [#488](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Cresselia](http://www.serebii.net/pokedex-xy/488.shtml) (Psychic)
++ [#282](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Gardevoir](http://www.serebii.net/pokedex-xy/282.shtml#mega) (Psychic/Fairy)
++ [#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Mega Gengar](http://www.serebii.net/pokedex-xy/094.shtml#mega) (Ghost/Poison)
++ [#034](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoking](http://www.serebii.net/pokedex-xy/034.shtml) (Poison/Ground)
++ [#031](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Nidoqueen](http://www.serebii.net/pokedex-xy/031.shtml) (Poison/Ground)
++ [#302](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Sableye](http://www.serebii.net/pokedex-xy/302.shtml) (Dark/Ghost)
++ [#248](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Tyranitar](http://www.serebii.net/pokedex-xy/248.shtml) (Rock/Dark)
++ [#003](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Venusaur](http://www.serebii.net/pokedex-xy/003.shtml) (Grass/Poison)
++ [#003](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Weavile](http://www.serebii.net/pokedex-xy/461.shtml) (Dark/Ice)
 
 Defeating Bob allows you to unlock the following Pokemon - 
 
