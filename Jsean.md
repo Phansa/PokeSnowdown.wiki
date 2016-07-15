@@ -15,6 +15,8 @@ Team (from left to right) -
 + [#123](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Scyther](http://www.serebii.net/pokedex-xy/123.shtml) (Bug/Flying)
 + [#141](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Kabutops](http://www.serebii.net/pokedex-xy/141.shtml) (Rock/Water)
 
+The Combusken you start with can single-handedly defeat his team, so it would be wise to bring it to this fight. You will want Pokemon who know fire type moves to defeat scyther and pokemon that know grass/fighting type moves to defeat Kabutops.
+
 Defeating Jsean allows you to unlock the following Pokemon -
 
 #[\#457](https://github.com/Phansa/PokeSnowdown/wiki/%23409-to-%23459) [Lumineon](http://www.serebii.net/pokedex-xy/457.shtml) - Water
