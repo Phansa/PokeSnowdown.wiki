@@ -108,3 +108,5 @@ Defeating Kyle allows you to unlock the following Pokemon -
 
 #The next trainer is [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 ![Dan](https://github.com/Phansa/PokeSnowdown/blob/master/data/backgrounds/player_versus/dan.gif)
+
+Created by [Matt Bu](https://github.com/mbu13)
