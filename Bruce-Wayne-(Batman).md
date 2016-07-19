@@ -16,12 +16,12 @@ Quotes -
 
 Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's of Gotham City as the [Batman](http://batman.wikia.com/wiki/Batman). He makes an appearance in this game mainly using bat related/Dark type Pokemon.
 
-![Crobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crobat.gif)
 ![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
-![Umbreon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/umbreon.gif)
-![Swoobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/swoobat.gif)
-![Noivern](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/noivern.gif)
+![Crobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/crobat.gif)
 ![Gliscor](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gliscor.gif)
+![Noivern](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/noivern.gif)
+![Swoobat](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/swoobat.gif)
+![Umbreon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/umbreon.gif)
 
 Team (from left to right) - 
 
