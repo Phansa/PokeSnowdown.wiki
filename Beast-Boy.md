@@ -16,9 +16,7 @@ Quotes -
 Team(from left to right) - 
 
 + [#257](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Mega Blaziken](http://www.serebii.net/pokedex-xy/257.shtml#mega) (Fire/Fighting)
-
 + [#054](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Psyduck](http://www.serebii.net/pokedex-xy/054.shtml) (Water)
-
 + [#202](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Wobbuffet](http://www.serebii.net/pokedex-xy/202.shtml) (Psychic)
 
 Defeating Beast Boy allows you to unlock the following Pokemon -
