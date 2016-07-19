@@ -2,6 +2,20 @@
 
 ![Freiza Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/freiza.png)
 
+![Gallade](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gallade.gif)
+![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
+![Mewtwo](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mewtwo.gif)
+![Sceptile](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sceptile.gif)
+![Victini](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/victini.gif)
+
+Team (from left to right) -
+
++ [\#475](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gallade](http://www.serebii.net/pokedex-xy/475.shtml) (Psychic/Fighting)
++ [\#151](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mew](http://www.serebii.net/pokedex-xy/151.shtml) (Psychic)
++ [\#150](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Mewtwo](http://www.serebii.net/pokedex-xy/150.shtml) (Psychic)
++ [\#254](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Sceptile](http://www.serebii.net/pokedex-xy/254.shtml) (Grass)
++ [\#494](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Victini](http://www.serebii.net/pokedex-xy/494.shtml) (Psychic/Fire)
+
 Quotes - 
 + "I never imagined that there would be a fool who’d dare to challenge Freezer!"
 + "I applaud your overconfidence, sir!"
