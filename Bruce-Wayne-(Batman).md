@@ -25,12 +25,12 @@ Orphaned at a young age, Bruce Wayne grew up with a desire to right the wrong's 
 
 Team (from left to right) - 
 
-+ [#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) (Poison/Flying)
 + [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
-+ [#197](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark)
-+ [#528](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Swoobat](http://www.serebii.net/pokedex-xy/528.shtml) (Psychic/Flying)
++ [#169](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Crobat](http://www.serebii.net/pokedex-xy/169.shtml) (Poison/Flying)
++ [#472](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) (Ground/Flying)
 + [#715](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) (Flying/Dragon) 
-+ [#472](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Gliscor](http://www.serebii.net/pokedex-xy/472.shtml) (Ground/Flying).
++ [#528](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Swoobat](http://www.serebii.net/pokedex-xy/528.shtml) (Psychic/Flying)
++ [#197](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Umbreon](http://www.serebii.net/pokedex-xy/197.shtml) (Dark)
 
 Thunder Type Pokemon will defeat his flying type Pokemon, however you may want to bring a Pokemon that knows an Ice type move to defeat Gliscor and a Pokemon that knows a Fighting type move to defeat Bisharp.
 
