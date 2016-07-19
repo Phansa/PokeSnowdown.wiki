@@ -21,19 +21,18 @@ Quotes -
 
 A skilled ninja from Konohagakure and a member of Hyuga clan, [Neji](http://naruto.wikia.com/wiki/Neji_Hy%C5%ABga) makes his appearance in this game as martial artist which is reflected in his fierce Fighting type Pokemon. 
 
+![Mega-Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
+![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
 ![Hitmonchan](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hitmonchan.gif)
 ![Machamp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/machamp.gif)
-![Bisharp](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/bisharp.gif)
-![Mega-Ampharos](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/ampharos-mega.gif)
 ![Mega-Medicham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/medicham-mega.gif)
-
 
 Team (from left to right) -
 
++ [#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric/Dragon) 
++ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
 + [#107](https://github.com/Phansa/PokeSnowdown/wiki/%23103-to-%23153) [Hitmonchan](http://www.serebii.net/pokedex-xy/107.shtml) (Fighting)
 + [#068](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Machamp](http://www.serebii.net/pokedex-xy/068.shtml) (Fighting)
-+ [#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) (Dark/Steel)
-+ [#181](https://github.com/Phansa/PokeSnowdown/wiki/%23154-to-%23204) [Mega Ampharos](http://www.serebii.net/pokedex-xy/181.shtml) (Electric/Dragon) 
 + [#308](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Medicham](http://www.serebii.net/pokedex-xy/308.shtml) (Fighting/Psychic).
 
 To defeat Neji it would be wise to bring along Psychic or Flying type Pokemon, but be warned his Ampharos and Bisharp can directly counter these Pokemon! You should bring along a Pokemon that knows Earthquake or even a Fighting type Pokemon of your own to deal with these two threats! Powerful Psychic moves can make quick work of his team and you can always switch out to the counters you have brought along.
