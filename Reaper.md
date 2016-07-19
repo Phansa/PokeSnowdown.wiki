@@ -5,8 +5,6 @@
 Quotes - 
 + "I am the angel of death."
 + "Time to reap."
-+ "Like lambs to the slaughter."
-+ "Die, Die, Die."
 
 Defeating Reaper allows you to unlock the following Pokemon -
 
