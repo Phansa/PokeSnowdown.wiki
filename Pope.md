@@ -2,6 +2,22 @@
 
 ![Pope Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/pope.png)
 
+![Goodra](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/goodra.gif)
+![Greninja](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/greninja.gif)
+![Hawlucha](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hawlucha.gif)
+![Noivern](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/noivern.gif)
+![Pikachu](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pikachu.gif)
+![Talonflame](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/talonflame.gif)
+
+Team(from left to right) -
+
++ [#706](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Goodra](http://www.serebii.net/pokedex-xy/706.shtml) (Dragon)
++ [#658](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Greninja](http://www.serebii.net/pokedex-xy/658.shtml) (Water/Dark)
++ [#701](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Hawlucha](http://www.serebii.net/pokedex-xy/701.shtml) (Fighting/Flying)
++ [#715](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Noivern](http://www.serebii.net/pokedex-xy/715.shtml) (Flying/Dragon)
++ [#025](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Pikachu](http://www.serebii.net/pokedex-xy/025.shtml) (Electric)
++ [#663](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Talonflame](http://www.serebii.net/pokedex-xy/663.shtml) (Fire/Flying)
+
 Quotes - 
 + "Glasses."
 + "Jacket."
