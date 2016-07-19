@@ -8,6 +8,22 @@ Quotes -
 + "I am the light in the darkness"
 + "I am truth. Ally to good! Nightmare to you!"
 
+![Braixen](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/braixen.gif)
+![Inkay](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/inkay.gif)
+![Jirachi](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/jirachi.gif)
+![Klefki](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/klefki.gif)
+![Pancham](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/pancham.gif)
+![Sylveon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/sylveon.gif)
+
+Team (from left to right) -
+
++ [\#654](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Braixen](http://www.serebii.net/pokedex-xy/654.shtml) (Fire)
++ [\#686](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Inkay](http://www.serebii.net/pokedex-xy/686.shtml) (Dark/Psychic)
++ [\#385](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Jirachi](http://www.serebii.net/pokedex-xy/385.shtml) (Steel/Psychic)
++ [\#707](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Klefki](http://www.serebii.net/pokedex-xy/707.shtml) (Steel/Fairy)
++ [\#674](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Pancham](http://www.serebii.net/pokedex-xy/674.shtml) (Fighting)
++ [\#700](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Sylveon](http://www.serebii.net/pokedex-xy/700.shtml) (Fairy)
+
 Defeating Goku allows you to unlock the following Pokemon -
 
 #[\#505](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Watchog](http://www.serebii.net/pokedex-xy/505.shtml) - Normal
