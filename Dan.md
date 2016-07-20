@@ -6,6 +6,16 @@ Quotes -
 + "Dr. Dan here."
 + "Prepare to be electrocuted!"
 
+![Electivire](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/electivire.gif)
+![Galvantula](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/galvantula.gif)
+![Mega Manectric](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/manectric-mega.gif)
+
+Team(from left to right) - 
+
++ [#446](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Electivire](http://www.serebii.net/pokedex-xy/466.shtml) (Electric)
++ [#596](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Galvantula](http://www.serebii.net/pokedex-xy/596.shtml) (Bug/Electric)
++ [#310](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Mega Manectric](http://www.serebii.net/pokedex-xy/310.shtml#mega) (Electric)
+
 Defeating Dan allows you to unlock the following Pokemon -
 
 #[\#601](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Klinklang](http://www.serebii.net/pokedex-xy/601.shtml) - Steel
