@@ -1,12 +1,14 @@
 The NPC's in the Tournament mode of this game are very challenging to beat. You must defeat all of them in order to battle Professor Oak (the final boss) and this will be a very difficult journey that only the most experience Pokemon masters can undertake. Luckily, this guide will profile each NPC and the type of Pokemon they use.
 
 List of NPCs in alphabetical order -
-+ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) ![AngelaSprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
++ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
 
 + [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
 
-+ [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
-+ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
++ [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy) ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png)
+
++ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)
+
 + [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
