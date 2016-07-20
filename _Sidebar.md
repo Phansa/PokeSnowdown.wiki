@@ -43,7 +43,7 @@
 + [How to Add an NPC](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-NPC)
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
 
-6. ![Pokdex Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/pokedex_sprite.png)[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+6. [Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)![Pokedex Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/pokedex_sprite.png) 
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 + [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
