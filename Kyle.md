@@ -6,6 +6,23 @@ Quotes -
 + "Let the music flow through you..."
 + "To play music is my real quest, to master it is my cause!"
 
+![Chimecho](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/chimecho.gif)
+![Cinccino](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cinccino.gif)
+![Clefable](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/clefable.gif)
+![Exploud](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/exploud.gif)
+![Kricketune](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kricketune.gif)
+![Wigglytuff](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/wigglytuff.gif)
+
+Team(from left to right) -
+
++ [#358](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Chimecho](http://www.serebii.net/pokedex-xy/358.shtml) (Psychic)
++ [#573](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cinccino](http://www.serebii.net/pokedex-xy/573.shtml) (Normal)
++ [#036](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Clefable](http://www.serebii.net/pokedex-xy/036.shtml) (Fairy)
++ [#295](https://github.com/Phansa/PokeSnowdown/wiki/%23256-to-%23306) [Exploud](http://www.serebii.net/pokedex-xy/295.shtml) (Normal)
++ [#402](https://github.com/Phansa/PokeSnowdown/wiki/%23358-to-%23408) [Kricketune](http://www.serebii.net/pokedex-xy/402.shtml) (Bug)
++ [#040](https://github.com/Phansa/PokeSnowdown/wiki/%23001-to-%23051) [Wigglytuff](http://www.serebii.net/pokedex-xy/040.shtml) (Normal/Fairy)
+
+
 Defeating Kyle allows you to unlock the following Pokemon -
 
 #[\#577](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Solosis](http://www.serebii.net/pokedex-xy/577.shtml) - Psychic
