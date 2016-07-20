@@ -20,7 +20,7 @@
 + [The Honorable](https://github.com/Phansa/PokeSnowdown/wiki/The-Honorable)
 + [Jsean](https://github.com/Phansa/PokeSnowdown/wiki/Jsean)
 + [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
-+ [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
++ ![Neji Hyuga Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png) [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
 + [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
