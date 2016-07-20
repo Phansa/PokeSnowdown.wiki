@@ -4,7 +4,7 @@ List of NPCs in alphabetical order -
 + ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
 + ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png) [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) 
 + ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png) [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
-+ ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)[Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  
++ ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png) [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  
 + [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
