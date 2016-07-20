@@ -6,7 +6,23 @@ Quotes -
 + "Let me have a crack at 'em!"
 + "I've really gotten stronger, I swear!"
 
+![Cofagrigus](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/cofagrigus.gif)
+![Eelektross](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/eelektross.gif)
+![Mega Houndoom](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/houndoom-mega.gif)
+![Hydreigon](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/hydreigon.gif)
+![Samurott](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/samurott.gif)
+![Seismitoad](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/seismitoad.gif)
+![Volcarona](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/volcarona.gif)
+
 Team(from left to right) -
+
++ [#563](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Cofagrigus](http://www.serebii.net/pokedex-xy/563.shtml) (Ghost)
++ [#604](https://github.com/Phansa/PokeSnowdown/wiki/%23562-to-%23612) [Eelektross](http://www.serebii.net/pokedex-xy/604.shtml) (Electric)
++ [#229](https://github.com/Phansa/PokeSnowdown/wiki/%23205-to-%23255) [Mega Houndoom](http://www.serebii.net/pokedex-xy/229.shtml#mega) (Dark/Fire)
++ [#635](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Hydreigon](http://www.serebii.net/pokedex-xy/635.shtml) (Dark/Dragon)
++ [#503](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Samurott](http://www.serebii.net/pokedex-xy/503.shtml) (Water)
++ [#537](https://github.com/Phansa/PokeSnowdown/wiki/%23511-to-%23561) [Seismitoad](http://www.serebii.net/pokedex-xy/537.shtml) (Water/Ground)
++ [#637](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Volcarona](http://www.serebii.net/pokedex-xy/637.shtml) (Bug/Fire)
 
 Defeating Yamcha allows you to unlock the following Pokemon -
 
