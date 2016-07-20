@@ -1,7 +1,7 @@
 The NPC's in the Tournament mode of this game are very challenging to beat. You must defeat all of them in order to battle Professor Oak (the final boss) and this will be a very difficult journey that only the most experience Pokemon masters can undertake. Luckily, this guide will profile each NPC and the type of Pokemon they use.
 
 List of NPCs in alphabetical order -
-+ ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
++ ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)[Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
 + ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png) [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) 
 + ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png) [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
 + ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png) [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  
