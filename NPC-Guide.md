@@ -22,7 +22,7 @@ List of NPCs in alphabetical order -
 + ![Kyle Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/kyle.png) [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 + ![Neji Hyuga Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/neji_hyuga.png) [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
 + ![Pope Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/pope.png) [Pope](https://github.com/Phansa/PokeSnowdown/wiki/Pope)
-+ ![Professor Oak Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/professoroak.png) [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
++ ![Professor Oak Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/ProfOak.png) [Professor Oak](https://github.com/Phansa/PokeSnowdown/wiki/Professor-Oak)
 + ![Psychic Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/psychic.png)  [Psychic](https://github.com/Phansa/PokeSnowdown/wiki/Psychic)
 + [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
 + [Sakura](https://github.com/Phansa/PokeSnowdown/wiki/Sakura)
