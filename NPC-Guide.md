@@ -2,9 +2,9 @@ The NPC's in the Tournament mode of this game are very challenging to beat. You 
 
 List of NPCs in alphabetical order -
 + ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
-+ [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png)
-+ [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy) ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png)
-+ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)
++ ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png) [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) 
++ ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png) [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
++ ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png)[Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)  
 + [Bob](https://github.com/Phansa/PokeSnowdown/wiki/Bob)
 + [Bruce Wayne (Batman)](https://github.com/Phansa/PokeSnowdown/wiki/Bruce-Wayne-(Batman))
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
@@ -61,5 +61,5 @@ List of NPCs in Numerical Order -
 + [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 + [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 + [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
-+ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
++ ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
