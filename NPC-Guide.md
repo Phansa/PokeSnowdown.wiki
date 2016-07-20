@@ -33,8 +33,8 @@ List of NPCs in alphabetical order -
 + [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 
 List of NPCs in Numerical Order -
-+ [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
-+ [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
++ ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png) [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman)
++ ![Beauty Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beauty.png) [Beauty](https://github.com/Phansa/PokeSnowdown/wiki/Beauty)
 + [Bug Catcher](https://github.com/Phansa/PokeSnowdown/wiki/Bug-Catcher)
 + [Camper Nerd](https://github.com/Phansa/PokeSnowdown/wiki/Camper-Nerd)
 + [Dragon Tamer](https://github.com/Phansa/PokeSnowdown/wiki/Dragon-Tamer)
