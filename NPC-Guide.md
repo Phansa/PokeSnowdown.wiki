@@ -65,5 +65,5 @@ List of NPCs in Numerical Order -
 + [Kyle](https://github.com/Phansa/PokeSnowdown/wiki/Kyle)
 + [Dan](https://github.com/Phansa/PokeSnowdown/wiki/Dan)
 + [Reaper](https://github.com/Phansa/PokeSnowdown/wiki/Reaper)
-+ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela)
++ [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png)
 + [Neji Hyuga](https://github.com/Phansa/PokeSnowdown/wiki/Neji-Hyuga)
