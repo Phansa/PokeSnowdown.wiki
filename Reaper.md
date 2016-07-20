@@ -6,6 +6,20 @@ Quotes -
 + "I am the angel of death."
 + "Time to reap."
 
+![Banette](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/banette.gif)
+![Darkrai](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/darkrai.gif)
+![Dusclops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/dusclops.gif)
+![Gengar](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/gengar.gif)
+![Trevenant](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/trevenant.gif)
+
+Team(from left to right) -
+
++ [#354](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Banette](http://www.serebii.net/pokedex-xy/354.shtml) (Ghost)
++ [#491](https://github.com/Phansa/PokeSnowdown/wiki/%23460-to-%23510) [Darkrai](http://www.serebii.net/pokedex-xy/491.shtml) (Dark)
++ [#356](https://github.com/Phansa/PokeSnowdown/wiki/%23307-to-%23357) [Dusclops](http://www.serebii.net/pokedex-xy/356.shtml) (Ghost)
++ [#094](https://github.com/Phansa/PokeSnowdown/wiki/%23052-to-%23102) [Gengar](http://www.serebii.net/pokedex-xy/094.shtml) (Ghost/Poison)
++ [#709](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721) [Trevenant](http://www.serebii.net/pokedex-xy/709.shtml) (Ghost/Grass)
+
 Defeating Reaper allows you to unlock the following Pokemon -
 
 #[\#625](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663) [Bisharp](http://www.serebii.net/pokedex-xy/625.shtml) - Dark/Steel
