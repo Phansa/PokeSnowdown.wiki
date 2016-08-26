@@ -37,4 +37,4 @@ In this game mode you will have the option to battle one of two NPCs. Use the W,
 
 ![Poke Editor 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Poke%20Editor%202.png)
 
-In the Poke Editor mode you can edit the Pokemon you have unlocked through tournament mode. You can edit their moves/abilities/EV's/Nature. When you go into Tournament mode or Preset battle you will use the custom Pokemon you have created in this mode.
+In the Poke Editor mode you can edit the Pokemon you have unlocked through tournament mode. You can edit their moves/abilities/EV's/Nature. When you go into Tournament mode or Preset battle you will use the custom Pokemon you have created in this mode. Press the save button once you are done editing your Pokemon.
