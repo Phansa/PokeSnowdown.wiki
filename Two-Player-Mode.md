@@ -10,4 +10,4 @@ In this mode you or a friend can battle it out locally and take turns inputting 
 
 ![Random Battle 3](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/Two-Player-Mode/Random%20Battle%203.png)
 
-In this mode both teams are randomly selected. Player 1 will given the option to make a move first, then Player 2 will be given an option to select a move. Afterwards both moves will go through processing.
+In this mode both teams are randomly selected. Player 1 will given the option to make a move first, then Player 2 will be given an option to select a move. Afterwards both moves will go through processing and execute.
