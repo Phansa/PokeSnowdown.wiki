@@ -14,3 +14,7 @@ Perhaps the most exciting of all game modes, in this game mode you play against 
 ![Preset Battle 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Preset%20Battle%202.png)
 
 In this game mode you are given the option to construct a team based on the Pokemon you have unlocked throughout the game and battle against a CPU containing a random team. This mode is similar to battling an NPC in tournament mode, except you will not unlock anything for defeating the opposing trainer.
+
+##Tournament 
+
+In this game mode you will have the option to battle one of two NPCs. Use the W,A,S,D keys to move around and press H to talk to any NPC, then press the space bar to move the dialogue along. After the NPC has said their lines, you will be taken to screen where you must construct a team out of the Pokemon you currently have unlocked. If you defeat the NPC, you will unlock a new Pokemon that you can use in preset battles/further tournament mode battles. Once you have defeat every NPC once, you will be able to battle Professor Oak. Be prepared for this, as it will be a tough fight! You can find information about all the NPC's/what Pokemon they have on their teams [here](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
