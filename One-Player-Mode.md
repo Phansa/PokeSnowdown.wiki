@@ -33,8 +33,8 @@ In this game mode you are given the option to construct a team based on the Poke
 In this game mode you will have the option to battle one of two NPCs. Use the W,A,S,D keys to move around and press H to talk to any NPC, then press the space bar to move the dialogue along. After the NPC has said their lines, you will be taken to screen where you must construct a team out of the Pokemon you currently have unlocked. If you defeat the NPC, you will unlock a new Pokemon that you can use in preset battles/further tournament mode battles. Once you have defeat every NPC once, you will be able to battle Professor Oak. Be prepared for this, as it will be a tough fight! You can find information about all the NPC's/what Pokemon they have on their teams [here](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 
 ##Poke Editor - 
-![Poke Editor 1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Preset%20Battle%201.png)
+![Poke Editor 1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Poke%20Editor%201.png)
 
-![Poke Editor 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Preset%20Battle%202.png)
+![Poke Editor 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Game-Guide/One-Player-Mode/Poke%20Editor%202.png)
 
 In the Poke Editor mode you can edit the Pokemon you have unlocked through tournament mode. You can edit their moves/abilities/EV's/Nature. When you go into Tournament mode or Preset battle you will use the custom Pokemon you have created in this mode.
