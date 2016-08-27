@@ -1,4 +1,4 @@
-Here is a list of all the items/abilities currently implemented in the game.
+Here is a list of all the items/abilities currently implemented in the game. Images are taken from the Bulbagarden.net.
 
 ##Items
 
