@@ -1,5 +1,5 @@
 Here is a list of all the items/abilities currently implemented in the game. Images are taken from the Bulbagarden.net.
-
+Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554
 ##Items
 
 ![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png)
