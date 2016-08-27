@@ -19,7 +19,7 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Light Ball](http://cdn.bulbagarden.net/upload/9/9b/Dream_Light_Ball_Sprite.png)
 
-![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png)
+![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png) MegaStone/MegaStoneX/MegaStoneY - Allows the holder to Mega Evolve if it has a Mega Evolution. Only one Pokemon may mega evolve per battle.
 
 ![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png)
 
