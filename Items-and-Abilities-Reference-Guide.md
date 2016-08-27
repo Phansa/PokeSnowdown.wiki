@@ -9,11 +9,11 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Choice Specs](http://cdn.bulbagarden.net/upload/e/e6/Dream_Choice_Specs_Sprite.png) Choice Specs - Increases the holder's Special Attack by 50% but only allows the use of one move.
 
-![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) Dread Plate - Increases the attack of a Dark-type move by 20%.
+![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) Dread Plate - Increases the attack of Dark-type moves by 20%.
 
-![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) 
+![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) Draco Plate - Increases the attack of Dragon-type moves by 20%.
 
-![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png)
+![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png) Leftovers - At the end of every turn, the holder will heal 1/16 of their maximum hp.
 
 ![Life Orb](http://cdn.bulbagarden.net/upload/a/a8/Dream_Life_Orb_Sprite.png)
 
