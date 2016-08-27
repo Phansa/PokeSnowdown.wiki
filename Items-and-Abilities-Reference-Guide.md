@@ -10,7 +10,16 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 ![Choice Specs](http://cdn.bulbagarden.net/upload/e/e6/Dream_Choice_Specs_Sprite.png) 
 
 ![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) 
- 
+
+![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) 
+
 ![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png)
 
 ![Life Orb](http://cdn.bulbagarden.net/upload/a/a8/Dream_Life_Orb_Sprite.png)
+
+![Light Ball](http://cdn.bulbagarden.net/upload/9/9b/Dream_Light_Ball_Sprite.png)
+
+![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png)
+
+![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png)
+
