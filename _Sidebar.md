@@ -36,6 +36,7 @@
 + [One Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/One-Player-Mode)
 + [Two Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/Two-Player-Mode)
 + [No Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/No-Player-Mode)
++ [Items and Abilities Reference Guide](https://github.com/Phansa/PokeSnowdown/wiki/Items-and-Abilities-Reference-Guide)
 
 4.[What Even Is Pokemon?](https://github.com/Phansa/PokeSnowdown/wiki/What-Even-Is-Pokemon%3F)
 
