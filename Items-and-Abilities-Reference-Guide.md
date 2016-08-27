@@ -9,7 +9,7 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Choice Specs](http://cdn.bulbagarden.net/upload/e/e6/Dream_Choice_Specs_Sprite.png) Choice Specs - Increases the holder's Special Attack by 50% but only allows the use of one move.
 
-![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) 
+![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) Dread Plate - Increases the attack of a Dark-type move by 20%.
 
 ![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) 
 
