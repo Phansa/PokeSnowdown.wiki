@@ -612,6 +612,13 @@ tournament.ml  located at PokeSnowdown -> game
 
 ![gitaddtournamentml](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/gitaddtournamnetml.png)
 
+You will also need to edit the Save.ml file with the following lines.
+
+![Save ML 1](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/saveml1.png)
+
+![Save ML 2](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/How-To-Add-NPC-Images/saveml2.png)
+
+You will need to add the Save.ml file located at PokeSnowdown -> game as well. 
 Now you can git commit -m "Type your message here".
 
 For this example I will just make the message "Adding bob npc to the game".
