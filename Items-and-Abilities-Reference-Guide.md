@@ -5,9 +5,9 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png) Choice Band - Increases the holder's attack by 50% but only allows the use of one move.
 
-![Choice Scarf](http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554)
+![Choice Scarf](http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554) Choice Scarf - Increases the holder's speed by 50% but only allows the use of one move.
 
-![Choice Specs](http://cdn.bulbagarden.net/upload/e/e6/Dream_Choice_Specs_Sprite.png) 
+![Choice Specs](http://cdn.bulbagarden.net/upload/e/e6/Dream_Choice_Specs_Sprite.png) Choice Specs - Increases the holder's Special Attack by 50% but only allows the use of one move.
 
 ![Dread Plate](http://cdn.bulbagarden.net/upload/2/2f/Dream_Dread_Plate_Sprite.png) 
 
