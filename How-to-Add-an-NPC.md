@@ -398,7 +398,7 @@ As of writing this guide (4/18/16), the current items are
 You cannot directly put these items as strings into the game, you must refer for the strings below for what to set the "item": field to
 
   
-Item Reference Guide (Please refer here https://github.com/Phansa/PokeSnowdown/wiki/Items-and-Abilities-Reference-Guide):
+Item Reference Guide (Please refer [here](https://github.com/Phansa/PokeSnowdown/wiki/Items-and-Abilities-Reference-Guide)):
 
 
 Nothing - "nothing"
