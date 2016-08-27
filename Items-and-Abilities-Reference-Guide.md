@@ -13,13 +13,13 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) Draco Plate - Increases the attack of Dragon-type moves by 20%.
 
-![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png) Leftovers - At the end of every turn, the holder will heal 1/16 of their maximum hp.
+![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png) Leftovers - At the end of every turn, the holder will heal 1/16 of their maximum HP.
 
-![Life Orb](http://cdn.bulbagarden.net/upload/a/a8/Dream_Life_Orb_Sprite.png)
+![Life Orb](http://cdn.bulbagarden.net/upload/a/a8/Dream_Life_Orb_Sprite.png) Life Orb - Increases the user's moves power by 30% at the cost of 10% maxiumum HP per move.
 
 ![Light Ball](http://cdn.bulbagarden.net/upload/9/9b/Dream_Light_Ball_Sprite.png)
 
 ![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png) MegaStone/MegaStoneX/MegaStoneY - Allows the holder to Mega Evolve if it has a Mega Evolution. Only one Pokemon may mega evolve per battle.
 
-![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png)
+![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png) - Increases the power of Water-type moves by 20%.
 
