@@ -3,7 +3,7 @@ Here is a list of all the items/abilities currently implemented in the game. Ima
 Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554
 ##Items
 
-![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png)
+![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png) Choice Band - Increases the holder's attack by 50% but only allows the use of one move.
 
 ![Choice Scarf](http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554)
 
