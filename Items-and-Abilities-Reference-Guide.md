@@ -2,7 +2,7 @@ Here is a list of all the items/abilities currently implemented in the game. Ima
 
 Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554
 
-Insect Plate Source - http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/images/thumb/f/f4/Insect_Plate_Sprite.png/130px-0,25,0,24-Insect_Plate_Sprite.png
+Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 
 ##Items
 
@@ -24,7 +24,7 @@ Insect Plate Source - http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/
 
 ![Icicle Plate](http://cdn.bulbagarden.net/upload/8/80/Dream_Icicle_Plate_Sprite.png) Icicle Plate - Increases the attack of Ice-type moves by 20%.
 
-![Insect Plate](http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/images/thumb/f/f4/Insect_Plate_Sprite.png/130px-0,25,0,24-Insect_Plate_Sprite.png) Insect Plate - Increases the attack of Insect-type moves by 20%.
+![Insect Plate](http://www.serebii.net/itemdex/underground/insectplate.png) Insect Plate - Increases the attack of Insect-type moves by 20%.
 
 ![Iron Plate](http://cdn.bulbagarden.net/upload/4/45/Dream_Iron_Plate_Sprite.png) Iron Plate - Increases the attack of Steel-type moves by 20%.
 
@@ -38,9 +38,18 @@ Insect Plate Source - http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/
 
 ![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png) MegaStone/MegaStoneX/MegaStoneY - Allows the holder to Mega Evolve if it has a Mega Evolution. Only one Pokemon may mega evolve per battle.
 
-![Mind Plate](
+![Mind Plate](http://cdn.bulbagarden.net/upload/3/35/Mine_Mind_Plate.png) Mind Plate - Increases the power of Psychic-type moves by 20%.
+
+![Pixie Plate](http://cdn.bulbagarden.net/upload/e/e3/Dream_Pixie_Plate_Sprite.png) Pixie Plate - Increases the power of Fairy-type moves by 20%.
+
+![Sky Plate](http://cdn.bulbagarden.net/upload/a/ac/Mine_Sky_Plate.png) Sky Plate - Increases the power of Flying-type moves by 20%.
 
 ![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png) Splash Plate - Increases the power of Water-type moves by 20%.
 
+![Spooky Plate](http://cdn.bulbagarden.net/upload/d/d1/Dream_Spooky_Plate_Sprite.png) Spooky Plate - Increases the power of Ghost-type moves by 20%.
+
+![Stone Plate](http://cdn.bulbagarden.net/upload/5/5a/Mine_Stone_Plate.png) Stone Plate - Increases the power of Rock-type moves by 20%.
+
 ![Toxic Plate](http://cdn.bulbagarden.net/upload/1/14/Dream_Toxic_Plate_Sprite.png) Toxic Plate - Increases the power of Poison-type moves by 20%.
 
+![Zap Plate](http://cdn.bulbagarden.net/upload/6/61/Dream_Zap_Plate_Sprite.png) Zap Plate - Increases the power of Electric-type moves by 20%.
