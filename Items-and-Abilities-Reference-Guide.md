@@ -1,6 +1,9 @@
 Here is a list of all the items/abilities currently implemented in the game. Images are taken from the Bulbagarden.net.
 
 Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554
+
+Insect Plate Source - http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/images/thumb/f/f4/Insect_Plate_Sprite.png/130px-0,25,0,24-Insect_Plate_Sprite.png
+
 ##Items
 
 ![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png) Choice Band - Increases the holder's attack by 50% but only allows the use of one move.
@@ -13,13 +16,29 @@ Choice Scarf Source - http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Ch
 
 ![Draco Plate](http://cdn.bulbagarden.net/upload/a/a3/Dream_Draco_Plate_Sprite.png) Draco Plate - Increases the attack of Dragon-type moves by 20%.
 
+![Earth Plate](http://cdn.bulbagarden.net/upload/7/77/Dream_Earth_Plate_Sprite.png) Earth Plate - Increases the attack of Earth-type moves by 20%.
+
+![Fist Plate](http://cdn.bulbagarden.net/upload/4/44/Dream_Fist_Plate_Sprite.png) Fist Plate - Increases the attack of Fighting-type moves by 20%.
+
+![Flame Plate](http://cdn.bulbagarden.net/upload/a/a1/Dream_Flame_Plate_Sprite.png) Flame Plate - Increases the attack of Fire-type moves by 20%.
+
+![Icicle Plate](http://cdn.bulbagarden.net/upload/8/80/Dream_Icicle_Plate_Sprite.png) Icicle Plate - Increases the attack of Ice-type moves by 20%.
+
+![Insect Plate](http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/images/thumb/f/f4/Insect_Plate_Sprite.png/130px-0,25,0,24-Insect_Plate_Sprite.png) Insect Plate - Increases the attack of Insect-type moves by 20%.
+
+![Iron Plate](http://cdn.bulbagarden.net/upload/4/45/Dream_Iron_Plate_Sprite.png) Iron Plate - Increases the attack of Steel-type moves by 20%.
+
 ![Leftovers](http://cdn.bulbagarden.net/upload/8/88/Dream_Leftovers_Sprite.png) Leftovers - At the end of every turn, the holder will heal 1/16 of their maximum HP.
 
 ![Life Orb](http://cdn.bulbagarden.net/upload/a/a8/Dream_Life_Orb_Sprite.png) Life Orb - Increases the user's moves power by 30% at the cost of 10% maxiumum HP per move.
 
-![Light Ball](http://cdn.bulbagarden.net/upload/9/9b/Dream_Light_Ball_Sprite.png)
+![Light Ball](http://cdn.bulbagarden.net/upload/9/9b/Dream_Light_Ball_Sprite.png) Light Ball - When held by a Pikachu, it's Attack and Special Attack is doubled.
+
+![Meadow Plate](http://cdn.bulbagarden.net/upload/5/5e/Dream_Meadow_Plate_Sprite.png) Meadow Plate - Increases the attack of Grass-type moves by 20%.
 
 ![MegaStone/MegaStoneX/MegaStoneY](http://cdn.bulbagarden.net/upload/thumb/b/bb/Tretta_Mega_Evolution_icon.png/150px-Tretta_Mega_Evolution_icon.png) MegaStone/MegaStoneX/MegaStoneY - Allows the holder to Mega Evolve if it has a Mega Evolution. Only one Pokemon may mega evolve per battle.
 
-![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png) - Increases the power of Water-type moves by 20%.
+![Mind Plate](
+
+![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png) Splash Plate - Increases the power of Water-type moves by 20%.
 
