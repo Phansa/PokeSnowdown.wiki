@@ -42,3 +42,5 @@ Insect Plate Source - http://img1.wikia.nocookie.net/__cb20110927030156/pokemon/
 
 ![Splash Plate](http://cdn.bulbagarden.net/upload/c/c7/Dream_Splash_Plate_Sprite.png) Splash Plate - Increases the power of Water-type moves by 20%.
 
+![Toxic Plate](http://cdn.bulbagarden.net/upload/1/14/Dream_Toxic_Plate_Sprite.png) Toxic Plate - Increases the power of Poison-type moves by 20%.
+
