@@ -56,6 +56,12 @@ Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 
 ##Abilities
 
-Blaze - 
+Blaze - Raises the power of a Fire-type move by 50% when the user has less than or equal to 1/3 of its maximum health remaining.
 
-Torrent -
+Overgrow - Raises the power of a Grass-type move by 50% when the user has less than or equal to 1/3 of its maximum health remaining.
+
+Sand-Force - Raises the power of Ground-type, Rock-type or Steel-type moves by 30%.
+
+Swarm - Raises the power of a Bug-type move by 50% when the user has less than or equal to 1/3 of its maximum health remaining.
+
+Torrent - Raises the power of a Water-type move by 50% when the user has less than or equal to 1/3 of its maximum health remaining.
