@@ -53,3 +53,5 @@ Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 ![Toxic Plate](http://cdn.bulbagarden.net/upload/1/14/Dream_Toxic_Plate_Sprite.png) Toxic Plate - Increases the power of Poison-type moves by 20%.
 
 ![Zap Plate](http://cdn.bulbagarden.net/upload/6/61/Dream_Zap_Plate_Sprite.png) Zap Plate - Increases the power of Electric-type moves by 20%.
+
+##Abilities
