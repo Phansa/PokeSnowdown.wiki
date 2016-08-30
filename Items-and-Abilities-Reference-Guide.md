@@ -55,3 +55,7 @@ Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 ![Zap Plate](http://cdn.bulbagarden.net/upload/6/61/Dream_Zap_Plate_Sprite.png) Zap Plate - Increases the power of Electric-type moves by 20%.
 
 ##Abilities
+
+Blaze - 
+
+Torrent -
