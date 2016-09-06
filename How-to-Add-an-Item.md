@@ -31,3 +31,5 @@ let string_of_item item =
 Implement the correct logic in the battle_controller.ml. This process could be trial and error for most items, so please test your item extensively before trying to add it into the game by giving it to a Pokemon in the Poke Editor and observing its effects.
 
 ![Battle Controller](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/How-To-Add-Items/battle_controller.png)
+
+This item was extremely simple to implement, however for more complicated effects you will have to edit more files potentially. However, the general process I have outlined here would stay the same. For the game to recognize your item you will need to edit all these files.
