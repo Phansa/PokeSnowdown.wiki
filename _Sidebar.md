@@ -41,6 +41,7 @@
 4.[What Even Is Pokemon?](https://github.com/Phansa/PokeSnowdown/wiki/What-Even-Is-Pokemon%3F)
 
 5.[Instructional Guides](https://github.com/Phansa/PokeSnowdown/wiki/Instructional-Guides)
++ [How to Add an Item](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-Item)
 + [How to Add an NPC](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-NPC)
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
 
