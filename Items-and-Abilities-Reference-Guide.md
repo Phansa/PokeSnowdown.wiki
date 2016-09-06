@@ -6,6 +6,14 @@ Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 
 ##Items
 
+This table shows each item and the name you will have to give it to any Pokemon in the trainer JSON files.
+
+| Item          | JSON file name| 
+| ------------- |:-------------:| 
+| Nothing       | Nothing       |
+| Choice Band   | ChoiceBand    |
+| Life Orb      | LifeOrb       |  
+
 ![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png) Choice Band - Increases the holder's attack by 50% but only allows the use of one move.
 
 ![Choice Scarf](http://vignette3.wikia.nocookie.net/pokemon/images/3/37/Choice_Scarf.jpeg/revision/latest?cb=20120210155554) Choice Scarf - Increases the holder's speed by 50% but only allows the use of one move.
