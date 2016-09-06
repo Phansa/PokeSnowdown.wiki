@@ -9,10 +9,33 @@ Insect Plate Source - http://www.serebii.net/itemdex/underground/insectplate.png
 This table shows each item and the name you will have to give it to any Pokemon in the trainer JSON files.
 
 | Item          | JSON file name| 
-| ------------- |:-------------:| 
+|:-------------:|:-------------:| 
 | Nothing       | Nothing       |
 | Choice Band   | ChoiceBand    |
 | Life Orb      | LifeOrb       |  
+| Choice Specs  | ChoiceSpecs   |
+| Choice Scarf  | ChoiceScarf   |
+| Mega Stone    | MegaStone     |
+| Mega Stone X  | MegaStoneX    |
+| Mega Stone Y  | MegaStoneY    |
+| Light Ball    | LightBall     |
+| Draco Plate   | DracoPlate    |
+| Dread Plate   | DreadPlate    |
+| Earth Plate   | EarthPlate    |
+| Fist Plate    | FistPlate     |
+| Flame Plate   | FlamePlate    |
+| Icicle Plate  | IciclePlate   |
+| Insect Plate  | InsectPlate   |
+| Iron Plate    | IronPlate     |
+| Meadow Plate  | MeadowPlate   |
+| Mind Plate    | MindPlate     |
+| Pixie Plate   | PixiePlate    |
+| Sky Plate     | SkyPlate      |
+| Splash Plate  | SplashPlate   |
+| Spooky Plate  | SplashPlate   |
+| Stone Plate   | StonePlate    |
+| Toxic Plate   | ToxicPlate    |
+| Zap Plate     | ZapPlate      |
 
 ![Choice Band](http://cdn.bulbagarden.net/upload/0/09/Dream_Choice_Band_Sprite.png) Choice Band - Increases the holder's attack by 50% but only allows the use of one move.
 
