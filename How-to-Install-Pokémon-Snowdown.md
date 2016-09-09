@@ -3,8 +3,9 @@ This will become the new most update to version of this guide.
 <center> <h1>How to Install Pokémon Snowdown </h1> </center>
 <center> <h1>By Adeet Phanse</h1> </center>
 So you have stumbled upon this game and are probably wondering, how can I Install it on my computer and play? The answer is it's not that simple. You will need to download and install the Cornell Virtual machine. I will walk through these steps with you.
+This guide was written using this virtual machine - -http://www.cs.cornell.edu/courses/cs3110/2015fa/vm.html
 
-https://cornell.app.box.com/v/cs3110vm-2016fa-32
+However a newer version is available here -https://cornell.app.box.com/v/cs3110vm-2016fa-32. The new installation guide is available here - http://www.cs.cornell.edu/courses/cs3110/2016fa/install.html.
 
 For this tutorial I have created a new user account on my computer. The first step will be to download and install virtual box onto your computer. I am installing virtual box on windows in this example.
 
