@@ -69,3 +69,5 @@
 + [#664 to #721](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721)
 
 7.[Artist Sources](https://github.com/Phansa/PokeSnowdown/wiki/Artist-Sources)
+
+8.[CSCI 2963 01](https://github.com/Phansa/PokeSnowdown/wiki/CSCI-2963-01)
