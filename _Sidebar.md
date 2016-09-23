@@ -1,6 +1,6 @@
 1.[ Home](https://github.com/Phansa/PokeSnowdown/wiki)
 
-2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
+2.[ NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 + ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
 + ![Baldman Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/baldman.png) [Baldman](https://github.com/Phansa/PokeSnowdown/wiki/Baldman) 
 + ![Beast Boy Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/beastboy.png) [Beast Boy](https://github.com/Phansa/PokeSnowdown/wiki/Beast-Boy)
@@ -32,20 +32,20 @@
 + ![Yamcha Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/yamcha.png) [Yamcha](https://github.com/Phansa/PokeSnowdown/wiki/Yamcha)
 + ![Youngster Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/youngster.png) [Youngster](https://github.com/Phansa/PokeSnowdown/wiki/Youngster)
 
-3.[Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
+3.[ Game Guide](https://github.com/Phansa/PokeSnowdown/wiki/Game-Guide)
 + [One Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/One-Player-Mode)
 + [Two Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/Two-Player-Mode)
 + [No Player Mode](https://github.com/Phansa/PokeSnowdown/wiki/No-Player-Mode)
 + [Items and Abilities Reference Guide](https://github.com/Phansa/PokeSnowdown/wiki/Items-and-Abilities-Reference-Guide)
 
-4.[What Even Is Pokemon?](https://github.com/Phansa/PokeSnowdown/wiki/What-Even-Is-Pokemon%3F)
+4.[ What Even Is Pokemon?](https://github.com/Phansa/PokeSnowdown/wiki/What-Even-Is-Pokemon%3F)
 
-5.[Instructional Guides](https://github.com/Phansa/PokeSnowdown/wiki/Instructional-Guides)
+5.[ Instructional Guides](https://github.com/Phansa/PokeSnowdown/wiki/Instructional-Guides)
 + [How to Add an Item](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-Item)
 + [How to Add an NPC](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Add-an-NPC)
 + [How to Install Pokemon Snowdown](https://github.com/Phansa/PokeSnowdown/wiki/How-to-Install-Pok%C3%A9mon-Snowdown)
 
-6.![Pokedex Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/pokedex_sprite.png)[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
+6.![ Pokedex Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/Pokedex/pokedex_sprite.png)[Pokedex](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex)
 + [A to D](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-A-to-D)
 + [E to H](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-E-to-H)
 + [I to M](https://github.com/Phansa/PokeSnowdown/wiki/Pokedex-I-to-M)
@@ -68,6 +68,6 @@
 + [#613 to #663](https://github.com/Phansa/PokeSnowdown/wiki/%23613-to-%23663)
 + [#664 to #721](https://github.com/Phansa/PokeSnowdown/wiki/%23664-to-%23721)
 
-7.[Artist Sources](https://github.com/Phansa/PokeSnowdown/wiki/Artist-Sources)
+7.[ Artist Sources](https://github.com/Phansa/PokeSnowdown/wiki/Artist-Sources)
 
-8.[CSCI 2963 01](https://github.com/Phansa/PokeSnowdown/wiki/CSCI-2963-01)
+8.[ CSCI 2963 01](https://github.com/Phansa/PokeSnowdown/wiki/CSCI-2963-01)
