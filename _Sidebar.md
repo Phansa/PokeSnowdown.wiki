@@ -70,4 +70,4 @@
 
 7.[ Artist Sources](https://github.com/Phansa/PokeSnowdown/wiki/Artist-Sources)
 
-8.[ CSCI 2963 01](https://github.com/Phansa/PokeSnowdown/wiki/CSCI-2963-01)
+8.[ CSCI 2963 01](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/CSCI-2963-01/PokeSnowdown_Presentation_FINAL.pdf)
