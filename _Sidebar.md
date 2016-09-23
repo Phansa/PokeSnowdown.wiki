@@ -1,4 +1,4 @@
-1. [Home](https://github.com/Phansa/PokeSnowdown/wiki)
+1.[ Home](https://github.com/Phansa/PokeSnowdown/wiki)
 
 2.[NPC Guide](https://github.com/Phansa/PokeSnowdown/wiki/NPC-Guide)
 + ![Angela Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/angela.png) [Angela](https://github.com/Phansa/PokeSnowdown/wiki/Angela) 
