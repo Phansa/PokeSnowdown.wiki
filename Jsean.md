@@ -3,9 +3,10 @@
 ![Jsean Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/j-sean.png)
 
 Quotes - 
-+ "..."
-+ "..."
-+ "..."
++ "I am the one who knocks.";
++ "All work and no play makes Jsean a dull boy.";
++ "I'm like a dog chasing cars, I wouldn't know what to do with one if I caught it.";
++ "I'm Crazy! Got a doctor's note.";
 
 ![Scyther](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/scyther.gif)
 ![Kabutops](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/kabutops.gif)
