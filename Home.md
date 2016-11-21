@@ -6,8 +6,6 @@ If you find any errors in this wiki feel free to raise an issue/make a comment a
 
 If you would like to work on the game, here is a list of current [issues](https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/To%20Do.md) we are working on 
 
-[![IMAGE ALT TEXT](https://www.youtube.com/embed/ACxjcFc824A/0.jpg)](https://www.youtube.com/embed/ACxjcFc824A "Pokemon Snowdown")
+[![https://github.com/Phansa/PokeSnowdown/blob/master/Documentation/Wiki-Guide-Images/PokemonSnowdownVideo.png](https://www.youtube.com/embed/ACxjcFc824A/0.jpg)](https://www.youtube.com/embed/ACxjcFc824A "Pokemon Snowdown")
 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ACxjcFc824A" frameborder="0" allowfullscreen></iframe>
 ##This wiki is currently a work in progress!
