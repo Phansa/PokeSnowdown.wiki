@@ -3,7 +3,7 @@
 ![Sakura Sprite](https://github.com/Phansa/PokeSnowdown/blob/master/data/tournament/NPC/sakura.png)
 
 Quotes - 
-+ "W-were you expecting someone else."
++ "O-Oni chan, w-were you expecting someone else."
 + "I-its just me Sakura."
 + "I-its not like I want to battle you or anything."
 + "B-baka."
