@@ -8,7 +8,7 @@ Quotes -
 + "I wish for only the worst!"
 + "It hot outside, and I'm not talking about me."
 + "Girls are mean!!"
-+ "Why don't you join my oni-chan army, oni-chan?"
++ "Why don't you join my onii-chan army, onii-chan?"
 + \*inaudible weaboo noises\*
 + "This is the wrong neighborhood."
 
