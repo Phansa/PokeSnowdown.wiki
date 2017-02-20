@@ -5,7 +5,9 @@
 Quotes -
 + "Save the Concord? There is no situation with the Concord."
 + "It would be unwise to pursue this line of questioning."
-+ "Peaceful Protest? There is no such thing. Bring out the poice and arrest these agitators."
++ "Peaceful Protest? There is no such thing.";
++ "Bring out Communal Safety and arrest these agitators.";
++ "Remember: the administration is timeless, you are but a speck in the cosmos."
 
 ![Mew](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/mew.gif)
 ![Persian](https://github.com/Phansa/PokeSnowdown/blob/master/data/sprites/persian.gif)
